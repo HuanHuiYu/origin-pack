@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0000000000000002"
+	group: ""
+	icon: "create:cogwheel"
+	id: "0000000000000002"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1000000000000007"
+			]
+			description: [
+				"一排木板加个轮子，扔进流动的水里就转。"
+				"转起来就有动力，后面所有机器都靠它。"
+			]
+			icon: "create:water_wheel"
+			id: "1100000000000001"
+			rewards: [{
+				count: 4
+				id: "3100000000000001"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "先把水车转起来"
+			tasks: [{
+				count: 1
+				id: "2100000000000001"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "水车"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000001"
+			]
+			description: [
+				"水车的动力不会自己跑，要拿轴接。"
+				"齿轮箱能拐弯，一根不够就两根。"
+			]
+			icon: "create:shaft"
+			id: "1100000000000002"
+			rewards: [{
+				count: 2
+				id: "3100000000000002"
+				item: "create:gearbox"
+				type: "item"
+			}]
+			subtitle: "把力送出去"
+			tasks: [{
+				count: 8
+				id: "2100000000000002"
+				item: "create:shaft"
+				type: "item"
+			}]
+			title: "传动轴"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000002"
+			]
+			description: [
+				"石头磨盘，东西放上去自己磨。"
+				"磨小麦、磨矿物，手不用一直按着。"
+			]
+			icon: "create:millstone"
+			id: "1100000000000003"
+			rewards: [{
+				count: 4
+				id: "3100000000000003"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			subtitle: "第一台不用人管的机器"
+			tasks: [{
+				count: 1
+				id: "2100000000000003"
+				item: "create:millstone"
+				type: "item"
+			}]
+			title: "石磨"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000002"
+			]
+			description: [
+				"铁板、金板、纸，都从这压。"
+				"机械臂和装配台要用。"
+			]
+			icon: "create:mechanical_press"
+			id: "1100000000000004"
+			rewards: [{
+				count: 4
+				id: "3100000000000004"
+				item: "create:iron_sheet"
+				type: "item"
+			}]
+			subtitle: "板子压出来"
+			tasks: [{
+				count: 1
+				id: "2100000000000004"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "压板机"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000004"
+			]
+			description: [
+				"几样东西倒进锅，搅成一锅。"
+				"合金、染料、还有一些只有它能做的东西。"
+			]
+			icon: "create:mechanical_mixer"
+			id: "1100000000000005"
+			rewards: [{
+				count: 8
+				id: "3100000000000005"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			subtitle: "混料"
+			tasks: [{
+				count: 1
+				id: "2100000000000005"
+				item: "create:mechanical_mixer"
+				type: "item"
+			}]
+			title: "搅拌器"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000005"
+			]
+			description: [
+				"放上去，它自己往前跑。"
+				"不用再一趟一趟搬箱子。"
+			]
+			icon: "create:conveyor_belt"
+			id: "1100000000000006"
+			rewards: [{
+				count: 4
+				id: "3100000000000006"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			subtitle: "东西自己走"
+			tasks: [{
+				count: 8
+				id: "2100000000000006"
+				item: "create:conveyor_belt"
+				type: "item"
+			}]
+			title: "传送带"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000006"
+			]
+			description: [
+				"接在传送带旁边，自己抓东西放东西。"
+				"有了它，传送带才算真的动起来。"
+			]
+			icon: "create:mechanical_arm"
+			id: "1100000000000007"
+			rewards: [{
+				count: 4
+				id: "3100000000000007"
+				item: "create:brass_ingot"
+				type: "item"
+			}]
+			subtitle: "会伸手的胳膊"
+			tasks: [{
+				count: 1
+				id: "2100000000000007"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			title: "机械臂"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000007"
+			]
+			description: [
+				"收割机配犁，种下去自己长，熟了它收。"
+				"放在田边就行，不用管。"
+			]
+			icon: "create:mechanical_harvester"
+			id: "1100000000000008"
+			rewards: [{
+				count: 16
+				id: "3100000000000008"
+				item: "minecraft:wheat"
+				type: "item"
+			}]
+			subtitle: "饭不用自己种了"
+			tasks: [{
+				count: 1
+				id: "2100000000000008"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			title: "自动农场"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1100000000000008"
+			]
+			description: [
+				"九个格子自动合成。"
+				"把所有机器串起来，人只需要在终点收东西。"
+			]
+			icon: "create:mechanical_crafter"
+			id: "1100000000000009"
+			rewards: [{
+				count: 4
+				id: "3100000000000009"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			subtitle: "整条线自己跑"
+			tasks: [{
+				count: 1
+				id: "2100000000000009"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			title: "装配台"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

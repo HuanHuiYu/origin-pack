@@ -1,0 +1,174 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0000000000000005"
+	group: ""
+	icon: "iceandfire:dragonscales_red"
+	id: "0000000000000005"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1300000000000006"
+			]
+			description: [
+				"前面所有东西都是准备，从这里开始，要打龙了。"
+				"先让手上的装备变强。"
+			]
+			icon: "minecraft:enchanting_table"
+			id: "1400000000000001"
+			rewards: [{
+				count: 8
+				id: "3100000000000001"
+				item: "minecraft:experience_bottle"
+				type: "item"
+			}]
+			subtitle: "开始为打龙做准备"
+			tasks: [{
+				count: 1
+				id: "2100000000000001"
+				item: "minecraft:enchanting_table"
+				type: "item"
+			}]
+			title: "附魔台"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1400000000000001"
+			]
+			description: [
+				"附魔台旁边围书架，附魔等级才上得去。"
+				"六个起步，摆满更好。"
+			]
+			icon: "minecraft:bookshelf"
+			id: "1400000000000002"
+			rewards: [{
+				count: 8
+				id: "3100000000000002"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			subtitle: "高级附魔的门槛"
+			tasks: [{
+				count: 6
+				id: "2100000000000002"
+				item: "minecraft:bookshelf"
+				type: "item"
+			}]
+			title: "书架"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1400000000000002"
+			]
+			description: [
+				"钻石装备再升一级，抗揍一点。"
+				"下界挖远古残骸，四个加一锭金。"
+			]
+			icon: "minecraft:netherite_ingot"
+			id: "1400000000000003"
+			rewards: [{
+				count: 4
+				id: "3100000000000003"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			subtitle: "龙打人疼"
+			tasks: [{
+				count: 1
+				id: "2100000000000003"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "下界合金锭"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1400000000000003"
+			]
+			description: [
+				"抗火、抗打、回血。"
+				"看到龙之前就吃，别等它先动手。"
+			]
+			icon: "minecraft:enchanted_golden_apple"
+			id: "1400000000000004"
+			rewards: [{
+				count: 4
+				id: "3100000000000004"
+				item: "minecraft:golden_apple"
+				type: "item"
+			}]
+			subtitle: "打龙前吃一个"
+			tasks: [{
+				count: 1
+				id: "2100000000000004"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			title: "附魔金苹果"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1400000000000004"
+			]
+			description: [
+				"冰火传说里的龙，会飞，会喷火，皮很硬。"
+				"它死，你留下一层鳞。"
+			]
+			icon: "iceandfire:dragonscales_red"
+			id: "1400000000000005"
+			rewards: [{
+				count: 2
+				id: "3100000000000005"
+				item: "minecraft:enchanted_golden_apple"
+				type: "item"
+			}]
+			subtitle: "红龙在你家门口"
+			tasks: [{
+				count: 4
+				id: "2100000000000005"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			title: "龙鳞"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1400000000000005"
+			]
+			description: [
+				"十六片红龙鳞。"
+				"这片大陆上，没有比它更硬的壳了。"
+			]
+			icon: "iceandfire:dragonscales_red"
+			id: "1400000000000006"
+			rewards: [{
+				count: 4
+				id: "3100000000000006"
+				item: "minecraft:diamond_block"
+				type: "item"
+			}]
+			subtitle: "这条龙，你必须杀"
+			tasks: [{
+				count: 16
+				id: "2100000000000006"
+				item: "iceandfire:dragonscales_red"
+				type: "item"
+			}]
+			title: "终局"
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}

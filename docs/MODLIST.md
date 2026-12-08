@@ -1,6 +1,6 @@
-# 模组清单（0.5.1，91 个）
+# 模组清单（0.6.1，92 个）
 
-从 `mcpack-0.5.1.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
+从 `mcpack-0.6.1.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
 
 | # | 文件名 | 来源 | 下载 |
 |---|---|---|---|
@@ -13,9 +13,9 @@
 | 7 | `DungeonsArise-1.20.x-2.1.58-release.jar` | Modrinth | https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar |
 | 8 | `FarmersDelight-1.20.1-1.3.4.jar` | Modrinth | https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar |
 | 9 | `ImmediatelyFast-Forge-1.5.5+1.20.4.jar` | Modrinth | https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar |
-| 10 | `Jade-1.20.1-Forge-11.13.3.jar` | Modrinth | https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar |
-| 11 | `Mantle-1.20.1-1.11.128.jar` | Modrinth | https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar |
-| 12 | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | Modrinth | https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar |
+| 10 | `InventoryProfilesNext-forge-1.20-1.10.20.jar` | Modrinth | https://cdn.modrinth.com/data/O7RBXm3n/versions/CrtAI3P9/InventoryProfilesNext-forge-1.20-1.10.20.jar |
+| 11 | `Jade-1.20.1-Forge-11.13.3.jar` | Modrinth | https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar |
+| 12 | `Mantle-1.20.1-1.11.128.jar` | Modrinth | https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar |
 | 13 | `New Visual Keybing-1.20.1-forge-0.6.16.jar` | Modrinth | https://cdn.modrinth.com/data/jUO7wMKn/versions/tLkMNrwQ/New%20Visual%20Keybing-1.20.1-forge-0.6.16.jar |
 | 14 | `OverflowingBars-v8.0.1-1.20.1-Forge.jar` | Modrinth | https://cdn.modrinth.com/data/XD7XOrAF/versions/w90XIUWB/OverflowingBars-v8.0.1-1.20.1-Forge.jar |
 | 15 | `Patchouli-1.20.1-85-FORGE.jar` | Modrinth | https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar |
@@ -75,23 +75,24 @@
 | 69 | `jei-1.20.1-forge-15.75.0.244.jar` | Modrinth | https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar |
 | 70 | `kaleidoscopecookery-1.7.0-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/v17FatAc/versions/Jtm73Mqn/kaleidoscopecookery-1.7.0-forge%2Bmc1.20.1.jar |
 | 71 | `kotlinforforge-4.12.0-all.jar` | Modrinth | https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar |
-| 72 | `maid_restaurant-0.5.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/RTiyYo0U/versions/KbXYeUch/maid_restaurant-0.5.5-1.20.1.jar |
-| 73 | `maidsconstruct-1.0.1-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar |
-| 74 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
-| 75 | `modernfix-forge-5.28.9+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar |
-| 76 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
-| 77 | `occultism-1.20.1-1.158.0.jar` | Modrinth | https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar |
-| 78 | `oculus-mc1.20.1-1.8.0.jar` | Modrinth | https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar |
-| 79 | `pipez-forge-1.20.1-1.2.26.jar` | Modrinth | https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar |
-| 80 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
-| 81 | `roadweaver-forge-2.3.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6jk8Pote/versions/P3MGw68X/roadweaver-forge-2.3.2-1.20.1.jar |
-| 82 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar |
-| 83 | `sophisticatedbackpacks-1.20.1-3.26.24.2275.jar` | Modrinth | https://cdn.modrinth.com/data/TyCTlI4b/versions/CYzgk0So/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar |
-| 84 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar |
-| 85 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
-| 86 | `torchmaster-20.1.9.jar` | Modrinth | https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar |
-| 87 | `touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/R0bDWFAW/versions/g1SKoGQJ/touhoulittlemaid-1.5.3-forge%2Bmc1.20.1.jar |
-| 88 | `waystones-forge-1.20.1-14.1.21.jar` | Modrinth | https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar |
-| 89 | `xaerominimap-forge-1.20.1-26.6.0.jar` | Modrinth | https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar |
-| 90 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | Modrinth | https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar |
-| 91 | `yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar |
+| 72 | `libIPN-forge-1.20-4.0.2.jar` | Modrinth | https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar |
+| 73 | `maid_restaurant-0.5.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/RTiyYo0U/versions/KbXYeUch/maid_restaurant-0.5.5-1.20.1.jar |
+| 74 | `maidsconstruct-1.0.1-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar |
+| 75 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
+| 76 | `modernfix-forge-5.28.9+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar |
+| 77 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
+| 78 | `occultism-1.20.1-1.158.0.jar` | Modrinth | https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar |
+| 79 | `oculus-mc1.20.1-1.8.0.jar` | Modrinth | https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar |
+| 80 | `pipez-forge-1.20.1-1.2.26.jar` | Modrinth | https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar |
+| 81 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
+| 82 | `roadweaver-forge-2.3.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6jk8Pote/versions/P3MGw68X/roadweaver-forge-2.3.2-1.20.1.jar |
+| 83 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar |
+| 84 | `sophisticatedbackpacks-1.20.1-3.26.24.2275.jar` | Modrinth | https://cdn.modrinth.com/data/TyCTlI4b/versions/CYzgk0So/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar |
+| 85 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar |
+| 86 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
+| 87 | `torchmaster-20.1.9.jar` | Modrinth | https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar |
+| 88 | `touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/R0bDWFAW/versions/g1SKoGQJ/touhoulittlemaid-1.5.3-forge%2Bmc1.20.1.jar |
+| 89 | `waystones-forge-1.20.1-14.1.21.jar` | Modrinth | https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar |
+| 90 | `xaerominimap-forge-1.20.1-26.6.0.jar` | Modrinth | https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar |
+| 91 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | Modrinth | https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar |
+| 92 | `yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar |

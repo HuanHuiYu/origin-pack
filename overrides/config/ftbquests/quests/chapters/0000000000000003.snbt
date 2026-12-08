@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0000000000000003"
+	group: ""
+	icon: "ae2:controller"
+	id: "0000000000000003"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1100000000000009"
+			]
+			description: [
+				"炉子里烧东西，电就从屁股后面出来。"
+				"一根线接出去，机器就活了。"
+			]
+			icon: "powah:furnator_basic"
+			id: "1200000000000001"
+			rewards: [{
+				count: 8
+				id: "3100000000000001"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			subtitle: "电从哪来"
+			tasks: [{
+				count: 1
+				id: "2100000000000001"
+				item: "powah:furnator_basic"
+				type: "item"
+			}]
+			title: "发电"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000001"
+			]
+			description: [
+				"白天发的电用不完，晚上没火也能用。"
+				"越大越能存，一开始这个够了。"
+			]
+			icon: "powah:energy_cell_basic"
+			id: "1200000000000002"
+			rewards: [{
+				count: 2
+				id: "3100000000000002"
+				item: "minecraft:iron_block"
+				type: "item"
+			}]
+			subtitle: "把电存起来"
+			tasks: [{
+				count: 1
+				id: "2100000000000002"
+				item: "powah:energy_cell_basic"
+				type: "item"
+			}]
+			title: "能源柜"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000002"
+			]
+			description: [
+				"AE2 不认普通电线，得有个专门收电的门口。"
+				"先有它，控制器才能通电。"
+			]
+			icon: "ae2:energy_acceptor"
+			id: "1200000000000003"
+			rewards: [{
+				count: 8
+				id: "3100000000000003"
+				item: "ae2:quartz_glass"
+				type: "item"
+			}]
+			subtitle: "AE2 的门口"
+			tasks: [{
+				count: 1
+				id: "2100000000000003"
+				item: "ae2:energy_acceptor"
+				type: "item"
+			}]
+			title: "AE2 能量接收器"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000003"
+			]
+			description: [
+				"一个就够，插上去所有东西都认它。"
+				"没有它，后面的硬盘和终端都用不了。"
+			]
+			icon: "ae2:controller"
+			id: "1200000000000004"
+			rewards: [{
+				count: 8
+				id: "3100000000000004"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			subtitle: "整个网络的心脏"
+			tasks: [{
+				count: 1
+				id: "2100000000000004"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			title: "AE2 控制器"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000004"
+			]
+			description: [
+				"一个驱动器能插十块存储元件。"
+				"东西全塞进去，家不用再摆一墙箱子。"
+			]
+			icon: "ae2:drive"
+			id: "1200000000000005"
+			rewards: [{
+				count: 2
+				id: "3100000000000005"
+				item: "ae2:cell_component_1k"
+				type: "item"
+			}]
+			subtitle: "硬盘插槽"
+			tasks: [{
+				count: 1
+				id: "2100000000000005"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			title: "存储驱动器"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000005"
+			]
+			description: [
+				"一格一千个，够装一段时间的家当。"
+				"装满就换大的，2K、4K、16K。"
+			]
+			icon: "ae2:item_storage_cell_1k"
+			id: "1200000000000006"
+			rewards: [{
+				count: 1
+				id: "3100000000000006"
+				item: "ae2:item_storage_cell_4k"
+				type: "item"
+			}]
+			subtitle: "一格一千个"
+			tasks: [{
+				count: 1
+				id: "2100000000000006"
+				item: "ae2:item_storage_cell_1k"
+				type: "item"
+			}]
+			title: "1K 存储元件"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000006"
+			]
+			description: [
+				"像一个大箱子，里面是你全部的家当。"
+				"拿、放、找，一个界面。"
+			]
+			icon: "ae2:terminal"
+			id: "1200000000000007"
+			rewards: [{
+				count: 4
+				id: "3100000000000007"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			subtitle: "打开就能看见所有东西"
+			tasks: [{
+				count: 1
+				id: "2100000000000007"
+				item: "ae2:terminal"
+				type: "item"
+			}]
+			title: "AE2 终端"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000007"
+			]
+			description: [
+				"自动合成要一堆方块堆起来，这是最小的一套。"
+				"多堆几个，合成速度才跟得上。"
+			]
+			icon: "ae2:crafting_unit"
+			id: "1200000000000008"
+			rewards: [{
+				count: 4
+				id: "3100000000000008"
+				item: "ae2:calculation_processor"
+				type: "item"
+			}]
+			subtitle: "自动合成的地基"
+			tasks: [{
+				count: 2
+				id: "2100000000000008"
+				item: "ae2:crafting_unit"
+				type: "item"
+			}]
+			title: "合成单元"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1200000000000008"
+			]
+			description: [
+				"把配方的样板塞进去，网络就知道怎么自己合。"
+				"这是自动化的最后一环。"
+			]
+			icon: "ae2:pattern_provider"
+			id: "1200000000000009"
+			rewards: [{
+				count: 1
+				id: "3100000000000009"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			subtitle: "告诉网络怎么合"
+			tasks: [{
+				count: 1
+				id: "2100000000000009"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			title: "样板供应器"
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

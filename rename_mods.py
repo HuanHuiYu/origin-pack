@@ -6,6 +6,8 @@ import sys
 D = sys.argv[1] if len(sys.argv) > 1 else r"E:\永幻系统\资源\游戏\mincareft\整合包\自制\起点Origin\mods"
 
 MAP = {
+    "inventoryprofilesnext": "一键整理",
+    "libipn": "一键整理前置",
     "entity_model_features": "实体模型功能",
     "entity_texture_features": "实体纹理功能",
     "embeddium": "Embeddium渲染优化",
@@ -21,7 +23,6 @@ MAP = {
     "xaeros_minimap": "Xaero小地图",
     "xaeros_worldmap": "Xaero世界地图",
     "appleskin": "苹果皮",
-    "mousetweaks": "鼠标手势",
     "controlling": "按键搜索",
     "sophisticatedbackpacks": "精妙背包",
     "waystones": "传送石碑",
