@@ -20,3 +20,4 @@ build/mcpack-0.2.0.mrpack
 dist/
 extras_cache.json
 build/mcpack-0.3.0.mrpack
+build/*.mrpack
