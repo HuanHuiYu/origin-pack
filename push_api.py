@@ -36,7 +36,7 @@ for f in files:
 
 new_tree = call('POST', API + '/git/trees', {'tree': tree})
 commit = call('POST', API + '/git/commits', {
-    'message': '0.5.1: add Entity Model Features, Entity Texture Features, Fresh Animations resourcepack (91 mods)',
+    'message': 'chore: add rename_mods.py (Chinese display name prefixes for delivery mods)',
     'tree': new_tree['sha'], 'parents': [parent]})
 call('PATCH', API + '/git/refs/heads/main', {'sha': commit['sha'], 'force': True})
 print('pushed commit:', commit['sha'])
