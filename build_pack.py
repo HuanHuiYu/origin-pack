@@ -1,0 +1,194 @@
+# -*- coding: utf-8 -*-
+"""生成 Modrinth .mrpack 索引（1.20.1 Forge）。只写下载地址，不分发 jar。"""
+import json, os, sys, time, urllib.request, urllib.parse, zipfile
+import xml.etree.ElementTree as ET
+
+API = "https://api.modrinth.com/v2"
+UA = {"User-Agent": "dabaiyu-mcpack/0.1 (local build)"}
+MC = "1.20.1"
+LOADER = "forge"
+ROOT = r"E:\GAME\MC-Pack"
+BUILD = os.path.join(ROOT, "build")
+OVR = os.path.join(ROOT, "overrides")
+
+# CurseForge 上才有的模组：只写 forgecdn 直链，不打包 jar
+EXTRA = [
+    {
+        "file": "dragonmaid-1.2.8.jar",
+        "url": "https://edge.forgecdn.net/files/9868/293/dragonmaid-1.2.8.jar",
+        "sha1": "3711f7c5b65d3d52c83e642f0e4859a3928788ee",
+        "sha512": "685716e6fbbee506214c48b45966b1c58ef9de11dbb6f4d2c80601f98fe0b469f86fa6279724860cbf3075fe0293a8a591c7c199da8f7225d9d0386e548d79f7",
+        "size": 10497436,
+        "title": "[IAF]: Dragon Maid Companion 龙女同伴",
+    },
+]
+
+ROOTS = [
+    # 优化
+    "embeddium", "oculus", "modernfix", "ferrite-core", "entityculling",
+    "immediatelyfast", "clumps", "attributefix",
+    # 界面/实用
+    "jei", "jade", "xaeros-minimap", "xaeros-world-map", "appleskin",
+    "mouse-tweaks", "controlling", "sophisticated-backpacks",
+    "travelersbackpack", "waystones", "corpse", "torchmaster",
+    # 科技 Create 系
+    "create", "createaddition",
+    "copycats", "create-connected", "create-diesel-generators",
+    "create-enchantment-industry", "create-central-kitchen", "farmers-delight",
+    # 能源/存储
+    "powah", "pipez", "ae2",
+    # 魔法
+    "ars-nouveau", "occultism", "botania", "irons-spells-n-spellbooks", "irons-lib",
+    # 冒险
+    "terralith", "when-dungeons-arise", "yungs-better-dungeons",
+    "yungs-better-mineshafts", "yungs-better-strongholds",
+    "yungs-better-desert-temples", "yungs-better-witch-huts",
+    "yungs-better-nether-fortresses",
+    "better-combat", "simply-swords", "artifacts",
+    # 冰火龙线
+    "ice-and-fire-dragons", "citadel",
+    # 女仆线
+    "touhou-little-maid", "tinkers-construct", "maidsconstruct",
+    # 生趣/装饰/键位
+    "new-visual-keybing", "spawn-mod", "beadcraft",
+]
+
+def get(url):
+    req = urllib.request.Request(url, headers=UA)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            if attempt == 2:
+                raise
+            time.sleep(1.5)
+
+def latest(slug):
+    q = (API + "/project/" + slug + "/version?game_versions="
+         + urllib.parse.quote('["1.20.1"]') + "&loaders=" + urllib.parse.quote('["forge"]'))
+    return get(q)
+
+def pick_file(v):
+    prim = [f for f in v.get("files", []) if f.get("primary")]
+    if prim:
+        return prim[0]
+    fs = [f for f in v.get("files", []) if not f["filename"].endswith("-sources.jar")]
+    return fs[0] if fs else v["files"][0]
+
+def forge_version():
+    url = "https://maven.minecraftforge.net/net/minecraftforge/forge/maven-metadata.xml"
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=45) as r:
+        root = ET.fromstring(r.read())
+    vs = [v.text for v in root.iter("version") if v.text and v.text.startswith("1.20.1-")]
+    if not vs:
+        return "47.2.0"
+    def key(s):
+        return tuple(int(x) for x in s.split("-")[1].split("."))
+    return max(vs, key=key).split("-", 1)[1]
+
+def build():
+    entries = {}       # project_id -> dict
+    order = []
+    queue = [(s, None) for s in ROOTS]
+    warned = []
+    while queue:
+        slug, via = queue.pop(0)
+        if slug in entries:
+            continue
+        try:
+            vers = latest(slug)
+        except Exception as e:
+            warned.append(f"{slug}: 查询失败 {e}")
+            continue
+        if not vers:
+            warned.append(f"{slug}: 没有 1.20.1 Forge 版本")
+            continue
+        v = vers[0]
+        f = pick_file(v)
+        pid = v["project_id"]
+        entries[slug] = {
+            "slug": slug, "pid": pid, "title": get(API + "/project/" + pid)["title"],
+            "ver": v["version_number"], "file": f["filename"],
+            "url": f["url"], "sha1": f["hashes"]["sha1"], "sha512": f["hashes"]["sha512"],
+            "size": f["size"], "via": via,
+        }
+        order.append(slug)
+        for d in v.get("dependencies", []):
+            if d.get("dependency_type") != "required":
+                continue
+            dpid = d.get("project_id")
+            if not dpid and d.get("version_id"):
+                try:
+                    dpid = get(API + "/version/" + d["version_id"]).get("project_id")
+                except Exception:
+                    dpid = None
+            if not dpid:
+                continue
+            try:
+                p = get(API + "/project/" + dpid)
+            except Exception:
+                warned.append(f"{slug}: 依赖 {dpid} 查不到")
+                continue
+            queue.append((p["slug"], slug))
+        time.sleep(0.06)
+
+    files = []
+    for s in order:
+        e = entries[s]
+        files.append({
+            "path": "mods/" + e["file"],
+            "hashes": {"sha1": e["sha1"], "sha512": e["sha512"]},
+            "env": {"client": "required", "server": "required"},
+            "downloads": [e["url"]],
+            "fileSize": e["size"],
+        })
+    for x in EXTRA:
+        files.append({
+            "path": "mods/" + x["file"],
+            "hashes": {"sha1": x["sha1"], "sha512": x["sha512"]},
+            "env": {"client": "required", "server": "required"},
+            "downloads": [x["url"]],
+            "fileSize": x["size"],
+        })
+
+    fv = forge_version()
+    index = {
+        "formatVersion": 1,
+        "game": "minecraft",
+        "versionId": "0.2.1",
+        "name": "起点 Origin",
+        "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险，1.20.1 Forge",
+        "files": files,
+        "dependencies": {"minecraft": MC, "forge": fv},
+    }
+
+    os.makedirs(BUILD, exist_ok=True)
+    idx_path = os.path.join(BUILD, "modrinth.index.json")
+    with open(idx_path, "w", encoding="utf-8") as fh:
+        json.dump(index, fh, ensure_ascii=False, indent=2)
+
+    mrpack = os.path.join(BUILD, "mcpack-0.2.1.mrpack")
+    with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
+        if os.path.isdir(OVR):
+            for dp, _, fn in os.walk(OVR):
+                for n in fn:
+                    p = os.path.join(dp, n)
+                    z.write(p, "overrides/" + os.path.relpath(p, OVR).replace("\\", "/"))
+
+    total = sum(e["size"] for e in entries.values()) + sum(x["size"] for x in EXTRA)
+    print(f"[ok] mods={len(entries) + len(EXTRA)} (modrinth={len(entries)} extra={len(EXTRA)}) forge={fv} total={total/1024/1024:.1f}MB")
+    print(f"[ok] mrpack={mrpack} ({os.path.getsize(mrpack)/1024/1024:.2f}MB)")
+    if warned:
+        print("[warn]")
+        for w in warned:
+            print("  -", w)
+    for s in order:
+        e = entries[s]
+        tag = f" <- {e['via']}" if e["via"] else ""
+        print(f"{s}|{e['ver']}|{e['size']/1024/1024:.2f}MB{tag}")
+
+if __name__ == "__main__":
+    build()

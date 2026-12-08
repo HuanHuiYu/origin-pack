@@ -1,0 +1,15 @@
+# 本地测试环境，不进仓库
+.minecraft/
+_mods_hold/
+jre17/
+test-run.log
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+desktop.ini
+jre17.zip
+build/cache/

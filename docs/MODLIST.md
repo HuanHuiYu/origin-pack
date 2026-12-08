@@ -1,0 +1,82 @@
+# 模组清单（0.2.1）
+
+共 75 个。手动安装时按下表的文件名丢进 mods 目录即可。
+表格里的链接就是整合包自动下载的源，点开能核对版本。
+
+| # | 文件 | 大小 | 下载 |
+|---|---|---|---|
+| 1 | `appleskin-forge-mc1.20.1-2.5.1.jar` | 0.0M | [下载](https://cdn.modrinth.com/data/EsAfCjCV/versions/XdXDExVF/appleskin-forge-mc1.20.1-2.5.1.jar) |
+| 2 | `appliedenergistics2-forge-15.4.12.jar` | 8.1M | [下载](https://cdn.modrinth.com/data/XxWD5pD3/versions/QRpVsqDI/appliedenergistics2-forge-15.4.12.jar) |
+| 3 | `architectury-9.2.14-forge.jar` | 0.6M | [下载](https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar) |
+| 4 | `ars_nouveau-1.20.1-4.12.7-all.jar` | 11.9M | [下载](https://cdn.modrinth.com/data/TKB6INcv/versions/Hw2aD01e/ars_nouveau-1.20.1-4.12.7-all.jar) |
+| 5 | `artifacts-forge-9.5.20.jar` | 0.8M | [下载](https://cdn.modrinth.com/data/P0Mu4wcQ/versions/wvGxoBog/artifacts-forge-9.5.20.jar) |
+| 6 | `AttributeFix-Forge-1.20.1-21.0.5.jar` | 0.0M | [下载](https://cdn.modrinth.com/data/lOOpEntO/versions/ihWybkI9/AttributeFix-Forge-1.20.1-21.0.5.jar) |
+| 7 | `balm-forge-1.20.1-7.3.44.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar) |
+| 8 | `beadcraft-1.20.1-forge-0.1.6bata.jar` | 4.2M | [下载](https://cdn.modrinth.com/data/axSQ254l/versions/R8Ax5Q2V/beadcraft-1.20.1-forge-0.1.6bata.jar) |
+| 9 | `bettercombat-forge-1.9.0+1.20.1.jar` | 1.0M | [下载](https://cdn.modrinth.com/data/5sy6g3kz/versions/rnhiaw3t/bettercombat-forge-1.9.0%2B1.20.1.jar) |
+| 10 | `Botania-1.20.1-456-FORGE.jar` | 11.7M | [下载](https://cdn.modrinth.com/data/pfjLUfGv/versions/npY4sRWF/Botania-1.20.1-456-FORGE.jar) |
+| 11 | `citadel-2.6.3-1.20.1.jar` | 3.0M | [下载](https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar) |
+| 12 | `cloth-config-11.1.136-forge.jar` | 1.1M | [下载](https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar) |
+| 13 | `Clumps-forge-1.20.1-12.0.0.4.jar` | 0.0M | [下载](https://cdn.modrinth.com/data/Wnxd13zP/versions/nAHGB5ls/Clumps-forge-1.20.1-12.0.0.4.jar) |
+| 14 | `Controlling-forge-1.20.1-12.0.2.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/xv94TkTM/versions/LH6Bi6Am/Controlling-forge-1.20.1-12.0.2.jar) |
+| 15 | `copycats-3.0.10+mc.1.20.1-forge.jar` | 1.9M | [下载](https://cdn.modrinth.com/data/UT2M39wf/versions/LlMxIysb/copycats-3.0.10%2Bmc.1.20.1-forge.jar) |
+| 16 | `corpse-forge-1.20.1-1.0.23.jar` | 0.2M | [下载](https://cdn.modrinth.com/data/WrpuIfhw/versions/7fc0hJN6/corpse-forge-1.20.1-1.0.23.jar) |
+| 17 | `create-1.20.1-6.0.8.jar` | 18.3M | [下载](https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar) |
+| 18 | `create-enchantment-industry-2.5.4b.jar` | 1.6M | [下载](https://cdn.modrinth.com/data/JWGBpFUP/versions/fs3kihCQ/create-enchantment-industry-2.5.4b.jar) |
+| 19 | `create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar` | 1.4M | [下载](https://cdn.modrinth.com/data/btq68HMO/versions/jMB94kRJ/create_central_kitchen-1.20.1-for-create-6.0.8-1.5.1.jar) |
+| 20 | `create_connected-1.2.4-mc1.20.1-all.jar` | 6.5M | [下载](https://cdn.modrinth.com/data/Vg5TIO6d/versions/WVKJEmNH/create_connected-1.2.4-mc1.20.1-all.jar) |
+| 21 | `createaddition-1.20.1-1.3.3.jar` | 1.5M | [下载](https://cdn.modrinth.com/data/kU1G12Nn/versions/9LgyB6Yb/createaddition-1.20.1-1.3.3.jar) |
+| 22 | `createdieselgenerators-1.20.1-1.3.12.jar` | 3.0M | [下载](https://cdn.modrinth.com/data/ZM3tt6p1/versions/DTQVvA5H/createdieselgenerators-1.20.1-1.3.12.jar) |
+| 23 | `CreateDragonsPlus-1.11.9.jar` | 0.9M | [下载](https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar) |
+| 24 | `curios-forge-5.14.1+1.20.1.jar` | 0.4M | [下载](https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar) |
+| 25 | `dragonmaid-1.2.8.jar` | 10.0M | [下载](https://edge.forgecdn.net/files/9868/293/dragonmaid-1.2.8.jar) |
+| 26 | `DungeonsArise-1.20.x-2.1.58-release.jar` | 8.4M | [下载](https://cdn.modrinth.com/data/8DfbfASn/versions/6hQpx5Tc/DungeonsArise-1.20.x-2.1.58-release.jar) |
+| 27 | `embeddium-0.3.31+mc1.20.1.jar` | 1.3M | [下载](https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar) |
+| 28 | `entityculling-forge-1.12.2-mc1.20.1.jar` | 1.5M | [下载](https://cdn.modrinth.com/data/NNAgCjsB/versions/emm9vBGn/entityculling-forge-1.12.2-mc1.20.1.jar) |
+| 29 | `FarmersDelight-1.20.1-1.3.4.jar` | 3.2M | [下载](https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar) |
+| 30 | `ferritecore-6.0.1-forge.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar) |
+| 31 | `fzzy_config-0.7.7+1.20.1+forge.jar` | 2.3M | [下载](https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar) |
+| 32 | `geckolib-forge-1.20.1-4.8.6.jar` | 1.0M | [下载](https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar) |
+| 33 | `guideme-20.1.15.jar` | 9.0M | [下载](https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar) |
+| 34 | `iceandfire-2.1.13-1.20.1-beta-5.jar` | 20.8M | [下载](https://cdn.modrinth.com/data/LVnvHVBp/versions/EzN8KQYF/iceandfire-2.1.13-1.20.1-beta-5.jar) |
+| 35 | `ImmediatelyFast-Forge-1.5.5+1.20.4.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar) |
+| 36 | `irons_lib-1.20.1-2.4.0.jar` | 1.1M | [下载](https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar) |
+| 37 | `irons_spellbooks-1.20.1-3.16.4.jar` | 14.8M | [下载](https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar) |
+| 38 | `Jade-1.20.1-Forge-11.13.3.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/nvQzSEkH/versions/xJQHCmWJ/Jade-1.20.1-Forge-11.13.3.jar) |
+| 39 | `jei-1.20.1-forge-15.75.0.244.jar` | 6.3M | [下载](https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar) |
+| 40 | `kotlinforforge-4.12.0-all.jar` | 7.1M | [下载](https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar) |
+| 41 | `maidsconstruct-1.0.1-forge+mc1.20.1.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar) |
+| 42 | `Mantle-1.20.1-1.11.128.jar` | 1.6M | [下载](https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar) |
+| 43 | `mezz_config-1.20.1-forge-0.7.1.jar` | 0.4M | [下载](https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar) |
+| 44 | `modernfix-forge-5.28.9+mc1.20.1.jar` | 1.0M | [下载](https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar) |
+| 45 | `modonomicon-1.20.1-forge-1.79.3.jar` | 2.1M | [下载](https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar) |
+| 46 | `MouseTweaks-forge-mc1.20.1-2.25.1.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar) |
+| 47 | `New Visual Keybing-1.20.1-forge-0.6.16.jar` | 0.4M | [下载](https://cdn.modrinth.com/data/jUO7wMKn/versions/tLkMNrwQ/New%20Visual%20Keybing-1.20.1-forge-0.6.16.jar) |
+| 48 | `occultism-1.20.1-1.158.0.jar` | 3.8M | [下载](https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar) |
+| 49 | `oculus-mc1.20.1-1.8.0.jar` | 2.7M | [下载](https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar) |
+| 50 | `Patchouli-1.20.1-85-FORGE.jar` | 0.6M | [下载](https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar) |
+| 51 | `pipez-forge-1.20.1-1.2.26.jar` | 0.4M | [下载](https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar) |
+| 52 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | 0.2M | [下载](https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar) |
+| 53 | `Powah-5.0.11.jar` | 2.3M | [下载](https://cdn.modrinth.com/data/KZO4S4DO/versions/xDOvxyqP/Powah-5.0.11.jar) |
+| 54 | `Searchables-forge-1.20.1-1.0.3.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar) |
+| 55 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | 15.0M | [下载](https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar) |
+| 56 | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | 5.2M | [下载](https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar) |
+| 57 | `SmartBrainLib-forge-1.20.1-1.15.jar` | 0.3M | [下载](https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar) |
+| 58 | `sophisticatedbackpacks-1.20.1-3.26.24.2275.jar` | 1.3M | [下载](https://cdn.modrinth.com/data/TyCTlI4b/versions/CYzgk0So/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar) |
+| 59 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | 1.7M | [下载](https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar) |
+| 60 | `spawn-4.0.8-1.20.1.jar` | 79.7M | [下载](https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar) |
+| 61 | `TConstruct-1.20.1-3.12.1.231.jar` | 22.8M | [下载](https://cdn.modrinth.com/data/rxIIYO6c/versions/Fv0zTUuh/TConstruct-1.20.1-3.12.1.231.jar) |
+| 62 | `Terralith_1.20.x_v2.5.4.jar` | 3.0M | [下载](https://cdn.modrinth.com/data/8oi3bsk5/versions/WeYhEb5d/Terralith_1.20.x_v2.5.4.jar) |
+| 63 | `torchmaster-20.1.9.jar` | 0.1M | [下载](https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar) |
+| 64 | `touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` | 23.3M | [下载](https://cdn.modrinth.com/data/R0bDWFAW/versions/g1SKoGQJ/touhoulittlemaid-1.5.3-forge%2Bmc1.20.1.jar) |
+| 65 | `travelersbackpack-forge-1.20.1-9.1.59.jar` | 1.4M | [下载](https://cdn.modrinth.com/data/rlloIFEV/versions/8kZkQPdx/travelersbackpack-forge-1.20.1-9.1.59.jar) |
+| 66 | `waystones-forge-1.20.1-14.1.21.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar) |
+| 67 | `xaerominimap-forge-1.20.1-26.6.0.jar` | 2.1M | [下载](https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar) |
+| 68 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | 1.4M | [下载](https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar) |
+| 69 | `YungsApi-1.20-Forge-4.0.6.jar` | 0.4M | [下载](https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar) |
+| 70 | `YungsBetterDesertTemples-1.20-Forge-3.0.3.jar` | 0.9M | [下载](https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar) |
+| 71 | `YungsBetterDungeons-1.20-Forge-4.0.4.jar` | 0.8M | [下载](https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar) |
+| 72 | `YungsBetterMineshafts-1.20-Forge-4.0.4.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar) |
+| 73 | `YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar` | 0.6M | [下载](https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar) |
+| 74 | `YungsBetterStrongholds-1.20-Forge-4.0.3.jar` | 0.5M | [下载](https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar) |
+| 75 | `YungsBetterWitchHuts-1.20-Forge-3.0.3.jar` | 0.2M | [下载](https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar) |
