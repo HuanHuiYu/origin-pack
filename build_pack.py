@@ -63,6 +63,11 @@ ROOTS = [
     "powah", "pipez", "ae2",
     # 魔法
     "ars-nouveau", "irons-spells-n-spellbooks", "irons-lib", "ars-creo",
+    "occultism", "botania",
+    # 伙食与村庄
+    "kaleidoscope-cookery", "maid-storage-manager", "maid-restaurant",
+    "civillis", "civillis-technology-compatibility",
+    "roadweaver", "village-horizons-plus",
     # 冒险
     "terralith", "when-dungeons-arise", "yungs-better-dungeons",
     "yungs-better-mineshafts", "yungs-better-strongholds",
@@ -189,9 +194,9 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.4.1",
+        "versionId": "0.5.0",
         "name": "起点 Origin",
-        "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
+        "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,
         "dependencies": {"minecraft": MC, "forge": fv},
     }
@@ -201,7 +206,7 @@ def build():
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
-    mrpack = os.path.join(BUILD, "mcpack-0.4.1.mrpack")
+    mrpack = os.path.join(BUILD, "mcpack-0.5.0.mrpack")
     with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
         if os.path.isdir(OVR):
