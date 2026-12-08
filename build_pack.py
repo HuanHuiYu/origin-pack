@@ -181,7 +181,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.3.0",
+        "versionId": "0.3.1",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
         "files": files,
@@ -193,7 +193,7 @@ def build():
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
-    mrpack = os.path.join(BUILD, "mcpack-0.3.0.mrpack")
+    mrpack = os.path.join(BUILD, "mcpack-0.3.1.mrpack")
     with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
         if os.path.isdir(OVR):

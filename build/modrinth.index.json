@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.3.0",
+  "versionId": "0.3.1",
   "name": "起点 Origin",
   "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
   "files": [
@@ -1056,21 +1056,6 @@
       "fileSize": 181437
     },
     {
-      "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
-      "hashes": {
-        "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
-        "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
-      ],
-      "fileSize": 2397175
-    },
-    {
       "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
       "hashes": {
         "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
@@ -1084,6 +1069,21 @@
         "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar"
       ],
       "fileSize": 5418741
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+      "hashes": {
+        "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
+        "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
+      ],
+      "fileSize": 2397175
     },
     {
       "path": "mods/Mantle-1.20.1-1.11.128.jar",
