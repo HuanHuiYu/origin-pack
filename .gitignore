@@ -13,3 +13,10 @@ Thumbs.db
 desktop.ini
 jre17.zip
 build/cache/
+build/mcpack-0.1.0.mrpack
+build/mcpack-0.2.0.mrpack
+
+# 发布物与缓存
+dist/
+extras_cache.json
+build/mcpack-0.3.0.mrpack

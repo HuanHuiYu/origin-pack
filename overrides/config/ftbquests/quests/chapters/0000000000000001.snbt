@@ -1,0 +1,220 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0000000000000001"
+	group: ""
+	icon: "minecraft:grass_block"
+	id: "0000000000000001"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"空手也能砍，有斧子快一点。"
+				"攒够八个原木，后面做斧子、工作台、木镐都要用。"
+			]
+			icon: "minecraft:oak_log"
+			id: "1000000000000001"
+			rewards: [{
+				id: "3000000000000001"
+				item: "minecraft:stone_axe"
+				type: "item"
+			}]
+			subtitle: "先弄点木头"
+			tasks: [{
+				count: 8
+				id: "2000000000000001"
+				item: "minecraft:oak_log"
+				type: "item"
+			}]
+			title: "砍树"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000001"
+			]
+			description: [
+				"四块木板拼一个。"
+				"后面所有合成基本都靠它。"
+			]
+			icon: "minecraft:crafting_table"
+			id: "1000000000000002"
+			rewards: [{
+				id: "3000000000000002"
+				item: "minecraft:wooden_pickaxe"
+				type: "item"
+			}]
+			subtitle: "东西多了得有地方放"
+			tasks: [{
+				count: 1
+				id: "2000000000000002"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			title: "工作台"
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000002"
+			]
+			description: [
+				"木镐先挖十六个圆石，熔炉、石镐、石斧都要。"
+				"下矿记得带火把，黑的地方有怪。"
+			]
+			icon: "minecraft:cobblestone"
+			id: "1000000000000003"
+			rewards: [{
+				id: "3000000000000003"
+				count: 16
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			subtitle: "圆石够用就行"
+			tasks: [{
+				count: 16
+				id: "2000000000000003"
+				item: "minecraft:cobblestone"
+				type: "item"
+			}]
+			title: "挖石头"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000003"
+			]
+			description: [
+				"八个圆石围一圈。"
+				"烧铁、烧食物、烧石头都靠它。"
+			]
+			icon: "minecraft:furnace"
+			id: "1000000000000004"
+			rewards: [{
+				id: "3000000000000004"
+				item: "minecraft:stone_pickaxe"
+				type: "item"
+			}]
+			subtitle: "该烧铁了"
+			tasks: [{
+				count: 1
+				id: "2000000000000004"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			title: "熔炉"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000004"
+			]
+			description: [
+				"挖到铁矿石，跟煤一起扔炉子里。"
+				"八个铁锭，够做一把镐和一件甲。"
+			]
+			icon: "minecraft:iron_ingot"
+			id: "1000000000000005"
+			rewards: [{
+				id: "3000000000000005"
+				item: "minecraft:iron_pickaxe"
+				type: "item"
+			}]
+			subtitle: "铁是从石头里烧出来的"
+			tasks: [{
+				count: 8
+				id: "2000000000000005"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "第一块铁"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000005"
+			]
+			description: [
+				"八个铁锭。"
+				"冰火传说里的龙和怪出手都很重，穿件甲再出门。"
+			]
+			icon: "minecraft:iron_chestplate"
+			id: "1000000000000006"
+			rewards: [{
+				id: "3000000000000006"
+				item: "minecraft:iron_sword"
+				type: "item"
+			}]
+			subtitle: "先保住命"
+			tasks: [{
+				count: 1
+				id: "2000000000000006"
+				item: "minecraft:iron_chestplate"
+				type: "item"
+			}]
+			title: "铁胸甲"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000006"
+			]
+			description: [
+				"安山岩敲碎，跟铁粒一起合成。"
+				"有了它就能做机壳、齿轮、转轴，Create 的整条线从这里开始。"
+			]
+			icon: "create:andesite_alloy"
+			id: "1000000000000007"
+			rewards: [{
+				id: "3000000000000007"
+				count: 4
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "机械动力的第一步"
+			tasks: [{
+				count: 4
+				id: "2000000000000007"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			title: "安山岩合金"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"1000000000000002"
+			]
+			description: [
+				"三个奶、两个糖、一个蛋、三份小麦。"
+				"手拿蛋糕对着地面点，女仆就来了。她认地图不认人，别在悬崖边点。"
+			]
+			icon: "minecraft:cake"
+			id: "1000000000000008"
+			rewards: [{
+				id: "3000000000000008"
+				count: 4
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			subtitle: "女仆不是白来的"
+			tasks: [{
+				count: 1
+				id: "2000000000000008"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			title: "一块蛋糕"
+			x: 2.0d
+			y: 2.0d
+		}
+	]
+}

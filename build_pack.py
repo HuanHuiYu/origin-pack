@@ -21,6 +21,30 @@ EXTRA = [
         "size": 10497436,
         "title": "[IAF]: Dragon Maid Companion 龙女同伴",
     },
+    {
+        "file": "ftb-library-forge-2001.2.13.jar",
+        "url": "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
+        "sha1": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+        "sha512": "433c890fc64b31f140cdb92c6f03f78400bcc105229d1026dbbecb027ff75a8e2f94af5b1eef083d7cf3d37a9afa176731bc59cfeb771d01738353f9f1c113bf",
+        "size": 780558,
+        "title": "FTB Library (Forge)",
+    },
+    {
+        "file": "ftb-quests-forge-2001.4.22.jar",
+        "url": "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
+        "sha1": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+        "sha512": "7ffec667d4bb73e33e1815655361c93a7564d9040af937b26035bfa3cc26f6125962f173c623eb71cf949b0b0a49181a0459648007b3054e97150bd72fcc0bf8",
+        "size": 1255469,
+        "title": "FTB Quests",
+    },
+    {
+        "file": "ftb-teams-forge-2001.3.2.jar",
+        "url": "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
+        "sha1": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+        "sha512": "45f8980fa1cfcb7cd772f6a03abb0ac680f7c502dc569839e325553dcaa9105148a2c27a214cd1f1131f6b06bca957f8dd01dfb4a1ccb8e13d49502513480cae",
+        "size": 252579,
+        "title": "FTB Teams",
+    },
 ]
 
 ROOTS = [
@@ -157,9 +181,9 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.2.1",
+        "versionId": "0.3.0",
         "name": "起点 Origin",
-        "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险，1.20.1 Forge",
+        "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
         "files": files,
         "dependencies": {"minecraft": MC, "forge": fv},
     }
@@ -169,7 +193,7 @@ def build():
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
-    mrpack = os.path.join(BUILD, "mcpack-0.2.1.mrpack")
+    mrpack = os.path.join(BUILD, "mcpack-0.3.0.mrpack")
     with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
         if os.path.isdir(OVR):
