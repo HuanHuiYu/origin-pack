@@ -54,7 +54,7 @@ ROOTS = [
     # 界面/实用
     "jei", "jade", "xaeros-minimap", "xaeros-world-map", "appleskin",
     "mouse-tweaks", "controlling", "sophisticated-backpacks",
-    "travelersbackpack", "waystones", "corpse", "torchmaster",
+    "waystones", "torchmaster",
     # 科技 Create 系
     "create", "createaddition",
     "copycats", "create-connected", "create-diesel-generators",
@@ -62,7 +62,7 @@ ROOTS = [
     # 能源/存储
     "powah", "pipez", "ae2",
     # 魔法
-    "ars-nouveau", "occultism", "botania", "irons-spells-n-spellbooks", "irons-lib",
+    "ars-nouveau", "irons-spells-n-spellbooks", "irons-lib", "ars-creo",
     # 冒险
     "terralith", "when-dungeons-arise", "yungs-better-dungeons",
     "yungs-better-mineshafts", "yungs-better-strongholds",
@@ -73,10 +73,11 @@ ROOTS = [
     "ice-and-fire-dragons", "citadel",
     # 女仆线
     "touhou-little-maid", "tinkers-construct", "maidsconstruct",
+    "patchouli",  # 龙女同伴(dragonmaid)的前置，必须显式带上
     # 生趣/装饰/键位
     "new-visual-keybing", "spawn-mod", "beadcraft",
     # 从 1.21.1 包移植（换 1.20.1 版本）
-    "alexs-mobs", "ars-creo", "fowlplay", "overflowing-bars",
+    "alexs-mobs", "fowlplay", "overflowing-bars",
     "yacl", "architectury-api", "puzzles-lib",
 ]
 
@@ -188,7 +189,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.3.2",
+        "versionId": "0.4.1",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
         "files": files,
@@ -200,7 +201,7 @@ def build():
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
-    mrpack = os.path.join(BUILD, "mcpack-0.3.2.mrpack")
+    mrpack = os.path.join(BUILD, "mcpack-0.4.1.mrpack")
     with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
         if os.path.isdir(OVR):
