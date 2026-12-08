@@ -6,6 +6,9 @@ import sys
 D = sys.argv[1] if len(sys.argv) > 1 else r"E:\永幻系统\资源\游戏\mincareft\整合包\自制\起点Origin\mods"
 
 MAP = {
+    "saintsdragons": "圣龙传说",
+    "xplus-keyhints": "KeyHints快捷键",
+    "kaiju_calamity": "怪兽浩劫",
     "inventoryprofilesnext": "一键整理",
     "libipn": "一键整理前置",
     "entity_model_features": "实体模型功能",

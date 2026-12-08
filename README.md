@@ -14,11 +14,11 @@ Java 17，启动器一般会自己装。
 
 ### PCL2 / HMCL（推荐）
 
-把 `mcpack-0.6.1.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
+把 `mcpack-0.6.2.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
 
 ### Prism Launcher / Modrinth App
 
-添加实例 → 从文件导入 → 选 `mcpack-0.6.1.mrpack`。
+添加实例 → 从文件导入 → 选 `mcpack-0.6.2.mrpack`。
 
 ### 手动装
 
@@ -66,6 +66,7 @@ Create 第一台机器是安山岩机。水车带磨石，早期材料基本够�
 
 ## 更新
 
+- **0.6.2** 加圣龙传说、XPlus KeyHints 快捷键提示、Kaiju Calamity 怪兽浩劫；95 个
 - **0.6.1** 鼠标手势换成 Inventory Profiles Next，整理和滚轮/拖拽手势一并接管，去掉 Mouse Tweaks；92 个
 - **0.6.0** 任务书扩成 5 章：生存起步 → 机械动力 → 能源存储 → 魔法 → 屠龙，章与章之间有依赖；91 个
 - **0.5.1** 加 Entity Model Features、Entity Texture Features 和 Fresh Animations 资源包，小人动作和眨眼；91 个

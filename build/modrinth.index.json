@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.6.1",
+  "versionId": "0.6.2",
   "name": "起点 Origin",
   "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
   "files": [
@@ -876,6 +876,21 @@
       "fileSize": 3185275
     },
     {
+      "path": "mods/saintsdragons-0.9.88+forge-1.20.1.jar",
+      "hashes": {
+        "sha1": "b77b6c44a7e836d3837aa0ab5d485f666b7648d3",
+        "sha512": "94e17d6d675e27bbcc23853fab84f2d249621e11b8ed90e52b2c21c1b156d10066d945a1b9fb82a965fbf4c349c09b186e102e30ebb497d49a6e9780774020e7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/rjcsjwEU/versions/GF1ycXQz/saintsdragons-0.9.88%2Bforge-1.20.1.jar"
+      ],
+      "fileSize": 29546843
+    },
+    {
       "path": "mods/touhoulittlemaid-1.5.3-forge+mc1.20.1.jar",
       "hashes": {
         "sha1": "9097a2a57e7ed639bca072dd62e4a9257e86db89",
@@ -949,6 +964,21 @@
         "https://cdn.modrinth.com/data/jUO7wMKn/versions/tLkMNrwQ/New%20Visual%20Keybing-1.20.1-forge-0.6.16.jar"
       ],
       "fileSize": 451319
+    },
+    {
+      "path": "mods/xplus-keyhints-1.2.0-forge-mc1.20.1.jar",
+      "hashes": {
+        "sha1": "cf3b1732adc1733b1fee06c268f9ef02da2d935a",
+        "sha512": "ff83dbea6ab0dbb4b10ae13bc612608dbf7d72d6ce3c8f463fa410cf0ec2f5b268058418a763eb76f04845b2ef9a8b60ba34c7c378f548e89dd4c166a557290f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fdlt0IBB/versions/8uCjJ4uA/xplus-keyhints-1.2.0-forge-mc1.20.1.jar"
+      ],
+      "fileSize": 2621872
     },
     {
       "path": "mods/spawn-4.0.8-1.20.1.jar",
@@ -1384,6 +1414,21 @@
         "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar"
       ],
       "fileSize": 252579
+    },
+    {
+      "path": "mods/kaiju_calamity-1.0.0.jar",
+      "hashes": {
+        "sha1": "9dd0623cf3f41e89e699ff66ea7b75b7f1b8a097",
+        "sha512": "4bbe6ba3bbdd63ba6b654bbd701b9f05af54570cc6b8e55e6e3757535349a5cd44531c6eb035f60191be526024d7b2ac2185fa40d53b953604ede2ae2822f7b7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/6987/275/kaiju_calamity-1.0.0.jar"
+      ],
+      "fileSize": 27864977
     }
   ],
   "dependencies": {

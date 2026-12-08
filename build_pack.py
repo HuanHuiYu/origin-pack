@@ -45,6 +45,14 @@ EXTRA = [
         "size": 252579,
         "title": "FTB Teams",
     },
+    {
+        "file": "kaiju_calamity-1.0.0.jar",
+        "url": "https://edge.forgecdn.net/files/6987/275/kaiju_calamity-1.0.0.jar",
+        "sha1": "9dd0623cf3f41e89e699ff66ea7b75b7f1b8a097",
+        "sha512": "4bbe6ba3bbdd63ba6b654bbd701b9f05af54570cc6b8e55e6e3757535349a5cd44531c6eb035f60191be526024d7b2ac2185fa40d53b953604ede2ae2822f7b7",
+        "size": 27864977,
+        "title": "Kaiju Calamity 怪兽浩劫",
+    },
 ]
 
 ROOTS = [
@@ -75,13 +83,13 @@ ROOTS = [
     "yungs-better-desert-temples", "yungs-better-witch-huts",
     "yungs-better-nether-fortresses",
     "better-combat", "simply-swords", "artifacts",
-    # 冰火龙线
-    "ice-and-fire-dragons", "citadel",
+    # 冰火龙线 / 圣龙传说
+    "ice-and-fire-dragons", "citadel", "saints-dragons",
     # 女仆线
     "touhou-little-maid", "tinkers-construct", "maidsconstruct",
     "patchouli",  # 龙女同伴(dragonmaid)的前置，必须显式带上
     # 生趣/装饰/键位
-    "new-visual-keybing", "spawn-mod", "beadcraft",
+    "new-visual-keybing", "xplus-keyhints", "spawn-mod", "beadcraft",
     # 从 1.21.1 包移植（换 1.20.1 版本）
     "alexs-mobs", "fowlplay", "overflowing-bars",
     "yacl", "architectury-api", "puzzles-lib",
@@ -195,7 +203,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.6.1",
+        "versionId": "0.6.2",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,
