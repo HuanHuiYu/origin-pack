@@ -1,6 +1,6 @@
 # 起点 Origin
 
-1.20.1 / Forge 47.4.29 / 89 个 mod / 自带一个光影
+1.20.1 / Forge 47.4.29 / 91 个 mod / 自带一个光影和一套动作资源包
 
 科技主线是 Create，魔法是 Ars Nouveau、神秘学和植物魔法，冒险有冰火传说和一堆地牢，加森罗厨房管饭、女仆会炒菜，村子之间自动修路。
 
@@ -14,16 +14,16 @@ Java 17，启动器一般会自己装。
 
 ### PCL2 / HMCL（推荐）
 
-把 `mcpack-0.5.0.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
+把 `mcpack-0.5.1.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
 
 ### Prism Launcher / Modrinth App
 
-添加实例 → 从文件导入 → 选 `mcpack-0.5.0.mrpack`。
+添加实例 → 从文件导入 → 选 `mcpack-0.5.1.mrpack`。
 
 ### 手动装
 
 1. 新建 1.20.1 Forge 47.4.29 实例
-2. 打开 `docs/MODLIST.md`，按文件名把 89 个 jar 全下下来，丢进 mods 目录
+2. 打开 `docs/MODLIST.md`，按文件名把 91 个 jar 全下下来，丢进 mods 目录
 3. 把 `docs` 里提到的光影丢进 shaderpacks 目录
 4. 启动
 
@@ -43,7 +43,8 @@ Java 17，启动器一般会自己装。
 - **村庄**：Civillis（建筑多了不刷怪）、RoadWeaver（村子之间自动连路）、村庄地平线（村民住好房子）
 - **生物**：Alex's Mobs 和它的怪、Fowlplay 的鸟、生灭之界，生命条显示增强
 - **联动**：Ars Creo（用 Create 的机械给 Ars 供能）
-- **优化**：Embeddium、Oculus、ModernFix、EntityCulling、FerriteCore、ImmediatelyFast、Clumps
+- **优化/画面**：Embeddium、Oculus、ModernFix、EntityCulling、FerriteCore、ImmediatelyFast、Clumps、Entity Model Features 和 Entity Texture Features（FA 动作/眨眼资源包靠它俩）
+- **资源包**：Fresh Animations 1.11.2，进游戏 `选项 → 资源包` 启用，小人会动、会眨眼
 
 完整清单：`docs/MODLIST.md`。光影和材质：`docs/EXTRAS.md`。
 
@@ -63,6 +64,7 @@ Create 第一台机器是安山岩机。水车带磨石，早期材料基本够�
 
 ## 更新
 
+- **0.5.1** 加 Entity Model Features、Entity Texture Features 和 Fresh Animations 资源包，小人动作和眨眼；91 个
 - **0.5.0** 加回神秘学和植物魔法；新增森罗厨房、女仆餐厅、女仆仓管、Civillis、RoadWeaver、村庄地平线，89 个
 - **0.4.1** 精简：去掉旅行者背包（和精妙背包重复）、Corpse、神秘学、植物魔法，魔法线收敛成 Ars Nouveau + 铁的法术；补回 patchouli（龙女同伴要），79 个
 - **0.3.2** 从 1.21.1 的「新模拟大都市」包里挑了 7 个能用在 1.20.1 的（Alex's Mobs、Ars Creo、Fowlplay、溢出条等），84 个

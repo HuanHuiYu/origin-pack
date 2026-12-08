@@ -2,6 +2,8 @@
 
 包里带了一个光影：`ComplementaryUnbound_r5.8.1.zip`，取自「新：模拟大都市」。进游戏 `选项 → 视频设置 → 光影包` 直接能选。
 
+还带了一套资源包：`FreshAnimations_v1.11.2_1.20+.zip`（小人走路、挥手、眨眼）。它靠 mods 里的 Entity Model Features 和 Entity Texture Features 驱动，两个都在包里。进游戏 `选项 → 资源包` 启用。
+
 核显跑会掉帧，卡就按 K 关掉。想换别的：
 
 - 光影：放进 `.minecraft\shaderpacks\`
