@@ -75,6 +75,9 @@ ROOTS = [
     "touhou-little-maid", "tinkers-construct", "maidsconstruct",
     # 生趣/装饰/键位
     "new-visual-keybing", "spawn-mod", "beadcraft",
+    # 从 1.21.1 包移植（换 1.20.1 版本）
+    "alexs-mobs", "ars-creo", "fowlplay", "overflowing-bars",
+    "yacl", "architectury-api", "puzzles-lib",
 ]
 
 def get(url):
@@ -103,14 +106,18 @@ def pick_file(v):
 def forge_version():
     url = "https://maven.minecraftforge.net/net/minecraftforge/forge/maven-metadata.xml"
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=45) as r:
-        root = ET.fromstring(r.read())
-    vs = [v.text for v in root.iter("version") if v.text and v.text.startswith("1.20.1-")]
-    if not vs:
-        return "47.2.0"
-    def key(s):
-        return tuple(int(x) for x in s.split("-")[1].split("."))
-    return max(vs, key=key).split("-", 1)[1]
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            root = ET.fromstring(r.read())
+        vs = [v.text for v in root.iter("version") if v.text and v.text.startswith("1.20.1-")]
+        if not vs:
+            return "47.4.29"
+        def key(s):
+            return tuple(int(x) for x in s.split("-")[1].split("."))
+        return max(vs, key=key).split("-", 1)[1]
+    except Exception as e:
+        print("  forge metadata unavailable, fallback 47.4.29:", str(e)[:80])
+        return "47.4.29"
 
 def build():
     entries = {}       # project_id -> dict
@@ -181,7 +188,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.3.1",
+        "versionId": "0.3.2",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
         "files": files,
@@ -193,7 +200,7 @@ def build():
     with open(idx_path, "w", encoding="utf-8") as fh:
         json.dump(index, fh, ensure_ascii=False, indent=2)
 
-    mrpack = os.path.join(BUILD, "mcpack-0.3.1.mrpack")
+    mrpack = os.path.join(BUILD, "mcpack-0.3.2.mrpack")
     with zipfile.ZipFile(mrpack, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, ensure_ascii=False, indent=2))
         if os.path.isdir(OVR):

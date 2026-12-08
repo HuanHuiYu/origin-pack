@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.3.1",
+  "versionId": "0.3.2",
   "name": "起点 Origin",
   "summary": "Create 主线 + Ars/Botania 魔法 + 冰火龙女 + 结构冒险 + 任务书，1.20.1 Forge",
   "files": [
@@ -831,6 +831,111 @@
       "fileSize": 4389456
     },
     {
+      "path": "mods/alexsmobs-1.22.9.jar",
+      "hashes": {
+        "sha1": "dbf93d2f1da19e16739e91e8ea0fc6f4bc2f228f",
+        "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar"
+      ],
+      "fileSize": 26350793
+    },
+    {
+      "path": "mods/ars_creo-1.20.1-4.3.0.jar",
+      "hashes": {
+        "sha1": "f622f585fb6421897b0f7c5859731188f7239a01",
+        "sha512": "129eb19573d2aadc778c06694a754ff587fc2a519f94296442d327584f4526186730008ee9c4e80dbba6df57a6737f5e5f05f4da3bc76e197e19e395867450b0"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fZ324GMc/versions/bLLhDnY2/ars_creo-1.20.1-4.3.0.jar"
+      ],
+      "fileSize": 71944
+    },
+    {
+      "path": "mods/fowlplay-1.2.4+1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "e6167e2e3e2ee01542ef3f1bac52561b0b7aa3f4",
+        "sha512": "33fd71fcee740b05dbc7c2a697ef286ea883f39bf1c1300b787f5b34598d85d6dfa5ef6aa7c77881f5ed4129af60b2aac99e84726e7cddf25acd015c2480d5f6"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/WpXfePbg/versions/IPhUUVmH/fowlplay-1.2.4%2B1.20.1-forge.jar"
+      ],
+      "fileSize": 3297468
+    },
+    {
+      "path": "mods/OverflowingBars-v8.0.1-1.20.1-Forge.jar",
+      "hashes": {
+        "sha1": "047ac47549ae0a21b05f70d74bcf436ee0221eef",
+        "sha512": "4854cac7069e1140dd9b567e04414c0acc865f66433b7c8cb79269e4c1a20c38f30b2d393e9920ff7f9c732fdf01408a22b07f5d1532756623072470dfc24248"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XD7XOrAF/versions/w90XIUWB/OverflowingBars-v8.0.1-1.20.1-Forge.jar"
+      ],
+      "fileSize": 73689
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "644731e321c53a35a0b3177a3cc6347fe38002f4",
+        "sha512": "7fdd923ae94c1ada9bf0524f21cdfbb4f870ea93b26d02f369829585892fc5a2f61e60f43a6686ee611ff11bde8f123f178279e2de453c8fb320264153a0e8d9"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar"
+      ],
+      "fileSize": 1105891
+    },
+    {
+      "path": "mods/architectury-9.2.14-forge.jar",
+      "hashes": {
+        "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+        "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
+      ],
+      "fileSize": 580602
+    },
+    {
+      "path": "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar",
+      "hashes": {
+        "sha1": "d2e79bc84f0f2e75e3212ab236af08528117b213",
+        "sha512": "232c7c052c32d07bbb9daa02e16eab3ff45d41cf91488dca79e099965cb33983b09554c758c7e0df0516c33a9327880068ceb167ed3f0df60d590588aad55d99"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/QAGBst4M/versions/hOfDHA4g/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+      ],
+      "fileSize": 1790007
+    },
+    {
       "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
       "hashes": {
         "sha1": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
@@ -919,21 +1024,6 @@
         "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar"
       ],
       "fileSize": 1181413
-    },
-    {
-      "path": "mods/architectury-9.2.14-forge.jar",
-      "hashes": {
-        "sha1": "a52918a500ff421180a1cbd1a0cabee712134ec4",
-        "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar"
-      ],
-      "fileSize": 580602
     },
     {
       "path": "mods/guideme-20.1.15.jar",
@@ -1056,21 +1146,6 @@
       "fileSize": 181437
     },
     {
-      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
-      "hashes": {
-        "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
-        "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar"
-      ],
-      "fileSize": 5418741
-    },
-    {
       "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
       "hashes": {
         "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
@@ -1084,6 +1159,21 @@
         "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
       ],
       "fileSize": 2397175
+    },
+    {
+      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "hashes": {
+        "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
+        "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar"
+      ],
+      "fileSize": 5418741
     },
     {
       "path": "mods/Mantle-1.20.1-1.11.128.jar",

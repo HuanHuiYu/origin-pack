@@ -1,6 +1,6 @@
-# 模组清单（0.3.0，78 个）
+# 模组清单（0.3.2，84 个）
 
-从 `mcpack-0.3.0.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
+从 `mcpack-0.3.2.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
 
 | # | 文件名 | 来源 | 下载 |
 |---|---|---|---|
@@ -59,26 +59,32 @@
 | 53 | `New Visual Keybing-1.20.1-forge-0.6.16.jar` | Modrinth | https://cdn.modrinth.com/data/jUO7wMKn/versions/tLkMNrwQ/New%20Visual%20Keybing-1.20.1-forge-0.6.16.jar |
 | 54 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
 | 55 | `beadcraft-1.20.1-forge-0.1.6bata.jar` | Modrinth | https://cdn.modrinth.com/data/axSQ254l/versions/R8Ax5Q2V/beadcraft-1.20.1-forge-0.1.6bata.jar |
-| 56 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
-| 57 | `Searchables-forge-1.20.1-1.0.3.jar` | Modrinth | https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar |
-| 58 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar |
-| 59 | `balm-forge-1.20.1-7.3.44.jar` | Modrinth | https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar |
-| 60 | `CreateDragonsPlus-1.11.9.jar` | Modrinth | https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar |
-| 61 | `cloth-config-11.1.136-forge.jar` | Modrinth | https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar |
-| 62 | `architectury-9.2.14-forge.jar` | Modrinth | https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar |
-| 63 | `guideme-20.1.15.jar` | Modrinth | https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar |
-| 64 | `curios-forge-5.14.1+1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar |
-| 65 | `SmartBrainLib-forge-1.20.1-1.15.jar` | Modrinth | https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar |
-| 66 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
-| 67 | `geckolib-forge-1.20.1-4.8.6.jar` | Modrinth | https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar |
-| 68 | `Patchouli-1.20.1-85-FORGE.jar` | Modrinth | https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar |
-| 69 | `YungsApi-1.20-Forge-4.0.6.jar` | Modrinth | https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar |
-| 70 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
-| 71 | `fzzy_config-0.7.7+1.20.1+forge.jar` | Modrinth | https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar |
-| 72 | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar |
-| 73 | `Mantle-1.20.1-1.11.128.jar` | Modrinth | https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar |
-| 74 | `kotlinforforge-4.12.0-all.jar` | Modrinth | https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar |
-| 75 | `dragonmaid-1.2.8.jar` | CurseForge | https://edge.forgecdn.net/files/9868/293/dragonmaid-1.2.8.jar |
-| 76 | `ftb-library-forge-2001.2.13.jar` | CurseForge | https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar |
-| 77 | `ftb-quests-forge-2001.4.22.jar` | CurseForge | https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar |
-| 78 | `ftb-teams-forge-2001.3.2.jar` | CurseForge | https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar |
+| 56 | `alexsmobs-1.22.9.jar` | Modrinth | https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar |
+| 57 | `ars_creo-1.20.1-4.3.0.jar` | Modrinth | https://cdn.modrinth.com/data/fZ324GMc/versions/bLLhDnY2/ars_creo-1.20.1-4.3.0.jar |
+| 58 | `fowlplay-1.2.4+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/WpXfePbg/versions/IPhUUVmH/fowlplay-1.2.4%2B1.20.1-forge.jar |
+| 59 | `OverflowingBars-v8.0.1-1.20.1-Forge.jar` | Modrinth | https://cdn.modrinth.com/data/XD7XOrAF/versions/w90XIUWB/OverflowingBars-v8.0.1-1.20.1-Forge.jar |
+| 60 | `yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar |
+| 61 | `architectury-9.2.14-forge.jar` | Modrinth | https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar |
+| 62 | `PuzzlesLib-v8.1.36-1.20.1-Forge.jar` | Modrinth | https://cdn.modrinth.com/data/QAGBst4M/versions/hOfDHA4g/PuzzlesLib-v8.1.36-1.20.1-Forge.jar |
+| 63 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
+| 64 | `Searchables-forge-1.20.1-1.0.3.jar` | Modrinth | https://cdn.modrinth.com/data/fuuu3xnx/versions/PM9yAW1G/Searchables-forge-1.20.1-1.0.3.jar |
+| 65 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar |
+| 66 | `balm-forge-1.20.1-7.3.44.jar` | Modrinth | https://cdn.modrinth.com/data/MBAkmtvl/versions/dDN38ae7/balm-forge-1.20.1-7.3.44.jar |
+| 67 | `CreateDragonsPlus-1.11.9.jar` | Modrinth | https://cdn.modrinth.com/data/dzb1a5WV/versions/eMalpJtP/CreateDragonsPlus-1.11.9.jar |
+| 68 | `cloth-config-11.1.136-forge.jar` | Modrinth | https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar |
+| 69 | `guideme-20.1.15.jar` | Modrinth | https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar |
+| 70 | `curios-forge-5.14.1+1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar |
+| 71 | `SmartBrainLib-forge-1.20.1-1.15.jar` | Modrinth | https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar |
+| 72 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
+| 73 | `geckolib-forge-1.20.1-4.8.6.jar` | Modrinth | https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar |
+| 74 | `Patchouli-1.20.1-85-FORGE.jar` | Modrinth | https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar |
+| 75 | `YungsApi-1.20-Forge-4.0.6.jar` | Modrinth | https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar |
+| 76 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
+| 77 | `fzzy_config-0.7.7+1.20.1+forge.jar` | Modrinth | https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar |
+| 78 | `SimplyTooltips-forge-0.1.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar |
+| 79 | `Mantle-1.20.1-1.11.128.jar` | Modrinth | https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar |
+| 80 | `kotlinforforge-4.12.0-all.jar` | Modrinth | https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar |
+| 81 | `dragonmaid-1.2.8.jar` | CurseForge | https://edge.forgecdn.net/files/9868/293/dragonmaid-1.2.8.jar |
+| 82 | `ftb-library-forge-2001.2.13.jar` | CurseForge | https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar |
+| 83 | `ftb-quests-forge-2001.4.22.jar` | CurseForge | https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar |
+| 84 | `ftb-teams-forge-2001.3.2.jar` | CurseForge | https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar |
