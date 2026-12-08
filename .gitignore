@@ -2,6 +2,7 @@
 .minecraft/
 _mods_hold/
 jre17/
+jre17.zip
 test-run.log
 
 # Python
@@ -11,13 +12,12 @@ __pycache__/
 # 系统
 Thumbs.db
 desktop.ini
-jre17.zip
+
+# 构建产物
 build/cache/
-build/mcpack-0.1.0.mrpack
-build/mcpack-0.2.0.mrpack
+build/*.mrpack
+build/modrinth.index.json
 
 # 发布物与缓存
 dist/
 extras_cache.json
-build/mcpack-0.3.0.mrpack
-build/*.mrpack
