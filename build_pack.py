@@ -53,6 +53,14 @@ EXTRA = [
         "size": 27864977,
         "title": "Kaiju Calamity 怪兽浩劫",
     },
+    {
+        "file": "ZZ.JJThunder_To_The_Max_1.20.1_v0.2.0.jar",
+        "url": "https://edge.forgecdn.net/files/5393/334/ZZ.JJThunder_To_The_Max_1.20.1_v0.2.0.jar",
+        "sha1": "6d03410fa5ea72161868757cb3e09b60f868a80f",
+        "sha512": "446d1318ce51aaa7177494984e5fc8cb7b73d8e1562c501a989607584588b602a044582e39059dd5b0f80701f164c69acef097a390fc036770fc05c59b6de2ea",
+        "size": 108390,
+        "title": "JJThunder To The Max",
+    },
 ]
 
 ROOTS = [
@@ -78,11 +86,13 @@ ROOTS = [
     "civillis", "civillis-technology-compatibility",
     "roadweaver", "village-horizons-plus",
     # 冒险
-    "terralith", "when-dungeons-arise", "yungs-better-dungeons",
+    "terralith", "geophilic", "tectonic", "lithostitched", "giant-natural-additions",
+    "streams-reflowing", "particle-rain",
+    "when-dungeons-arise", "yungs-better-dungeons",
     "yungs-better-mineshafts", "yungs-better-strongholds",
     "yungs-better-desert-temples", "yungs-better-witch-huts",
     "yungs-better-nether-fortresses",
-    "better-combat", "simply-swords", "artifacts",
+    "better-combat", "simply-swords", "artifacts", "mowzies-mobs",
     # 冰火龙线 / 圣龙传说
     "ice-and-fire-dragons", "citadel", "saints-dragons",
     # 女仆线
@@ -90,6 +100,7 @@ ROOTS = [
     "patchouli",  # 龙女同伴(dragonmaid)的前置，必须显式带上
     # 生趣/装饰/键位
     "new-visual-keybing", "xplus-keyhints", "spawn-mod", "beadcraft",
+    "ksyxis", "respawning-animals",
     # 从 1.21.1 包移植（换 1.20.1 版本）
     "alexs-mobs", "fowlplay", "overflowing-bars",
     "yacl", "architectury-api", "puzzles-lib",
@@ -203,7 +214,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.6.2",
+        "versionId": "0.6.4",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,
