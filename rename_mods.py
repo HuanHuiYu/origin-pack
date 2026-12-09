@@ -214,6 +214,10 @@ MAP = {
     "structure_gel": "结构凝胶前置",
     "geckolib": "GeckoLib前置",
     "glodium": "Glodium前置",
+    "elytra-slot": "鞘翅槽",
+    "elytraslot": "鞘翅槽",
+    "skinlayers3d": "3D皮肤层",
+    "caelus": "Caelus前置",
 }
 
 pairs = sorted(MAP.items(), key=lambda kv: -len(kv[0]))

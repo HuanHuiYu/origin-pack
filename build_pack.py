@@ -92,6 +92,7 @@ ROOTS = [
     "create", "createaddition",
     "copycats", "create-connected", "create-diesel-generators",
     "create-enchantment-industry", "create-central-kitchen", "farmers-delight",
+    "elytra-slot", "3dskinlayers",
     # 能源/存储
     "powah", "pipez", "ae2",
     # 魔法
