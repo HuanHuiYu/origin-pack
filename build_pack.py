@@ -85,7 +85,7 @@ ROOTS = [
     "immediatelyfast", "clumps", "attributefix",
     "entity-model-features", "entitytexturefeatures",
     # 界面/实用
-    "jei", "jade", "xaeros-minimap", "xaeros-world-map", "appleskin",
+    "jei", "mezzconfig", "jade", "xaeros-minimap", "xaeros-world-map", "appleskin",
     "libipn", "inventory-profiles-next", "controlling", "sophisticated-backpacks",
     "waystones", "torchmaster",
     # 科技 Create 系
@@ -122,6 +122,18 @@ ROOTS = [
     # 从 1.21.1 包移植（换 1.20.1 版本）
     "alexs-mobs", "fowlplay", "overflowing-bars",
     "yacl", "architectury-api", "puzzles-lib",
+    # 扩展模组（0.9.0）
+    "create-new-age", "create-framed", "create_oxidized", "create-big-cannons",
+    "create-railways-navigator", "dragonlib",
+    "ars-additions", "ars-artifice", "ars-controle", "ars-caelum",
+    "touhou-little-maid-spell", "spice-of-life-maid", "touhou-little-maid-heart-pact",
+    "tlm-attributedisplay",
+    "applied-energistics-2-wireless-terminals", "polymorphic-energistics",
+    "extended-ae", "merequester",
+    "aether-lost-content", "aether-enhanced-extinguishing", "aether-protect-your-moa",
+    "the-twilight-forest-dungeons-villages", "twilight-treehouses",
+    "irons-spellbooks-arcane-essence-blocks", "irons-spells-n-spellbooks-dynamic-skill-trees",
+    "croptania", "butchery-alexs-mobs-addon",
     # 天境 / 生物群系（用户要求天境与暮色森林都加）
     "aether", "deep-aether", "biomes-o-plenty",
     # 生活与风貌扩充（用户"能加就加"）
@@ -245,7 +257,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.8.0",
+        "versionId": "0.1.0",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,
