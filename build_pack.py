@@ -69,6 +69,14 @@ EXTRA = [
         "size": 108390,
         "title": "JJThunder To The Max",
     },
+    {
+        "file": "twilightforest-1.20.1-4.3.2508-universal.jar",
+        "url": "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+        "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+        "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c",
+        "size": 23332091,
+        "title": "The Twilight Forest 暮色森林",
+    },
 ]
 
 ROOTS = [
@@ -114,6 +122,19 @@ ROOTS = [
     # 从 1.21.1 包移植（换 1.20.1 版本）
     "alexs-mobs", "fowlplay", "overflowing-bars",
     "yacl", "architectury-api", "puzzles-lib",
+    # 天境 / 生物群系（用户要求天境与暮色森林都加）
+    "aether", "deep-aether", "biomes-o-plenty",
+    # 生活与风貌扩充（用户"能加就加"）
+    "immersive-aircraft", "exposure", "natures-compass", "carry-on",
+    "construction-wand", "torcherino", "enchanting-infuser", "polymorph",
+    "touhou-little-maid-epistalove", "oelib", "contact-loverekindled", "maidusehandcrank", "brewin-and-chewin",
+    "thirst-was-taken", "immersive-melodies", "immersive-paintings",
+    "dynamic-fps", "search-on-mcmod",
+    # 乐事
+    "coffee-delight", "corn-delight", "crabbers-delight", "cultural-delights",
+    "cuisine-delight", "ends-delight", "fruits-delight", "more-delight",
+    "mooncake-delight", "oceans-delight", "aquaculture-delight",
+    "crate-delight", "ramadan-delight", "display-delight", "twilight-delight",
 ]
 
 def get(url):
@@ -224,7 +245,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.7.1",
+        "versionId": "0.8.0",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,

@@ -1,6 +1,6 @@
 # 起点 Origin
 
-1.20.1 / Forge 47.4.29 / 112 个 mod / 自带一个光影和一套动作包
+1.20.1 / Forge 47.4.29 / 153 个 mod / 自带一个光影和一套动作包
 
 科技主线是 Create，魔法是 Ars Nouveau 加植物魔法，冒险有冰火传说、圣龙传说、怪兽浩劫和一串地牢，地形是 Terralith + Tectonic + JJThunder 叠出来的大世界。外加一个会打铁的女仆。
 
@@ -14,16 +14,16 @@ Java 17，启动器一般会自己装。
 
 ### PCL2 / HMCL（推荐）
 
-把 `mcpack-0.7.0.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
+把 `mcpack-0.8.0.mrpack` 拖进启动器窗口，或者走「实例 → 导入整合包」选这个文件。等它把 mod 下完，启动。
 
 ### Prism Launcher / Modrinth App
 
-添加实例 → 从文件导入 → 选 `mcpack-0.7.0.mrpack`。
+添加实例 → 从文件导入 → 选 `mcpack-0.8.0.mrpack`。
 
 ### 手动装
 
 1. 新建 1.20.1 Forge 47.4.29 实例
-2. 打开 `docs/MODLIST.md`，按文件名把 112 个 jar 全下下来，丢进 mods 目录
+2. 打开 `docs/MODLIST.md`，按文件名把 153 个 jar 全下下来，丢进 mods 目录
 3. 把 `docs/EXTRAS.md` 里的光影和资源包丢进对应目录
 4. 启动
 
@@ -66,6 +66,7 @@ Create 第一台机器是安山岩机。水车带磨石，早期材料基本够�
 
 ## 更新
 
+- **0.8.0** 按「能加就加」补天境、深入天境、暮色森林、超多生物群系、乐事与生活饰品，153 个
 - **0.7.1** 心晶换掉，改用生活调味料·胡萝卜版（吃新食物涨血上限）
 - **0.7.0** 加龙之进化（配 CodeChicken Lib、Brandons Core）、拔刀剑、简单幸运方块、心晶、自由视角，112 个
 - **0.6.4** 加莫兹的生物、JJThunder 地形、Tectonic、Geophilic、溪流瀑布、巨型景观、粒子雨、Ksyxis，补上地形前置 lithostitched，105 个

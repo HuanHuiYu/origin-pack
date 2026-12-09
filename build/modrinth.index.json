@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.1",
+  "versionId": "0.8.0",
   "name": "起点 Origin",
   "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
   "files": [
@@ -276,19 +276,19 @@
       "fileSize": 115280
     },
     {
-      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
+      "path": "mods/sophisticatedbackpacks-1.20.1-3.26.25.2280.jar",
       "hashes": {
-        "sha1": "4055b5ab15d1bd42042a532fae0fbfabc56ca905",
-        "sha512": "ad10b3c8f7fbdc00eca4f9e0c73c6d9fcaaa53377aef7740abf2bef662ccbe8703b5bd5cd19627a463cdc4197df4d4a0eee85185594f2fbfee3a822318a376d7"
+        "sha1": "c95352b7e0a52336c58dff31af281488d577982e",
+        "sha512": "fc222bc5bf22f7d5e834898dd387d6eedf79eebbadf1b4c0a3a7ea4f2f88b31c0c65883ebf5eb55a8c9e3ee9565948793735b49f97ed45f9bd0e31a1e9068fed"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/TyCTlI4b/versions/CYzgk0So/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar"
+        "https://cdn.modrinth.com/data/TyCTlI4b/versions/l3aQXtJq/sophisticatedbackpacks-1.20.1-3.26.25.2280.jar"
       ],
-      "fileSize": 1350435
+      "fileSize": 1350444
     },
     {
       "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
@@ -1326,6 +1326,546 @@
       "fileSize": 1790007
     },
     {
+      "path": "mods/aether-1.20.1-1.5.2-neoforge.jar",
+      "hashes": {
+        "sha1": "e2fdd161f35ca1b6db774906e88e266d7f12eab6",
+        "sha512": "60b23e439b244645eafda5f3ddd620ac37e94bd75441d2deea9c328e1e154362f48b08aff1959849a7428ae7664422723fdbdb12aaeddfd56409ba4b54a7eaaf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YhmgMVyu/versions/2411kUqF/aether-1.20.1-1.5.2-neoforge.jar"
+      ],
+      "fileSize": 39746073
+    },
+    {
+      "path": "mods/deep_aether-1.20.1-1.1.7.jar",
+      "hashes": {
+        "sha1": "3f0240c6ae68eb55a16173d22c06689e78442f06",
+        "sha512": "9889ca280247a39d0053eeb25da8979bb57b48069428c95a546453cba63b1d3444fce8b63c73ab20fb96741b9e8d4cf98adc44aa61a234c6c3eec187454af7b5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gcHIih5B/versions/IE1ZMRN3/deep_aether-1.20.1-1.1.7.jar"
+      ],
+      "fileSize": 40503987
+    },
+    {
+      "path": "mods/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+      "hashes": {
+        "sha1": "f6ffd20b9825c4a69d93af7caed701a60bf804b5",
+        "sha512": "d23b4526f80ed88b9253b4cb28f9f2675744dcabfee9e19f3e33f5870b84b7fa1e3104ff1201d0b4408d6a8354195cbedee1ed42100c9778e1ffd32ddab5e55e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/HXF82T3G/versions/jxUqRzSD/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar"
+      ],
+      "fileSize": 22381010
+    },
+    {
+      "path": "mods/immersive_aircraft-1.5.0+1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "dceb59fc5dbfa30625bfa56256480708e0c58419",
+        "sha512": "3c51cc0e056543226c6768117f88201921613df044bb344527855e368573e5f23a88bca890ea10a236f372fca8fdf5c8424d972e57d699134474b6e3f601cc13"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/x3HZvrj6/versions/aDUlOdzA/immersive_aircraft-1.5.0%2B1.20.1-forge.jar"
+      ],
+      "fileSize": 2441036
+    },
+    {
+      "path": "mods/exposure-forge-1.20.1-1.9.24.jar",
+      "hashes": {
+        "sha1": "5af123b2ac6e553d7fbd13491487b8e35a9b621d",
+        "sha512": "1308f6b01cc763971c83f20420d30f94fe58d7a1c274618ab45a8a8a7657dab24679800bf22acf49df96bd5dacee372e910e747d84fe1892b62703bb7a29676b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hB899VmG/versions/vPrmURi1/exposure-forge-1.20.1-1.9.24.jar"
+      ],
+      "fileSize": 2249680
+    },
+    {
+      "path": "mods/NaturesCompass-1.20.1-1.12.0-forge.jar",
+      "hashes": {
+        "sha1": "a8589de59cdd8fed9c29610e624063a2990e422b",
+        "sha512": "885671553f322c3125557343a66260b0723e6ad474d6786b1f252712162fee6175666f6ec640969dd9e0e09a26e95a69c3ab3626d78341644d3c0c86a244939c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/fPetb5Kh/versions/eRSDvCjN/NaturesCompass-1.20.1-1.12.0-forge.jar"
+      ],
+      "fileSize": 227495
+    },
+    {
+      "path": "mods/carryon-forge-1.20.1-2.1.2.7.jar",
+      "hashes": {
+        "sha1": "9999714ca3dd2f2401f0396ca44f3b27c3784c4f",
+        "sha512": "4f75afb703dd71c322d4e2e27d28d7ab4afeb0c242bcee6d1eb5fef59ee4347352f1ca55f1826743957d2e95a951ed13884356485b0a979b14010915079e2c29"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/joEfVgkn/versions/edGQD16r/carryon-forge-1.20.1-2.1.2.7.jar"
+      ],
+      "fileSize": 439457
+    },
+    {
+      "path": "mods/constructionwand-1.20.1-2.11.jar",
+      "hashes": {
+        "sha1": "80bd5223cd8984dc1038cb9f2d1cb6b97f31998a",
+        "sha512": "a029f801dbcfacd230650fd018f7424535454fb2062d796cbe9cd622a9fe4ae80cb0d7883faa2775c27ed73a21dffbadb44ddc32ce1293ec098654393e7b1c95"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/bV2crgLh/versions/XCgKj8gL/constructionwand-1.20.1-2.11.jar"
+      ],
+      "fileSize": 210312
+    },
+    {
+      "path": "mods/Torcherino-forge-1.20.1-20.0.0.jar",
+      "hashes": {
+        "sha1": "013680b29aac6438a970fe713342f2f61658c4e8",
+        "sha512": "2eb0ab5205e13b32af5ae6190561aaf382a30c642e22b0f875db7d26cfb2d627de7709330b88710a2c53437e9f7f6a614336cb84e27de19ab3607476d76a9b2d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/BUIMWY7q/versions/wawVsjXv/Torcherino-forge-1.20.1-20.0.0.jar"
+      ],
+      "fileSize": 120237
+    },
+    {
+      "path": "mods/EnchantingInfuser-v8.0.3-1.20.1-Forge.jar",
+      "hashes": {
+        "sha1": "f3821c8e9f5f597a54b9d1009eb38572b17ffe72",
+        "sha512": "52cadf814f734fcdaec97834108d0cddbb7cbda2ed338fce7e8abf76804e782c34f10eb25cdc16f6dc9809d0883ed2db68bbe4554c226198b1e8986e495e1a80"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ePv85y52/versions/UIJtaBTP/EnchantingInfuser-v8.0.3-1.20.1-Forge.jar"
+      ],
+      "fileSize": 177441
+    },
+    {
+      "path": "mods/polymorph-forge-0.49.11+1.20.1.jar",
+      "hashes": {
+        "sha1": "4f464a183a2df82978c3f6cf55e714bde694af68",
+        "sha512": "807b830ece5f2569682b16471263fdc589db41403ba49ec1b92d6c88043ec3cdc5b912be5e112fb1f1933654b428d26d9f707b64c2c3abf00480dd4611e4905f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/tagwiZkJ/versions/5lNATnbO/polymorph-forge-0.49.11%2B1.20.1.jar"
+      ],
+      "fileSize": 301935
+    },
+    {
+      "path": "mods/touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar",
+      "hashes": {
+        "sha1": "0f7f23088cea79b4ac561cd9b321ca8561c3fb24",
+        "sha512": "22364a114cb82c4b16cfe664f9f4a485ecf10987fdc1c6004b689abbd6b0bab08b59b0f2151b6402dd269dec7837c91eb75243505307f659320c0be3431ffe52"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/LZas0kaH/versions/nOYwK1TB/touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar"
+      ],
+      "fileSize": 142150
+    },
+    {
+      "path": "mods/OELib-forge-1.20.1-0.2.4.1.jar",
+      "hashes": {
+        "sha1": "f903e07b03b2ea391c106f2d2f02274c9633b316",
+        "sha512": "97bb1518972084bba031de8ec6e67627102dd7c7ab4c0c30ce9449cf01115a7ecdf7600e65b6aabed8fa359ffebeed54689c511df5d4ae4a6212001933e73174"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/7ODqOXka/versions/3ZN7sdQJ/OELib-forge-1.20.1-0.2.4.1.jar"
+      ],
+      "fileSize": 891386
+    },
+    {
+      "path": "mods/Contact-forge-1.2.3.jar",
+      "hashes": {
+        "sha1": "a817440d9bbd187392ffec33b5a6eb5ec0aed2d0",
+        "sha512": "57c332ba226785a29c900252403fead8770733eabcd93a5b327cf2e737cd167b2946e4fe3523978c0a8a0602872b1330c23ebe7ee06740368bbf92048dd72695"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/1Oyfrkxg/versions/bGdlDxEX/Contact-forge-1.2.3.jar"
+      ],
+      "fileSize": 633674
+    },
+    {
+      "path": "mods/MaidUseHandCrank_1.6.1-forge_47.4.10-1.20.1.jar",
+      "hashes": {
+        "sha1": "acb8d1263207cbe81155d30c9935899d8558dbea",
+        "sha512": "d74392d5c2f762d948ab58642337998a089eda0896ec2c9e7fd91b632dc0b4e6f5114a34f3c1bfc88d346024d233bb9343faa2cc948e46e21b8339123c07116b"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/kVNtrRcL/versions/aYR5F40k/MaidUseHandCrank_1.6.1-forge_47.4.10-1.20.1.jar"
+      ],
+      "fileSize": 157521
+    },
+    {
+      "path": "mods/BrewinAndChewin-1.20.1-3.2.1.jar",
+      "hashes": {
+        "sha1": "b11a91386ef9da2569b69fd4c229b1c31dcc2eb9",
+        "sha512": "f784c2530f34e56e70a58ee7345e95abc79b312c39fbbef6339ab19dfd20e2842cd7414c5ef2395db2bfa0a9bb1036affc6a3be685b2b731ee3195b2d0d4eb5d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hIu9KJTT/versions/9myDFPCD/BrewinAndChewin-1.20.1-3.2.1.jar"
+      ],
+      "fileSize": 1206255
+    },
+    {
+      "path": "mods/ThirstWasTaken-1.20.1-1.4.0.jar",
+      "hashes": {
+        "sha1": "de1c5adad2a77c7f6e168f2df6e7b82d9c3db719",
+        "sha512": "682e4f44253ad670af2b29b0cf35be79c24de131489fe09b53364990521ce84e4ffa9aa4b9225f69e642920f8a237cc314c45a9161fd75e9016f2b72f4994113"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/iUheEnjm/versions/v0d2UK5F/ThirstWasTaken-1.20.1-1.4.0.jar"
+      ],
+      "fileSize": 220762
+    },
+    {
+      "path": "mods/immersive_melodies-0.8.6+1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "ca2caeafd9c6d13e96b4902d6cd436dd1d414891",
+        "sha512": "7698ae0b7681c515fbe5b1538e205bd661e6bbcb04c1965ca18d5c19e875230560a8c9fce26ca6a060280be329b575bcbd945d005b04136f1443810a26e269a7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/TaSmHw8V/versions/lnW6kpez/immersive_melodies-0.8.6%2B1.20.1-forge.jar"
+      ],
+      "fileSize": 5571601
+    },
+    {
+      "path": "mods/immersive_paintings-0.6.13+1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "3f2a668f2235a6a908fde545d140013456b5412f",
+        "sha512": "a61369c5c9b18c4830f314b96c5d2081fd5107b0d560808753e3697868ac1e95b7e962507d269b134c0987e8a6eb32feb25358f2ce1d7a1e218db01914bd4022"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6txNkua3/versions/DYpJU8lA/immersive_paintings-0.6.13%2B1.20.1-forge.jar"
+      ],
+      "fileSize": 4856103
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar",
+      "hashes": {
+        "sha1": "43b3e0766a9e7a30651cc01756476657b865b7a2",
+        "sha512": "a8234d0c1b4c7a75c7b05b280a5a120dc090be2c252bf4235e34f53751aa74ea2c23614913f1fd7b43d4a841e96e178c8fd935a7630634316821139a056b3237"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/LQ3K71Q1/versions/EjdIWWqG/dynamic-fps-3.11.4%2Bminecraft-1.20.0-forge.jar"
+      ],
+      "fileSize": 402345
+    },
+    {
+      "path": "mods/searchonmcmod-forge-1.20.x-0.1.0.jar",
+      "hashes": {
+        "sha1": "1445b22a084e22cc09982f898d90ba86a6b94175",
+        "sha512": "0e3a29cdca48bb35666609271fa77d0454de13b0650e1d24c9edb3c0873982ca10d36e300e9f2c11a43bad1db63cac939e60d3c2ee1e7f606633ff696648e921"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/cPF7RWdR/versions/DE5p2dLh/searchonmcmod-forge-1.20.x-0.1.0.jar"
+      ],
+      "fileSize": 26427
+    },
+    {
+      "path": "mods/CoffeeDelight-Forge-1.20.1-1.5-Fix.jar",
+      "hashes": {
+        "sha1": "c57f2d25223b2fea8a745de0b2579b177ba04809",
+        "sha512": "fe461b6ad4c0a96d222a27412f8514040df8e35a02e9eacc3eb61d0f2798b283c2e0a42407e2680917709c47f1154dc693a55a78c41961ca69eabef80ccfa851"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/jn1HiMrY/versions/BagpCzde/CoffeeDelight-Forge-1.20.1-1.5-Fix.jar"
+      ],
+      "fileSize": 142028
+    },
+    {
+      "path": "mods/corn_delight-1.2.11-1.20.1.jar",
+      "hashes": {
+        "sha1": "9a4d595db7dac51f0d6c4b60b568cf6b2f89a3ab",
+        "sha512": "5e9f47b62715d43e4680f6111abcdb4aef4cb25786cb17328a9f4aebddcfd1eb6e8207cd182329bec527943cb7a062abd21052e4df21d8ba77f19d693a5e8ffb"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/uxLAKWU8/versions/nT3l0ApB/corn_delight-1.2.11-1.20.1.jar"
+      ],
+      "fileSize": 177556
+    },
+    {
+      "path": "mods/crabbersdelight-1.20.1-1.2.3.jar",
+      "hashes": {
+        "sha1": "30c4aeed44a5302ebea5c3ce98fdd73dfbded868",
+        "sha512": "8a17311cea966ac40020efa32b682aa9e15a98acd4082b2d9243f09c39dec4d892c019f9810ee2382efba5bae42106d3aaf821471804ec102db52ee78aecbdcd"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gBGdVBJy/versions/9NT9IkSs/crabbersdelight-1.20.1-1.2.3.jar"
+      ],
+      "fileSize": 619166
+    },
+    {
+      "path": "mods/culturaldelights-0.16.7.jar",
+      "hashes": {
+        "sha1": "20288317274a146267a0cc8c19dcc8898cb71c0a",
+        "sha512": "57f4a9575bd4571a9eed9a45a5376253d42513abd0fd7aa448b2d781b6d36561065c3bce842ceef917c0369090ee3bf4c7ccccc625166b5e97f653312ae26c3e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/YttyNOFA/versions/mO8IB07o/culturaldelights-0.16.7.jar"
+      ],
+      "fileSize": 267386
+    },
+    {
+      "path": "mods/cuisinedelight-1.1.20.jar",
+      "hashes": {
+        "sha1": "5627c840603567ef89168c3e3b1b7becee8c2606",
+        "sha512": "f0b26d16b2368fb444c6296c86e0758f0e7438a186ba1bfc192d73544a38f04d8d364a20e310b93a7fe737ec8da7d1849e2d4ea52e28f28075f055906892e4f7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/gOQjCAAD/versions/xeQo3qUj/cuisinedelight-1.1.20.jar"
+      ],
+      "fileSize": 865247
+    },
+    {
+      "path": "mods/ends_delight-2.6.1+forge.1.20.1.jar",
+      "hashes": {
+        "sha1": "92158881934f91b125a8d4699eb9e33317fc485b",
+        "sha512": "c57faa63d9f016326be78c5ba286509bc29e752e594a47bb514607dbae44202640e7d767c437a1e5b480c4ff3f037c1ba1dd9833357866d0275c16126f1b932d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/yHN0njMr/versions/FHVQqUkN/ends_delight-2.6.1%2Bforge.1.20.1.jar"
+      ],
+      "fileSize": 264014
+    },
+    {
+      "path": "mods/fruitsdelight-1.1.4.jar",
+      "hashes": {
+        "sha1": "92bb6eb0c331845a8b192d05396617a97217e806",
+        "sha512": "ce57d0e7fab875cd1d3f0b1d8acead351e56a905539bbfab1c5209ecc4c913f71f7962d7bd571024fad1930becb6251b9d3a55e02bc6dfc028207cfcdb605bd7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/g6sbyCTu/versions/DdqsP3Mb/fruitsdelight-1.1.4.jar"
+      ],
+      "fileSize": 1916586
+    },
+    {
+      "path": "mods/moredelight-26.05.20-1.20-forge.jar",
+      "hashes": {
+        "sha1": "42a481b7273aa19d57ea63a89fc100558d1844e4",
+        "sha512": "69632de72d44a683541fd2bfb73a38fa2fd76c1a7ced264a9f6b00dfd75382bd3141c8932cd9bc9eb6740a204936a33d725a9580a80cdceb23b37e66b1045dec"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/znHQQtuU/versions/GrLDJ8lO/moredelight-26.05.20-1.20-forge.jar"
+      ],
+      "fileSize": 144021
+    },
+    {
+      "path": "mods/mooncake_delight-1.2.4-mc1.20.1-forge.jar",
+      "hashes": {
+        "sha1": "71d5eac5db69a2f1c8ca83bd5d2fae0b57f45f10",
+        "sha512": "eaf3738fa891e6866ea89fe58dfaae69788d849f5ca1366f8a514b1274db88d8bd12888016246349609f460711dd0ff905893e2fd6cf99fb2e097122e17adf40"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/GrDITfv0/versions/Yu7jUrpi/mooncake_delight-1.2.4-mc1.20.1-forge.jar"
+      ],
+      "fileSize": 690756
+    },
+    {
+      "path": "mods/oceansdelight-1.0.2-1.20.jar",
+      "hashes": {
+        "sha1": "32af985453bde77bfa56d59cdfb11cab5662c8e1",
+        "sha512": "64ba0396d7168c73c810c8aefc135eebd7c2d5780e482fb36e96de87d0f226625b3ebb4249372b896ededa335895efda5d134846522e2e45c0a8d3a97ae2bf93"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/DGiq4ZSW/versions/9jLLNENb/oceansdelight-1.0.2-1.20.jar"
+      ],
+      "fileSize": 90353
+    },
+    {
+      "path": "mods/aquaculturedelight-1.1.0-forge-1.20.1.jar",
+      "hashes": {
+        "sha1": "6ae62b5e765d9e4e303ba975cc45edf3a354346e",
+        "sha512": "f0d727c1d744f602fa61841616b43dd9f9855a9d04b0ffd7cfbdaa93b7909c16be9d8666e717df439b26cd1d77146d5c1438435b800a1ae2eb75be0189b22bf7"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/U9GJqWrI/versions/Qn9bVRpQ/aquaculturedelight-1.1.0-forge-1.20.1.jar"
+      ],
+      "fileSize": 214212
+    },
+    {
+      "path": "mods/cratedelight-26.07.01-1.20-forge.jar",
+      "hashes": {
+        "sha1": "50d653951c28d99cc3176be045476637825871f1",
+        "sha512": "8401c6eed0ebfa7ef5adbc38e17114ecb51ddec55e4fe12bce20d421ca5f462aa7b6036751f76f4a3f5cdf0ca6ef0a149c33390ebf762b5e87491a90a48bc596"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/9rlXSyLg/versions/jCMNhRLo/cratedelight-26.07.01-1.20-forge.jar"
+      ],
+      "fileSize": 197124
+    },
+    {
+      "path": "mods/RamadanDelight-1.20.1-1.7.jar",
+      "hashes": {
+        "sha1": "1dd2dca458013f3ce3e0e8e9c44b36b8c8dda3af",
+        "sha512": "9bef5f3a98e41b10421ce2c6a3ba5cfc621127f5372c13569dd379284f85443d62e2d8235e8923fefc985e41a7d218eb8e4e94a7b865496808cc298a890daef5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/XdtLqgmY/versions/J3ZyybgD/RamadanDelight-1.20.1-1.7.jar"
+      ],
+      "fileSize": 529603
+    },
+    {
+      "path": "mods/displaydelight-1.7.0.jar",
+      "hashes": {
+        "sha1": "ee5cd8126ec4053a6a50ae1f2af434b91ab6d42e",
+        "sha512": "649dda917f6c940b0b84d12c7e804e2e1b5880d9dff9ec8967b7f92630563f4689d1753635876c6e30dbe291549d585689f5a5a49701fc3a9984c80058da50cf"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/yXepZhp8/versions/fbMqu6gy/displaydelight-1.7.0.jar"
+      ],
+      "fileSize": 1163304
+    },
+    {
+      "path": "mods/twilightdelight-2.2.10.jar",
+      "hashes": {
+        "sha1": "317bdebc2a468bddafe34da94036a7ca35cf2dee",
+        "sha512": "e9cd0c23a1c2bcb70ea13f1ce49cccbd391c727da5e4a833a954f30faaff834a96e3c77fd4db42caab3d10704296ef5fd4e5d333f7cbaf6bb5d93089741bff2c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/d6cSefpO/versions/KISQwCjy/twilightdelight-2.2.10.jar"
+      ],
+      "fileSize": 1754788
+    },
+    {
       "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
       "hashes": {
         "sha1": "10e5446b633bd264e5e61de8e115f6dac4d8062d",
@@ -1461,21 +2001,6 @@
       "fileSize": 1045192
     },
     {
-      "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
-      "hashes": {
-        "sha1": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
-        "sha512": "c316dc1e00943f6916410fe43756d7198f87d699ec5c859f35f4f5b1755d7b62b1877a36a30be15c09fe9c00173fa1b396ac4124e1d47e3e0088d1838464e03e"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar"
-      ],
-      "fileSize": 2239688
-    },
-    {
       "path": "mods/curios-forge-5.14.1+1.20.1.jar",
       "hashes": {
         "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
@@ -1504,6 +2029,21 @@
         "https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar"
       ],
       "fileSize": 362339
+    },
+    {
+      "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
+      "hashes": {
+        "sha1": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
+        "sha512": "c316dc1e00943f6916410fe43756d7198f87d699ec5c859f35f4f5b1755d7b62b1877a36a30be15c09fe9c00173fa1b396ac4124e1d47e3e0088d1838464e03e"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar"
+      ],
+      "fileSize": 2239688
     },
     {
       "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
@@ -1579,6 +2119,66 @@
         "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
       ],
       "fileSize": 1668148
+    },
+    {
+      "path": "mods/TerraBlender-forge-1.20.1-3.0.1.11.jar",
+      "hashes": {
+        "sha1": "ee0e4263fe48320ee6a79939be7299497f695744",
+        "sha512": "a784082052e229167f52f01a4ec5d0a7d94a27f2832f5df6918a99f5b680818c8d7c0116fd4897cdff044e9d2bc3129a13ba1454d1cd3ec9d851260d8c2c97fc"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/kkmrDlKT/versions/IfcgopfA/TerraBlender-forge-1.20.1-3.0.1.11.jar"
+      ],
+      "fileSize": 107575
+    },
+    {
+      "path": "mods/GlitchCore-forge-1.20.1-0.0.1.1.jar",
+      "hashes": {
+        "sha1": "bba0b08fe76b28b35243fee53f99d54a18153b53",
+        "sha512": "f4d9ec11b9604f59552cbecf4099600e7adef993cff37af0badac29505bd47aa9615acd140ee808b51754b048c2d61e2f942f656ff391df1e080cbffdfec5112"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/s3dmwKy5/versions/pYPZ5MNI/GlitchCore-forge-1.20.1-0.0.1.1.jar"
+      ],
+      "fileSize": 87551
+    },
+    {
+      "path": "mods/mysterious_mountain_lib-1.7.0-1.20.1.jar",
+      "hashes": {
+        "sha1": "350e95badd1263ab3bedfc75de8fb7a353b26a78",
+        "sha512": "1033dbe4c8d9f168a60c9d280406a41dd1fe50a8a7db6b6f92b0ef0dcb17f1521d0b2b298e7b3039056cec547d1d5579ef9ab7908de4908aec55db917379a2b9"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ntMyNH8c/versions/XkHBE04V/mysterious_mountain_lib-1.7.0-1.20.1.jar"
+      ],
+      "fileSize": 327275
+    },
+    {
+      "path": "mods/delightlib-26.05.18-1.20-forge.jar",
+      "hashes": {
+        "sha1": "76dadc17034ef4603f9ffb433dc01c5f770aa59d",
+        "sha512": "096c39645f7d328b86b07a1dbc17c09efc294ddffdea918e867fb7f52038041534593f1fc58397cf087678178acf771386e5cafe64481c80f3f2a2a943bd37b5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/rmDY6fYt/versions/1lt5savO/delightlib-26.05.18-1.20-forge.jar"
+      ],
+      "fileSize": 59764
     },
     {
       "path": "mods/solcarrot-1.20.1-1.15.1.jar",
@@ -1684,6 +2284,21 @@
         "https://edge.forgecdn.net/files/5393/334/ZZ.JJThunder_To_The_Max_1.20.1_v0.2.0.jar"
       ],
       "fileSize": 108390
+    },
+    {
+      "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+      "hashes": {
+        "sha1": "fa3b506a45d3e9c465551cd533fd50c899496e9f",
+        "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
+      ],
+      "fileSize": 23332091
     }
   ],
   "dependencies": {

@@ -21,3 +21,6 @@ build/modrinth.index.json
 # 发布物与缓存
 dist/
 extras_cache.json
+
+_cf/
+check_result.txt
