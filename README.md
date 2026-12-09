@@ -40,7 +40,7 @@ Java 17，启动器一般会自己装。
 - **冒险**：冰火传说（龙）、圣龙传说、怪兽浩劫（泰坦 boss）、莫兹的生物（钢铁骑士等）、龙之进化、拔刀剑、YUNG's 系列地牢、Simple Swords、属性与遗物、更优战斗
 - **地形**：Terralith、Tectonic、Geophilic、JJThunder To The Max、巨型景观、溪流瀑布、粒子雨、生物重生
 - **女仆**：车万女仆 1.5.3、女仆匠魂（给她做匠魂装备）、冰火龙女同伴
-- **生活**：农夫乐事、精妙背包、传送石碑、小地图、JEI、Jade、苹果皮、拼豆、简单幸运方块、心晶（吃了涨血）、一键整理（Inventory Profiles Next，自带鼠标手势）
+- **生活**：农夫乐事、精妙背包、传送石碑、小地图、JEI、Jade、苹果皮、拼豆、简单幸运方块、生活调味料·胡萝卜版（吃没吃过的食物涨血上限）、一键整理（Inventory Profiles Next，自带鼠标手势）
 - **生物**：Alex's Mobs 和它的怪、Fowlplay 的鸟、生灭之界、生命条显示增强
 - **联动**：Ars Creo（用 Create 的机械给 Ars 供能）
 - **优化**：Embeddium、Oculus、ModernFix、Ksyxis、EntityCulling、FerriteCore、ImmediatelyFast、Clumps、EMF/ETF（配 FreshAnimations 动作包）
@@ -66,6 +66,7 @@ Create 第一台机器是安山岩机。水车带磨石，早期材料基本够�
 
 ## 更新
 
+- **0.7.1** 心晶换掉，改用生活调味料·胡萝卜版（吃新食物涨血上限）
 - **0.7.0** 加龙之进化（配 CodeChicken Lib、Brandons Core）、拔刀剑、简单幸运方块、心晶、自由视角，112 个
 - **0.6.4** 加莫兹的生物、JJThunder 地形、Tectonic、Geophilic、溪流瀑布、巨型景观、粒子雨、Ksyxis，补上地形前置 lithostitched，105 个
 - **0.6.3** 加地形扩展和生物重生，104 个（中间版）

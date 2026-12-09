@@ -1,6 +1,6 @@
-# 模组清单（0.7.0，112 个）
+# 模组清单（0.7.1，112 个）
 
-从 `mcpack-0.7.0.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
+从 `mcpack-0.7.1.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
 
 | # | 文件名 | 来源 | 下载 |
 |---|---|---|---|
@@ -81,32 +81,32 @@
 | 75 | `geckolib-forge-1.20.1-4.8.6.jar` | Modrinth | https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar |
 | 76 | `giant_natural_additions-2.0.0-forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/hnrzQdHf/versions/YKyMUXZe/giant_natural_additions-2.0.0-forge-1.20.1.jar |
 | 77 | `guideme-20.1.15.jar` | Modrinth | https://cdn.modrinth.com/data/Ck4E7v7R/versions/i7Tp1AHw/guideme-20.1.15.jar |
-| 78 | `heart_crystals-1.0.0-forge.jar` | Modrinth | https://cdn.modrinth.com/data/L49lo4m9/versions/xGJrnlNF/heart_crystals-1.0.0-forge.jar |
-| 79 | `iceandfire-2.1.13-1.20.1-beta-5.jar` | Modrinth | https://cdn.modrinth.com/data/LVnvHVBp/versions/EzN8KQYF/iceandfire-2.1.13-1.20.1-beta-5.jar |
-| 80 | `irons_lib-1.20.1-2.4.0.jar` | Modrinth | https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar |
-| 81 | `irons_spellbooks-1.20.1-3.16.4.jar` | Modrinth | https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar |
-| 82 | `jei-1.20.1-forge-15.75.0.244.jar` | Modrinth | https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar |
-| 83 | `kaiju_calamity-1.0.0.jar` | CurseForge | https://edge.forgecdn.net/files/6987/275/kaiju_calamity-1.0.0.jar |
-| 84 | `kaleidoscopecookery-1.7.0-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/v17FatAc/versions/Jtm73Mqn/kaleidoscopecookery-1.7.0-forge%2Bmc1.20.1.jar |
-| 85 | `kotlinforforge-4.12.0-all.jar` | Modrinth | https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar |
-| 86 | `libIPN-forge-1.20-4.0.2.jar` | Modrinth | https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar |
-| 87 | `lithostitched-forge-1.20.1-1.4.12.jar` | Modrinth | https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar |
-| 88 | `maid_restaurant-0.5.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/RTiyYo0U/versions/KbXYeUch/maid_restaurant-0.5.5-1.20.1.jar |
-| 89 | `maidsconstruct-1.0.1-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar |
-| 90 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
-| 91 | `modernfix-forge-5.28.9+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar |
-| 92 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
-| 93 | `mowziesmobs-1.8.2.jar` | Modrinth | https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar |
-| 94 | `occultism-1.20.1-1.158.0.jar` | Modrinth | https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar |
-| 95 | `oculus-mc1.20.1-1.8.0.jar` | Modrinth | https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar |
-| 96 | `particlerain-4.0.4+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/nrikgvxm/versions/tTSaCFRA/particlerain-4.0.4%2B1.20.1-forge.jar |
-| 97 | `pipez-forge-1.20.1-1.2.26.jar` | Modrinth | https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar |
-| 98 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
-| 99 | `roadweaver-forge-2.3.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6jk8Pote/versions/P3MGw68X/roadweaver-forge-2.3.2-1.20.1.jar |
-| 100 | `saintsdragons-0.9.88+forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rjcsjwEU/versions/GF1ycXQz/saintsdragons-0.9.88%2Bforge-1.20.1.jar |
-| 101 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar |
+| 78 | `iceandfire-2.1.13-1.20.1-beta-5.jar` | Modrinth | https://cdn.modrinth.com/data/LVnvHVBp/versions/EzN8KQYF/iceandfire-2.1.13-1.20.1-beta-5.jar |
+| 79 | `irons_lib-1.20.1-2.4.0.jar` | Modrinth | https://cdn.modrinth.com/data/9nfaJPtX/versions/GxKHQobH/irons_lib-1.20.1-2.4.0.jar |
+| 80 | `irons_spellbooks-1.20.1-3.16.4.jar` | Modrinth | https://cdn.modrinth.com/data/s4OWxYQQ/versions/cBUZsds9/irons_spellbooks-1.20.1-3.16.4.jar |
+| 81 | `jei-1.20.1-forge-15.75.0.244.jar` | Modrinth | https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar |
+| 82 | `kaiju_calamity-1.0.0.jar` | CurseForge | https://edge.forgecdn.net/files/6987/275/kaiju_calamity-1.0.0.jar |
+| 83 | `kaleidoscopecookery-1.7.0-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/v17FatAc/versions/Jtm73Mqn/kaleidoscopecookery-1.7.0-forge%2Bmc1.20.1.jar |
+| 84 | `kotlinforforge-4.12.0-all.jar` | Modrinth | https://cdn.modrinth.com/data/ordsPcFz/versions/Zsh14XeQ/kotlinforforge-4.12.0-all.jar |
+| 85 | `libIPN-forge-1.20-4.0.2.jar` | Modrinth | https://cdn.modrinth.com/data/onSQdWhM/versions/pdAXmKcS/libIPN-forge-1.20-4.0.2.jar |
+| 86 | `lithostitched-forge-1.20.1-1.4.12.jar` | Modrinth | https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar |
+| 87 | `maid_restaurant-0.5.5-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/RTiyYo0U/versions/KbXYeUch/maid_restaurant-0.5.5-1.20.1.jar |
+| 88 | `maidsconstruct-1.0.1-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/l6DJpH1q/versions/jI00jLEo/maidsconstruct-1.0.1-forge%2Bmc1.20.1.jar |
+| 89 | `mezz_config-1.20.1-forge-0.7.1.jar` | Modrinth | https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar |
+| 90 | `modernfix-forge-5.28.9+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/nmDcB62a/versions/bN1zN6sT/modernfix-forge-5.28.9%2Bmc1.20.1.jar |
+| 91 | `modonomicon-1.20.1-forge-1.79.3.jar` | Modrinth | https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar |
+| 92 | `mowziesmobs-1.8.2.jar` | Modrinth | https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar |
+| 93 | `occultism-1.20.1-1.158.0.jar` | Modrinth | https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar |
+| 94 | `oculus-mc1.20.1-1.8.0.jar` | Modrinth | https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar |
+| 95 | `particlerain-4.0.4+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/nrikgvxm/versions/tTSaCFRA/particlerain-4.0.4%2B1.20.1-forge.jar |
+| 96 | `pipez-forge-1.20.1-1.2.26.jar` | Modrinth | https://cdn.modrinth.com/data/iRmWy6ga/versions/Mtjt7u5h/pipez-forge-1.20.1-1.2.26.jar |
+| 97 | `player-animation-lib-forge-1.0.2-rc1+1.20.jar` | Modrinth | https://cdn.modrinth.com/data/gedNE4y2/versions/xe2EVE6q/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar |
+| 98 | `roadweaver-forge-2.3.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/6jk8Pote/versions/P3MGw68X/roadweaver-forge-2.3.2-1.20.1.jar |
+| 99 | `saintsdragons-0.9.88+forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rjcsjwEU/versions/GF1ycXQz/saintsdragons-0.9.88%2Bforge-1.20.1.jar |
+| 100 | `simplyswords-forge-neoforge-1.70.2-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/bK3Ubu9p/versions/Na6e94J1/simplyswords-forge-neoforge-1.70.2-1.20.1.jar |
+| 101 | `solcarrot-1.20.1-1.15.1.jar` | CurseForge | https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar |
 | 102 | `sophisticatedbackpacks-1.20.1-3.26.24.2275.jar` | Modrinth | https://cdn.modrinth.com/data/TyCTlI4b/versions/CYzgk0So/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar |
-| 103 | `sophisticatedcore-1.20.1-1.5.44.2519.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar |
+| 103 | `sophisticatedcore-1.20.1-1.5.47.2523.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/dhjpc9g6/sophisticatedcore-1.20.1-1.5.47.2523.jar |
 | 104 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
 | 105 | `tectonic-3.0.17-forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/lWDHr9jE/versions/KLmvRxwh/tectonic-3.0.17-forge-1.20.1.jar |
 | 106 | `torchmaster-20.1.9.jar` | Modrinth | https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar |

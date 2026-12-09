@@ -6,6 +6,7 @@ import sys
 D = sys.argv[1] if len(sys.argv) > 1 else r"E:\永幻系统\资源\游戏\mincareft\整合包\自制\起点Origin\mods"
 
 MAP = {
+    "solcarrot": "生活调味料",
     "draconic-evolution": "龙之进化",
     "draconicevolution": "龙之进化",
     "codechickenlib": "龙之进化前置",

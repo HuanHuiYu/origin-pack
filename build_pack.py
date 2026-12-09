@@ -14,6 +14,14 @@ OVR = os.path.join(ROOT, "overrides")
 # CurseForge 上才有的模组：只写 forgecdn 直链，不打包 jar
 EXTRA = [
     {
+        "file": "solcarrot-1.20.1-1.15.1.jar",
+        "url": "https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar",
+        "sha1": "f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0",
+        "sha512": "fe329c46c6877924e02f88af125d0c3ca9638e6477cf71d3b398c2bcab7998808e4715c234782c0ffafd9a77b50f0915773d7731e8190375d2fd244e6a37921d",
+        "size": 104185,
+        "title": "Spice of Life: Carrot Edition",
+    },
+    {
         "file": "dragonmaid-1.2.8.jar",
         "url": "https://edge.forgecdn.net/files/9868/293/dragonmaid-1.2.8.jar",
         "sha1": "3711f7c5b65d3d52c83e642f0e4859a3928788ee",
@@ -94,7 +102,7 @@ ROOTS = [
     "yungs-better-nether-fortresses",
     "better-combat", "simply-swords", "artifacts", "mowzies-mobs",
     "draconic-evolution", "codechicken-lib", "brandons-core",
-    "slashblade-resharped", "simple-lucky-block", "heart-crystals", "freecam",
+    "slashblade-resharped", "simple-lucky-block", "freecam",
     # 冰火龙线 / 圣龙传说
     "ice-and-fire-dragons", "citadel", "saints-dragons",
     # 女仆线
@@ -216,7 +224,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.7.0",
+        "versionId": "0.7.1",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "game": "minecraft",
-  "versionId": "0.7.0",
+  "versionId": "0.7.1",
   "name": "起点 Origin",
   "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
   "files": [
@@ -1026,21 +1026,6 @@
       "fileSize": 28470
     },
     {
-      "path": "mods/heart_crystals-1.0.0-forge.jar",
-      "hashes": {
-        "sha1": "b8e78c42c7fcd3708657865d50fde6490e842d88",
-        "sha512": "de14bda83a1f566248e1fdcb1b9a6d401fe3bc13583a6ca669eea3dd501e07efbb82b4328fee199877d2d4746974143d414223a07ae63c1c79e79a6c06fb4687"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/L49lo4m9/versions/xGJrnlNF/heart_crystals-1.0.0-forge.jar"
-      ],
-      "fileSize": 39695
-    },
-    {
       "path": "mods/freecam-forge-1.2.1+1.20.jar",
       "hashes": {
         "sha1": "e4224b56750a1fe3956ae73a65f4470be3e0df3b",
@@ -1386,19 +1371,19 @@
       "fileSize": 77732
     },
     {
-      "path": "mods/sophisticatedcore-1.20.1-1.5.44.2519.jar",
+      "path": "mods/sophisticatedcore-1.20.1-1.5.47.2523.jar",
       "hashes": {
-        "sha1": "ff7a0064fcf0604e60e23098ee484a424a34c2e9",
-        "sha512": "ff58c9486ec7e63679006af7b477c8839bf62e178e6043a703177a69f60c268969690e5f2f82a27cd3b9f5fcad1cdc4abb1a6b734f4f40ed747915d9ad60a737"
+        "sha1": "0e786d55da2089cd2faf151ef90e8d0ea345a501",
+        "sha512": "92fbb2ba92749d7fdf5a8aa16e282da0389e2ea1eed4f792ddbfa580d35637b8b6d17efc9586443893c1cdb83ab5ccc11aeb543c5bb3d4d485660f3f7b572b8a"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/nmoqTijg/versions/TNDEXr6c/sophisticatedcore-1.20.1-1.5.44.2519.jar"
+        "https://cdn.modrinth.com/data/nmoqTijg/versions/dhjpc9g6/sophisticatedcore-1.20.1-1.5.47.2523.jar"
       ],
-      "fileSize": 1810714
+      "fileSize": 1811716
     },
     {
       "path": "mods/balm-forge-1.20.1-7.3.44.jar",
@@ -1551,21 +1536,6 @@
       "fileSize": 181437
     },
     {
-      "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
-      "hashes": {
-        "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
-        "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
-      ],
-      "fileSize": 2397175
-    },
-    {
       "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
       "hashes": {
         "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
@@ -1581,6 +1551,21 @@
       "fileSize": 5418741
     },
     {
+      "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
+      "hashes": {
+        "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
+        "sha512": "d082b2fcdd2411312f0ce096c35e6167c453f85c979c4273cc92cf246cd0855d825865d79d47933a1bf3f1caaaf17b5a9415d4cb58ace26582434843380e3c1d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
+      ],
+      "fileSize": 2397175
+    },
+    {
       "path": "mods/Mantle-1.20.1-1.11.128.jar",
       "hashes": {
         "sha1": "602bcad5fcb9f7a49c57f897cf4abe28bc8261d7",
@@ -1594,6 +1579,21 @@
         "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar"
       ],
       "fileSize": 1668148
+    },
+    {
+      "path": "mods/solcarrot-1.20.1-1.15.1.jar",
+      "hashes": {
+        "sha1": "f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0",
+        "sha512": "fe329c46c6877924e02f88af125d0c3ca9638e6477cf71d3b398c2bcab7998808e4715c234782c0ffafd9a77b50f0915773d7731e8190375d2fd244e6a37921d"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar"
+      ],
+      "fileSize": 104185
     },
     {
       "path": "mods/dragonmaid-1.2.8.jar",
