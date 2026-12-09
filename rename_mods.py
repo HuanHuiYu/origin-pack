@@ -6,6 +6,14 @@ import sys
 D = sys.argv[1] if len(sys.argv) > 1 else r"E:\永幻系统\资源\游戏\mincareft\整合包\自制\起点Origin\mods"
 
 MAP = {
+    "draconic-evolution": "龙之进化",
+    "draconicevolution": "龙之进化",
+    "codechickenlib": "龙之进化前置",
+    "brandonscore": "龙之进化前置",
+    "slashbladeresharped": "拔刀剑",
+    "simpleluckyblock": "简单幸运方块",
+    "heart_crystals": "心晶",
+    "freecam": "自由视角",
     "saintsdragons": "圣龙传说",
     "xplus-keyhints": "KeyHints快捷键",
     "kaiju_calamity": "怪兽浩劫",

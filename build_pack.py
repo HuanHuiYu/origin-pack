@@ -93,6 +93,8 @@ ROOTS = [
     "yungs-better-desert-temples", "yungs-better-witch-huts",
     "yungs-better-nether-fortresses",
     "better-combat", "simply-swords", "artifacts", "mowzies-mobs",
+    "draconic-evolution", "codechicken-lib", "brandons-core",
+    "slashblade-resharped", "simple-lucky-block", "heart-crystals", "freecam",
     # 冰火龙线 / 圣龙传说
     "ice-and-fire-dragons", "citadel", "saints-dragons",
     # 女仆线
@@ -214,7 +216,7 @@ def build():
     index = {
         "formatVersion": 1,
         "game": "minecraft",
-        "versionId": "0.6.4",
+        "versionId": "0.7.0",
         "name": "起点 Origin",
         "summary": "Create 主线 + Ars/神秘学/植物魔法 + 冰火龙女 + 森罗厨房 + 村庄道路 + 任务书，1.20.1 Forge",
         "files": files,
