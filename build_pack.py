@@ -95,6 +95,7 @@ ROOTS = [
     # 界面/实用
     "jei", "mezzconfig", "jade", "xaeros-minimap", "xaeros-world-map", "appleskin",
     "libipn", "inventory-profiles-next", "controlling", "sophisticated-backpacks",
+    "sophisticated-storage",
     "waystones", "torchmaster",
     # 科技 Create 系
     "create", "createaddition",

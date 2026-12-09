@@ -220,6 +220,8 @@ MAP = {
     "caelus": "Caelus前置",
     "fastleafdecay": "快速落叶",
     "alwayseat": "吃不停",
+    "sophisticatedstorage": "精妙存储",
+    "sophisticatedcore": "精妙核心前置",
 }
 
 pairs = sorted(MAP.items(), key=lambda kv: -len(kv[0]))

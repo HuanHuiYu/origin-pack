@@ -306,6 +306,21 @@
       "fileSize": 1350444
     },
     {
+      "path": "mods/sophisticatedstorage-1.20.1-1.5.28.2262.jar",
+      "hashes": {
+        "sha1": "06eb8a802972dd2064e57f921cdedc8a15dc0804",
+        "sha512": "d7d13691cdf042d59158f6f26565b00599c5fd4288c3e8ce383eeb30922fe4efc3949342376b3539cf0e39bf527fc3c992db479be1b68d90f36f5f832b030956"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/hMlaZH8f/versions/Zh1lP6aA/sophisticatedstorage-1.20.1-1.5.28.2262.jar"
+      ],
+      "fileSize": 2124594
+    },
+    {
       "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
       "hashes": {
         "sha1": "61952fb248a9689fe46d5ffb223fcc41e31fef1a",
@@ -2406,21 +2421,6 @@
       "fileSize": 988334
     },
     {
-      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
-      "hashes": {
-        "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
-        "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
-      ],
-      "fileSize": 398066
-    },
-    {
       "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
       "hashes": {
         "sha1": "d14e8ee892d4d8764f523ad0e89bdcfc061fb007",
@@ -2434,6 +2434,21 @@
         "https://cdn.modrinth.com/data/40FYwb4z/versions/mRry0DgY/caelus-forge-3.2.0%2B1.20.1.jar"
       ],
       "fileSize": 40125
+    },
+    {
+      "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+      "hashes": {
+        "sha1": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+        "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar"
+      ],
+      "fileSize": 398066
     },
     {
       "path": "mods/cloth-config-11.1.136-forge.jar",
@@ -2646,21 +2661,6 @@
       "fileSize": 646512
     },
     {
-      "path": "mods/puffish_attributes-0.8.4-1.20-forge.jar",
-      "hashes": {
-        "sha1": "cb70611a5314400fd95721ee1bf67442cb817161",
-        "sha512": "215c3969910d5a0307b8d0787d5ca06907b5b6dba04c886f9cf57733e65810b1680bfeda5187d3223a251e1f9561b203e01f1c8b41223f03e5d5c3e11b2984d8"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/FCFcFw09/versions/dnlo4pH7/puffish_attributes-0.8.4-1.20-forge.jar"
-      ],
-      "fileSize": 237960
-    },
-    {
       "path": "mods/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar",
       "hashes": {
         "sha1": "c9605c0e871900297bf513e8630aebf878615235",
@@ -2674,6 +2674,21 @@
         "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
       ],
       "fileSize": 230329
+    },
+    {
+      "path": "mods/puffish_attributes-0.8.4-1.20-forge.jar",
+      "hashes": {
+        "sha1": "cb70611a5314400fd95721ee1bf67442cb817161",
+        "sha512": "215c3969910d5a0307b8d0787d5ca06907b5b6dba04c886f9cf57733e65810b1680bfeda5187d3223a251e1f9561b203e01f1c8b41223f03e5d5c3e11b2984d8"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/FCFcFw09/versions/dnlo4pH7/puffish_attributes-0.8.4-1.20-forge.jar"
+      ],
+      "fileSize": 237960
     },
     {
       "path": "mods/butchery-5.3.1-forge-1.20.1.jar",

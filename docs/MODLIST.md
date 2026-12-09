@@ -1,4 +1,4 @@
-# 模组清单（0.1.0，192 个）
+# 模组清单（0.1.0，193 个）
 
 从 `mcpack-0.1.0.mrpack` 自动生成。装的时候直接下对应文件放到 mods 目录。
 
@@ -180,19 +180,20 @@
 | 174 | `solmaid-1.1.1-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/iXs7Ep7B/versions/oa22P5ZL/solmaid-1.1.1-1.20.1.jar |
 | 175 | `sophisticatedbackpacks-1.20.1-3.26.25.2280.jar` | Modrinth | https://cdn.modrinth.com/data/TyCTlI4b/versions/l3aQXtJq/sophisticatedbackpacks-1.20.1-3.26.25.2280.jar |
 | 176 | `sophisticatedcore-1.20.1-1.5.47.2523.jar` | Modrinth | https://cdn.modrinth.com/data/nmoqTijg/versions/dhjpc9g6/sophisticatedcore-1.20.1-1.5.47.2523.jar |
-| 177 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
-| 178 | `structure_gel-1.20.1-2.16.2.jar` | Modrinth | https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar |
-| 179 | `tectonic-3.0.17-forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/lWDHr9jE/versions/KLmvRxwh/tectonic-3.0.17-forge-1.20.1.jar |
-| 180 | `tf_dnv-1.2.3.jar` | Modrinth | https://cdn.modrinth.com/data/eDeSn4Ds/versions/FGqCqNkE/tf_dnv-1.2.3.jar |
-| 181 | `tlm_atrribute_display-1.0.2-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/3MD9Glqv/versions/5vincSWd/tlm_atrribute_display-1.0.2-forge%2Bmc1.20.1.jar |
-| 182 | `torchmaster-20.1.9.jar` | Modrinth | https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar |
-| 183 | `touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar` | Modrinth | https://cdn.modrinth.com/data/LZas0kaH/versions/nOYwK1TB/touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar |
-| 184 | `touhou_little_maid_spell-1.9.4.2-forge+mc1.20.1-all.jar` | Modrinth | https://cdn.modrinth.com/data/QHB4kBBS/versions/NPDEeuCc/touhou_little_maid_spell-1.9.4.2-forge%2Bmc1.20.1-all.jar |
-| 185 | `touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/R0bDWFAW/versions/g1SKoGQJ/touhoulittlemaid-1.5.3-forge%2Bmc1.20.1.jar |
-| 186 | `twilightdelight-2.2.10.jar` | Modrinth | https://cdn.modrinth.com/data/d6cSefpO/versions/KISQwCjy/twilightdelight-2.2.10.jar |
-| 187 | `twilightforest-1.20.1-4.3.2508-universal.jar` | CurseForge | https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar |
-| 188 | `waystones-forge-1.20.1-14.1.21.jar` | Modrinth | https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar |
-| 189 | `xaerominimap-forge-1.20.1-26.6.0.jar` | Modrinth | https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar |
-| 190 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | Modrinth | https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar |
-| 191 | `xplus-keyhints-1.2.0-forge-mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/fdlt0IBB/versions/8uCjJ4uA/xplus-keyhints-1.2.0-forge-mc1.20.1.jar |
-| 192 | `yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar |
+| 177 | `sophisticatedstorage-1.20.1-1.5.28.2262.jar` | Modrinth | https://cdn.modrinth.com/data/hMlaZH8f/versions/Zh1lP6aA/sophisticatedstorage-1.20.1-1.5.28.2262.jar |
+| 178 | `spawn-4.0.8-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/rex9wwpz/versions/Iw5SeMQX/spawn-4.0.8-1.20.1.jar |
+| 179 | `structure_gel-1.20.1-2.16.2.jar` | Modrinth | https://cdn.modrinth.com/data/T8TGycIQ/versions/xavY0MZc/structure_gel-1.20.1-2.16.2.jar |
+| 180 | `tectonic-3.0.17-forge-1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/lWDHr9jE/versions/KLmvRxwh/tectonic-3.0.17-forge-1.20.1.jar |
+| 181 | `tf_dnv-1.2.3.jar` | Modrinth | https://cdn.modrinth.com/data/eDeSn4Ds/versions/FGqCqNkE/tf_dnv-1.2.3.jar |
+| 182 | `tlm_atrribute_display-1.0.2-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/3MD9Glqv/versions/5vincSWd/tlm_atrribute_display-1.0.2-forge%2Bmc1.20.1.jar |
+| 183 | `torchmaster-20.1.9.jar` | Modrinth | https://cdn.modrinth.com/data/Tl8ESrhX/versions/OTbqpyC8/torchmaster-20.1.9.jar |
+| 184 | `touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar` | Modrinth | https://cdn.modrinth.com/data/LZas0kaH/versions/nOYwK1TB/touhou_little_maid_epistalove-forge-1.20.1-1.0.2.jar |
+| 185 | `touhou_little_maid_spell-1.9.4.2-forge+mc1.20.1-all.jar` | Modrinth | https://cdn.modrinth.com/data/QHB4kBBS/versions/NPDEeuCc/touhou_little_maid_spell-1.9.4.2-forge%2Bmc1.20.1-all.jar |
+| 186 | `touhoulittlemaid-1.5.3-forge+mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/R0bDWFAW/versions/g1SKoGQJ/touhoulittlemaid-1.5.3-forge%2Bmc1.20.1.jar |
+| 187 | `twilightdelight-2.2.10.jar` | Modrinth | https://cdn.modrinth.com/data/d6cSefpO/versions/KISQwCjy/twilightdelight-2.2.10.jar |
+| 188 | `twilightforest-1.20.1-4.3.2508-universal.jar` | CurseForge | https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar |
+| 189 | `waystones-forge-1.20.1-14.1.21.jar` | Modrinth | https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar |
+| 190 | `xaerominimap-forge-1.20.1-26.6.0.jar` | Modrinth | https://cdn.modrinth.com/data/1bokaNcj/versions/dB6E0CY9/xaerominimap-forge-1.20.1-26.6.0.jar |
+| 191 | `xaeroworldmap-forge-1.20.1-1.47.0.jar` | Modrinth | https://cdn.modrinth.com/data/NcUtCpym/versions/KtEupJvB/xaeroworldmap-forge-1.20.1-1.47.0.jar |
+| 192 | `xplus-keyhints-1.2.0-forge-mc1.20.1.jar` | Modrinth | https://cdn.modrinth.com/data/fdlt0IBB/versions/8uCjJ4uA/xplus-keyhints-1.2.0-forge-mc1.20.1.jar |
+| 193 | `yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar` | Modrinth | https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar |
