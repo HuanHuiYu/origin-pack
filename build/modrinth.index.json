@@ -486,6 +486,21 @@
       "fileSize": 2096322
     },
     {
+      "path": "mods/fastleafdecay-forge-1.20-26.3.jar",
+      "hashes": {
+        "sha1": "cb48a423255524492c239d43d07a93fe6123fe62",
+        "sha512": "08afd68f829d6fc988f8c3d75081f4949d31e5c8581775a44d97ff8316f23fd24507bc56bf37b6184fc83ea3d1c553edd5a3239c99454f49c133012cb4b2d790"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/FnE6S0Zk/versions/Zl6rNgdD/fastleafdecay-forge-1.20-26.3.jar"
+      ],
+      "fileSize": 21012
+    },
+    {
       "path": "mods/Powah-5.0.11.jar",
       "hashes": {
         "sha1": "f6dca27edc5de2e33de36969622c0ce3060ccd72",
@@ -2466,21 +2481,6 @@
       "fileSize": 1045192
     },
     {
-      "path": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
-      "hashes": {
-        "sha1": "366e0f0c7ca746fee327392d3569b31aefd34b5a",
-        "sha512": "51754d743b86bf89da5c15a1c2b733f4b3713bf2aa7e6bd4d920cd36bc7923f2de316903fbe0d675a37f848929508c0e418dec1ecf7e87342f547fe32e75f8f4"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar"
-      ],
-      "fileSize": 362339
-    },
-    {
       "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
       "hashes": {
         "sha1": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
@@ -2494,6 +2494,21 @@
         "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar"
       ],
       "fileSize": 2239688
+    },
+    {
+      "path": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
+      "hashes": {
+        "sha1": "366e0f0c7ca746fee327392d3569b31aefd34b5a",
+        "sha512": "51754d743b86bf89da5c15a1c2b733f4b3713bf2aa7e6bd4d920cd36bc7923f2de316903fbe0d675a37f848929508c0e418dec1ecf7e87342f547fe32e75f8f4"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/PuyPazRT/versions/YkeJNm33/SmartBrainLib-forge-1.20.1-1.15.jar"
+      ],
+      "fileSize": 362339
     },
     {
       "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
@@ -2526,21 +2541,6 @@
       "fileSize": 181437
     },
     {
-      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
-      "hashes": {
-        "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
-        "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar"
-      ],
-      "fileSize": 5418741
-    },
-    {
       "path": "mods/fzzy_config-0.7.7+1.20.1+forge.jar",
       "hashes": {
         "sha1": "1a4f550dea4fb6316a96591dc46a463ee1f6602b",
@@ -2554,6 +2554,21 @@
         "https://cdn.modrinth.com/data/hYykXjDp/versions/53kg5uoF/fzzy_config-0.7.7%2B1.20.1%2Bforge.jar"
       ],
       "fileSize": 2397175
+    },
+    {
+      "path": "mods/SimplyTooltips-forge-0.1.5-1.20.1.jar",
+      "hashes": {
+        "sha1": "6f437b9269a171bf88eb6215f0dfab6e614f9f00",
+        "sha512": "802790a630344de51c74f30e02ac1a2454b6dbc8450e7ea0101495a9196a7d320ad746b4a4628fa43f6e615b6bf15acd9574791c69c4ce5caea756e71dfc5895"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/6avVoBVB/versions/s87jNabF/SimplyTooltips-forge-0.1.5-1.20.1.jar"
+      ],
+      "fileSize": 5418741
     },
     {
       "path": "mods/Mantle-1.20.1-1.11.128.jar",
@@ -2631,21 +2646,6 @@
       "fileSize": 646512
     },
     {
-      "path": "mods/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar",
-      "hashes": {
-        "sha1": "c9605c0e871900297bf513e8630aebf878615235",
-        "sha512": "e8a43f9750c8f1f131f2f686c68ce4876ec00d863ba06a79e8241d5503c77a95ae873892025559cbf56ff236361ceadc462e38ae80a42dd693affe4e38a30e3f"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
-      ],
-      "fileSize": 230329
-    },
-    {
       "path": "mods/puffish_attributes-0.8.4-1.20-forge.jar",
       "hashes": {
         "sha1": "cb70611a5314400fd95721ee1bf67442cb817161",
@@ -2659,6 +2659,21 @@
         "https://cdn.modrinth.com/data/FCFcFw09/versions/dnlo4pH7/puffish_attributes-0.8.4-1.20-forge.jar"
       ],
       "fileSize": 237960
+    },
+    {
+      "path": "mods/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar",
+      "hashes": {
+        "sha1": "c9605c0e871900297bf513e8630aebf878615235",
+        "sha512": "e8a43f9750c8f1f131f2f686c68ce4876ec00d863ba06a79e8241d5503c77a95ae873892025559cbf56ff236361ceadc462e38ae80a42dd693affe4e38a30e3f"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/IAao6ECB/versions/zBxbtY3a/pufferfish_unofficial_additions-1.20.1-2.2.4-all.jar"
+      ],
+      "fileSize": 230329
     },
     {
       "path": "mods/butchery-5.3.1-forge-1.20.1.jar",
@@ -2854,6 +2869,21 @@
         "https://edge.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar"
       ],
       "fileSize": 23332091
+    },
+    {
+      "path": "mods/AlwaysEat-5.2.jar",
+      "hashes": {
+        "sha1": "250cafb62c3f73cce919a56899ebd94424036735",
+        "sha512": "6456319e2353364b191835ae95618282c9175ee1e7b06e76bdcda49a38e4f660d971827bd4589e9ad3d3910bf85dcca92ea1c04ba7a9ba592af6c930b48db9b5"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://edge.forgecdn.net/files/3930/804/AlwaysEat-5.2.jar"
+      ],
+      "fileSize": 11372
     }
   ],
   "dependencies": {

@@ -218,6 +218,8 @@ MAP = {
     "elytraslot": "鞘翅槽",
     "skinlayers3d": "3D皮肤层",
     "caelus": "Caelus前置",
+    "fastleafdecay": "快速落叶",
+    "alwayseat": "吃不停",
 }
 
 pairs = sorted(MAP.items(), key=lambda kv: -len(kv[0]))

@@ -77,6 +77,14 @@ EXTRA = [
         "size": 23332091,
         "title": "The Twilight Forest 暮色森林",
     },
+    {
+        "file": "AlwaysEat-5.2.jar",
+        "url": "https://edge.forgecdn.net/files/3930/804/AlwaysEat-5.2.jar",
+        "sha1": "250cafb62c3f73cce919a56899ebd94424036735",
+        "sha512": "6456319e2353364b191835ae95618282c9175ee1e7b06e76bdcda49a38e4f660d971827bd4589e9ad3d3910bf85dcca92ea1c04ba7a9ba592af6c930b48db9b5",
+        "size": 11372,
+        "title": "AlwaysEat 吃不停",
+    },
 ]
 
 ROOTS = [
@@ -92,7 +100,7 @@ ROOTS = [
     "create", "createaddition",
     "copycats", "create-connected", "create-diesel-generators",
     "create-enchantment-industry", "create-central-kitchen", "farmers-delight",
-    "elytra-slot", "3dskinlayers",
+    "elytra-slot", "3dskinlayers", "fastleafdecay",
     # 能源/存储
     "powah", "pipez", "ae2",
     # 魔法
