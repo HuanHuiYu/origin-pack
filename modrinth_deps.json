@@ -1,0 +1,142 @@
+{
+ "maid-restaurant": [
+  {
+   "project": "Kaleidoscope Cookery",
+   "type": null
+  },
+  {
+   "project": "Touhou Little Maid",
+   "type": null
+  }
+ ],
+ "kaleidoscope-cookery": [],
+ "civillis": [
+  {
+   "project": "Fabric API",
+   "type": null
+  }
+ ],
+ "civillis-technology-compatibility": [
+  {
+   "project": "Civillis",
+   "type": null
+  }
+ ],
+ "roadweaver": [
+  {
+   "project": "Cloth Config API",
+   "type": null
+  }
+ ],
+ "village-horizons-plus": [],
+ "maid-storage-manager": [
+  {
+   "project": "Touhou Little Maid",
+   "type": null
+  },
+  {
+   "project": "Refined Storage",
+   "type": null
+  },
+  {
+   "project": "Ars Nouveau",
+   "type": null
+  },
+  {
+   "project": "Just Enough Items (JEI)",
+   "type": null
+  },
+  {
+   "project": "Create",
+   "type": null
+  },
+  {
+   "project": "EMI",
+   "type": null
+  },
+  {
+   "project": "Botania",
+   "type": null
+  },
+  {
+   "project": "Mekanism",
+   "type": null
+  },
+  {
+   "project": "KubeJS",
+   "type": null
+  },
+  {
+   "project": "Cloth Config API",
+   "type": null
+  },
+  {
+   "project": "Patchouli",
+   "type": null
+  },
+  {
+   "project": "Applied Energistics 2",
+   "type": null
+  }
+ ],
+ "occultism": [
+  {
+   "project": "Magic Particles Lib",
+   "type": null
+  },
+  {
+   "project": "Curios API Continuation",
+   "type": null
+  },
+  {
+   "project": "Theurgy",
+   "type": null
+  },
+  {
+   "project": "Modonomicon",
+   "type": null
+  },
+  {
+   "project": "Curios API",
+   "type": null
+  },
+  {
+   "project": "Just Enough Items (JEI)",
+   "type": null
+  },
+  {
+   "project": "SmartBrainLib",
+   "type": null
+  },
+  {
+   "project": "Almost Unified",
+   "type": null
+  },
+  {
+   "project": "Geckolib",
+   "type": null
+  },
+  {
+   "project": "EMI",
+   "type": null
+  }
+ ],
+ "botania": [
+  {
+   "project": "Curios API",
+   "type": null
+  },
+  {
+   "project": "Patchouli",
+   "type": null
+  },
+  {
+   "project": "Trinkets",
+   "type": null
+  },
+  {
+   "project": "Fabric API",
+   "type": null
+  }
+ ]
+}
