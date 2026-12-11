@@ -24,3 +24,11 @@ extras_cache.json
 
 _cf/
 check_result.txt
+downloads/
+pclzip/
+_errtmp/
+_errtmp2/
+forge-47.4.29-installer.jar
+build.log
+push.log
+*.log

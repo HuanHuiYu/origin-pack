@@ -1,0 +1,874 @@
+===== irons_lib (85) =====
+attribute.name.irons_lib.armor_pierce ||| Armor Pierce
+attribute.name.irons_lib.armor_pierce.desc ||| Bypasses this number of enemy armor points
+attribute.name.irons_lib.arrow_damage ||| Arrow Damage
+attribute.name.irons_lib.arrow_damage.desc ||| Percentage increase to arrow-like projectiles
+attribute.name.irons_lib.crit_damage ||| Critical Damage
+attribute.name.irons_lib.crit_damage.desc ||| Percentage increase to critical hit multiplier
+attribute.name.irons_lib.dodge_chance ||| Dodge Chance
+attribute.name.irons_lib.dodge_chance.desc ||| Percent chance to negate incoming damage, with a flair
+attribute.name.irons_lib.experience_gained ||| Experience Gained
+attribute.name.irons_lib.experience_gained.desc ||| Percentage increase to Experience dropped from mobs and blocks
+attribute.name.irons_lib.healing_received ||| Healing Received
+attribute.name.irons_lib.healing_received.desc ||| Percentage increase to Healing Received
+attribute.name.irons_lib.mining_speed ||| Mining Speed
+attribute.name.irons_lib.mining_speed.desc ||| Percentage increase to Mining Speed
+attribute.name.irons_lib.projectile_damage ||| Projectile Damage
+attribute.name.irons_lib.projectile_damage.desc ||| Percentage increase to all projectile damage
+block.irons_lib.player_statue ||| Patreon Statue
+block.irons_lib.player_statue.guide.1 ||| Use a nametag of a Patron to set player
+block.irons_lib.player_statue.guide.2 ||| Crouch-Click to edit pose
+block.irons_lib.player_statue.pose.applause ||| Applause
+block.irons_lib.player_statue.pose.archery ||| Archery
+block.irons_lib.player_statue.pose.at_guard ||| At Guard
+block.irons_lib.player_statue.pose.attention ||| Attention
+block.irons_lib.player_statue.pose.ballet ||| Ballet
+block.irons_lib.player_statue.pose.dafoe_i ||| Dafoe I
+block.irons_lib.player_statue.pose.dafoe_ii ||| Dafoe II
+block.irons_lib.player_statue.pose.david ||| David
+block.irons_lib.player_statue.pose.dinnerbone ||| Dinnerbone
+block.irons_lib.player_statue.pose.dramatic ||| Dramatic
+block.irons_lib.player_statue.pose.exploring ||| Exploring
+block.irons_lib.player_statue.pose.fallen ||| Fallen
+block.irons_lib.player_statue.pose.heart ||| Heart
+block.irons_lib.player_statue.pose.him ||| Him
+block.irons_lib.player_statue.pose.kneeling ||| Kneeling
+block.irons_lib.player_statue.pose.mantis ||| Mantis
+block.irons_lib.player_statue.pose.marionette ||| Marionette
+block.irons_lib.player_statue.pose.mourn ||| Mourn
+block.irons_lib.player_statue.pose.neutral ||| Neutral
+block.irons_lib.player_statue.pose.perched ||| Perched
+block.irons_lib.player_statue.pose.pointing_forward ||| Pointing Forward
+block.irons_lib.player_statue.pose.reaching ||| Reaching
+block.irons_lib.player_statue.pose.ready_to_strike ||| Ready to Strike
+block.irons_lib.player_statue.pose.salute ||| Salute
+block.irons_lib.player_statue.pose.scout_salute ||| Scout Salute
+block.irons_lib.player_statue.pose.sitting ||| Sitting
+block.irons_lib.player_statue.pose.squat ||| Squat
+block.irons_lib.player_statue.pose.statue ||| Statue
+block.irons_lib.player_statue.pose.walking ||| Walking
+block.irons_lib.player_statue.pose.waving ||| Waving
+block.irons_lib.player_statue.pose.zombie ||| Zombie
+block.irons_lib.player_statue.pose_guide ||| Click to set Pose
+block.irons_lib.player_statue.unknown_player ||| Unknown
+block.irons_lib.player_statue.unset_player ||| Unset
+block.irons_lib.transmog_table ||| Patreon Transmog Table
+tooltip.irons_lib.patreon.tier.acolyte ||| Acolyte
+tooltip.irons_lib.patreon.tier.ancient_magician ||| Ancient Magician
+tooltip.irons_lib.patreon.tier.none ||| None
+tooltip.irons_lib.patreon.tier.wizard ||| Wizard
+tooltip.irons_lib.shift_tooltip ||| [%s] +
+tooltip.irons_lib.transmog_failure ||| Missing transmog permissions
+tooltip.irons_lib.transmog_option.remove ||| Remove Transmog
+tooltip.irons_lib.transmog_option.requirement ||| Requires %s Patreon Status
+tooltip.irons_lib.transmog_option.supported_slots ||| Supported Slots: %s
+tooltip.irons_lib.transmog_option.supported_slots.all ||| All
+tooltip.irons_lib.transmog_option.supported_slots.chest ||| Chestplate
+tooltip.irons_lib.transmog_option.supported_slots.feet ||| Boots
+tooltip.irons_lib.transmog_option.supported_slots.head ||| Helmet
+tooltip.irons_lib.transmog_option.supported_slots.legs ||| Leggings
+tooltip.irons_lib.transmog_option.title ||| Patreon Transmog:
+tooltip.irons_lib.transmog_title ||| ♦ Patreon Transmog: %s
+transmog.irons_lib.adventurer ||| Adventurer
+transmog.irons_lib.autumn_knight ||| Autumn Knight
+transmog.irons_lib.onyx_shadow ||| Onyx Shadow
+transmog.irons_lib.pumpkin_head ||| Pumpkin Head
+transmog.irons_lib.pumpkin_head_creeper ||| Pumpkin Head - Creeper
+transmog.irons_lib.pumpkin_head_happy ||| Pumpkin Head - Happy
+transmog.irons_lib.pumpkin_head_sad ||| Pumpkin Head - Sad
+transmog.irons_lib.red_rogue ||| Red Rogue
+transmog.irons_lib.ruby_warrior ||| Ruby Warrior
+transmog.irons_lib.sapphire_scholar ||| Sapphire Scholar
+transmog.irons_lib.silver_sorcerer ||| Silver Sorcerer
+transmog.irons_lib.standard_wizard_hat ||| Wizard Hat
+transmog.irons_lib.standard_wizard_robes ||| Wizard Robes
+transmog.irons_lib.traveler ||| Traveler
+transmog.irons_lib.witchhunter ||| Witch-Hunter
+===== dragonlib (76) =====
+block.dragonlib.dragon ||| Dragon
+category.dragonlib.keybinds ||| DragonLib Actions
+compat.dragonlib.click_to_open_modpage ||| Click to open mod page
+compat.dragonlib.sodium_warn ||| You are using %s. To avoid visual glitches with colored blocks, please also install %s.
+dragonlib.time_format.dhm ||| %s days %s hrs. %s min.
+dragonlib.time_format.hm ||| %s hrs. %s min.
+dragonlib.time_format.hours_12 ||| 12 hours format
+dragonlib.time_format.hours_24 ||| 24 hours format
+dragonlib.time_format.m ||| %s min.
+dragonlib.time_format.ticks ||| Ticks
+enum.dragonlib.alignment.center ||| Center
+enum.dragonlib.alignment.description ||| The orientation on a horizontal plane.
+enum.dragonlib.alignment.info.center ||| The element is located in the center of the defined area.
+enum.dragonlib.alignment.info.left ||| The element is located at the left border of the defined area.
+enum.dragonlib.alignment.info.right ||| The element is located at the right border of the defined area.
+enum.dragonlib.alignment.left ||| Left
+enum.dragonlib.alignment.right ||| Right
+enum.dragonlib.time_format.description ||| Defines in which format the time should be displayed.
+enum.dragonlib.time_format.hours_12 ||| 12 hours format
+enum.dragonlib.time_format.hours_24 ||| 24 hours format
+enum.dragonlib.time_format.info.hours_12 ||| Time in the 12 hours format.
+enum.dragonlib.time_format.info.hours_24 ||| Time in the 24 hours format.
+enum.dragonlib.time_format.info.ticks ||| Time in minecraft game ticks between 0 and 24000.
+enum.dragonlib.time_format.ticks ||| Ticks
+gui.dragonlib.autocomplete.no_results ||| No results
+gui.dragonlib.colorpicker.opacity ||| Opacity
+gui.dragonlib.colorpicker.title ||| Color Picker
+gui.dragonlib.menu.copy ||| Copy
+gui.dragonlib.menu.cut ||| Cut
+gui.dragonlib.menu.decrement ||| Decrement
+gui.dragonlib.menu.delete ||| Delete
+gui.dragonlib.menu.increment ||| Increment
+gui.dragonlib.menu.paste ||| Paste
+gui.dragonlib.menu.redo ||| Redo
+gui.dragonlib.menu.select_all ||| Select all
+gui.dragonlib.menu.undo ||| Undo
+gui.dragonlib.scrollbar.bottom ||| Down
+gui.dragonlib.scrollbar.here ||| Scroll here
+gui.dragonlib.scrollbar.left ||| Left
+gui.dragonlib.scrollbar.page_down ||| Page down
+gui.dragonlib.scrollbar.page_left ||| Page left
+gui.dragonlib.scrollbar.page_right ||| Page right
+gui.dragonlib.scrollbar.page_up ||| Page up
+gui.dragonlib.scrollbar.right ||| Right
+gui.dragonlib.scrollbar.step_down ||| Scroll down
+gui.dragonlib.scrollbar.step_left ||| Scroll left
+gui.dragonlib.scrollbar.step_right ||| Scroll right
+gui.dragonlib.scrollbar.step_up ||| Scroll up
+gui.dragonlib.scrollbar.top ||| Top
+gui.dragonlib.textbox.copy_plain ||| Copy as plain text
+gui.dragonlib.textbox.format ||| Formatting
+gui.dragonlib.textbox.paste_plain ||| Paste as plain text
+key.dragonlib.overlay_interaction_mode ||| Toggle Overlay Interaction Mode
+text.dragonlib.close ||| Close
+text.dragonlib.collapse ||| Collapse
+text.dragonlib.count ||| Count
+text.dragonlib.dragon ||| Dragon
+text.dragonlib.expand ||| Expand
+text.dragonlib.false ||| False
+text.dragonlib.go_back ||| Go back
+text.dragonlib.go_down ||| Go down
+text.dragonlib.go_forth ||| Go forth
+text.dragonlib.go_left ||| Go left
+text.dragonlib.go_right ||| Go right
+text.dragonlib.go_to_bottom ||| Go to bottom
+text.dragonlib.go_to_top ||| Go to top
+text.dragonlib.go_up ||| Go up
+text.dragonlib.hide ||| Hide
+text.dragonlib.next ||| Next
+text.dragonlib.previous ||| Previous
+text.dragonlib.refresh ||| Refresh
+text.dragonlib.reload ||| Reload
+text.dragonlib.reset_defaults ||| Reset defaults
+text.dragonlib.search ||| Search
+text.dragonlib.show ||| Show
+text.dragonlib.true ||| True
+===== tectonic (96) =====
+config.tectonic.category.biomes ||| Biomes
+config.tectonic.category.caves ||| Caves
+config.tectonic.category.continents ||| Continents
+config.tectonic.category.general ||| General
+config.tectonic.category.global_terrain ||| Global Terrain
+config.tectonic.category.islands ||| Islands
+config.tectonic.category.oceans ||| Oceans
+config.tectonic.default ||| Default: 
+config.tectonic.option.carvers_enabled ||| Carvers Enabled
+config.tectonic.option.carvers_enabled.tooltip ||| Whether old caves/ravines should generate.
+§cGame restart required!
+config.tectonic.option.cheese_additive ||| Cheese Additive: %s
+config.tectonic.option.cheese_additive.tooltip ||| Density added to cheese caves. Lower values = bigger cheese caves.
+config.tectonic.option.cheese_enabled ||| Cheese Enabled
+config.tectonic.option.cheese_enabled.tooltip ||| The standard expansive, large cheese-shaped caves.
+config.tectonic.option.continents_scale ||| Continents Scale: %s
+config.tectonic.option.continents_scale.tooltip ||| Horizontally scales continents. Lower values = larger continents and oceans between them.
+config.tectonic.option.deep_ocean_depth ||| Deep Ocean Depth: %s
+config.tectonic.option.deep_ocean_depth.tooltip ||| 0 is at sea level, -0.5 is 64 blocks below sea level.
+config.tectonic.option.depth_cutoff_size ||| Depth Cutoff Size: %s
+config.tectonic.option.depth_cutoff_size.tooltip ||| The distance in depth between the start and end of the depth cutoff. 0.1 means caves close over ~12 blocks, 0.0 means caves cut off at the `depth_cutoff_start` value immediately.
+config.tectonic.option.depth_cutoff_start ||| Depth Cutoff Start: %s
+config.tectonic.option.depth_cutoff_start.tooltip ||| The depth noise value that caves stop generating. 0.1 cuts off caves ~12 blocks below the surface, 0.5 cuts off caves ~64 blocks below the surface.
+config.tectonic.option.elevation_boost ||| Elevation Boost: %s
+config.tectonic.option.elevation_boost.tooltip ||| Increases the effects of Vertical Scale on mountainous terrain. This will increase the scale of mountains and plateaus faster than lowlands.
+config.tectonic.option.enabled ||| Enabled
+config.tectonic.option.enabled.tooltip ||| Islands with vanilla mountainous terrain dot the oceans.
+§6With Terralith installed, these spawn volcanoes!
+config.tectonic.option.erosion_scale ||| Erosion Scale: %s
+config.tectonic.option.erosion_scale.tooltip ||| Horizontally scales erosion, primarily impacting mountains. Lower values = thicker mountain ranges and terrain between them.
+config.tectonic.option.flat_terrain_skew ||| Flat Terrain Skew: %s
+config.tectonic.option.flat_terrain_skew.tooltip ||| The threshold where plateau terrain becomes flatter terrain. Positive numbers favor flat terrain and negative numbers favor plateau terrain.
+config.tectonic.option.jungle_pillars ||| Jungle Pillars
+config.tectonic.option.jungle_pillars.tooltip ||| Some jungles generate massive pillars that can extend upwards of a hundred blocks tall.
+config.tectonic.option.lava_tunnels ||| Lava Tunnels
+config.tectonic.option.lava_tunnels.tooltip ||| Rare, deep underground tunnels of lava sometimes generate at the bottom of the world.
+config.tectonic.option.max_y ||| Max Y: %s
+config.tectonic.option.max_y.tooltip ||| The maximum build and generation height. The old Increased Height setting set this to 640.
+config.tectonic.option.min_y ||| Min Y: %s
+config.tectonic.option.min_y.tooltip ||| The minimum build and generation height.
+config.tectonic.option.mod_enabled ||| Mod Enabled
+config.tectonic.option.mod_enabled.tooltip ||| When disabled, the mod lays dormant and does nothing.
+§cGame restart required!
+config.tectonic.option.monument_offset ||| Ocean Monument Offset: %s
+config.tectonic.option.monument_offset.tooltip ||| Offsets (vanilla) ocean monuments to adjust for deeper oceans.
+config.tectonic.option.noise_multiplier ||| Noise Multiplier: %s
+config.tectonic.option.noise_multiplier.tooltip ||| Multipliers the island noise, making normal and mushroom islands more common.
+config.tectonic.option.noise_offset ||| Noise Offset: %s
+config.tectonic.option.noise_offset.tooltip ||| Offsets the island noise. Higher values favor normal islands, lower values favor mushroom islands.
+config.tectonic.option.noise_scale ||| Noise Scale: %s
+config.tectonic.option.noise_scale.tooltip ||| Horizontally scales islands. Lower values = larger islands and oceans between them.
+config.tectonic.option.noodle_additive ||| Noodle Additive: %s
+config.tectonic.option.noodle_additive.tooltip ||| Density added to noodle caves. Lower values = bigger noodle caves.
+config.tectonic.option.noodle_enabled ||| Noodle Enabled
+config.tectonic.option.noodle_enabled.tooltip ||| The narrow, claustrophobic noodle-shaped caves.
+config.tectonic.option.ocean_depth ||| Ocean Depth: %s
+config.tectonic.option.ocean_depth.tooltip ||| 0 is at sea level, -0.5 is 64 blocks below sea level.
+config.tectonic.option.ocean_offset ||| Ocean Offset: %s
+config.tectonic.option.ocean_offset.tooltip ||| Skews terrain towards or away from oceans. Lower values = more oceans.
+§cAbove -0.45, deep oceans will not spawn!
+§4Above -0.2, oceans will not spawn!
+config.tectonic.option.remove_frozen_ocean_ice ||| Remove Frozen Ocean Ice
+config.tectonic.option.remove_frozen_ocean_ice.tooltip ||| Removes the surface ice from Frozen Oceans, making them as navigable as Deep Frozen Oceans.
+config.tectonic.option.ridge_scale ||| Ridge Scale: %s
+config.tectonic.option.ridge_scale.tooltip ||| Horizontally scales the ridge noise, primarily impacting rivers and terrain around them like plateaus. Lower values = wider rivers and terrain between them.
+config.tectonic.option.river_lanterns ||| River Lanterns
+config.tectonic.option.river_lanterns.tooltip ||| Underground rivers will rarely generate with hanging lanterns.
+config.tectonic.option.rolling_hills ||| Rolling Hills
+config.tectonic.option.rolling_hills.tooltip ||| Some Plains biomes generate very smooth, hilly terrain.
+config.tectonic.option.snow_start_offset ||| Snow Start Offset: %s
+config.tectonic.option.snow_start_offset.tooltip ||| Offsets the y-level snow in cold biomes like Taigas starts at.
+config.tectonic.option.spaghetti_enabled ||| Spaghetti Enabled
+config.tectonic.option.spaghetti_enabled.tooltip ||| The tunneling, medium sized spaghetti-shaped caves.
+config.tectonic.option.temperature_multiplier ||| Temperature Multiplier: %s
+config.tectonic.option.temperature_multiplier.tooltip ||| Multiplies the temperature noise, causing extreme cold/warm biomes (snowy biomes, deserts) to be favored.
+config.tectonic.option.temperature_offset ||| Temperature Offset: %s
+config.tectonic.option.temperature_offset.tooltip ||| Offsets the average value of the temperature noise. Higher values favor more deserts/warm biomes, lower values favor more snowy/cold biomes.
+config.tectonic.option.temperature_scale ||| Temperature Scale: %s
+config.tectonic.option.temperature_scale.tooltip ||| Horizontally scales the temperature noise. Lower values = larger distance between biomes of different temperatures.
+config.tectonic.option.ultrasmooth ||| Ultrasmooth
+config.tectonic.option.ultrasmooth.tooltip ||| Greatly smoothens out the terrain like Tectonic v2, removing staircasing artifacts at the cost of strange/broken generation in deep oceans and windswept biomes.
+§cGame restart required on 1.20!
+config.tectonic.option.underground_rivers ||| Underground Rivers
+config.tectonic.option.underground_rivers.tooltip ||| Rivers that reach mountain ranges continue underground, allowing smoother boat exploration.
+config.tectonic.option.vegetation_multiplier ||| Vegetation Multiplier: %s
+config.tectonic.option.vegetation_multiplier.tooltip ||| Multiplies the vegetation noise, causing extreme dry/humid biomes (sunflower plains, dark forests) to be favored.
+config.tectonic.option.vegetation_offset ||| Vegetation Offset: %s
+config.tectonic.option.vegetation_offset.tooltip ||| Offsets the average value of the vegetation noise. Higher values favor more densely vegetated biomes, lower values favor more sparsely vegetated biomes.
+config.tectonic.option.vegetation_scale ||| Vegetation Scale: %s
+config.tectonic.option.vegetation_scale.tooltip ||| Horizontally scales the vegetation noise. Lower values = larger distance between biomes of different humidities (e.g. savannas and jungles).
+config.tectonic.option.vertical_scale ||| Vertical Scale: %s
+config.tectonic.option.vertical_scale.tooltip ||| Vertically stretches terrain above sea level. Doubling this value will double the surface's height at a given point from sea level.
+§cGame restart required on 1.20!
+config.tectonic.title ||| Tectonic Config
+config.tectonic.view_presets ||| View Presets...
+pack_name.tectonic.tectonic/overlay.increased_height ||| Tectonic 640 build limit
+pack_name.tectonic.tectonic/overlay.increased_height_terratonic ||| Tectonic 640 build limit
+pack_name.tectonic.tectonic/overlay.mod ||| Tectonic mod-reliant data
+pack_name.tectonic.tectonic/overlay.terratonic ||| Terralith-Tectonic compat data
+preset.tectonic.default ||| Default
+preset.tectonic.deserted ||| Deserted
+preset.tectonic.large_biomes ||| Large Biomes
+preset.tectonic.title ||| Presets
+===== bettermineshafts (60) =====
+Use /locate structure #bettermineshafts:better_mineshafts instead! ||| Use /locate structure #bettermineshafts:better_mineshafts instead!
+text.autoconfig.bettermineshafts-fabric-1_20.category.default ||| Main Settings
+text.autoconfig.bettermineshafts-fabric-1_20.category.ores ||| Ore Deposits
+text.autoconfig.bettermineshafts-fabric-1_20.category.spawnrates ||| Spawn Rates & More
+text.autoconfig.bettermineshafts-fabric-1_20.option.disableVanillaMineshafts ||| Disable Vanilla Mineshafts
+text.autoconfig.bettermineshafts-fabric-1_20.option.disableVanillaMineshafts.@Tooltip ||| Whether or not vanilla mineshafts should be disabled.
+text.autoconfig.bettermineshafts-fabric-1_20.option.maxY ||| Maximum y-coordinate
+text.autoconfig.bettermineshafts-fabric-1_20.option.maxY.@Tooltip ||| The highest the floor of a mineshaft can be.
+text.autoconfig.bettermineshafts-fabric-1_20.option.minY ||| Minimum y-coordinate
+text.autoconfig.bettermineshafts-fabric-1_20.option.minY.@Tooltip ||| The lowest the floor of a mineshaft can be.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores ||| Ore Deposits
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[0] ||| Configure ore deposit spawn chances.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[1] ||| MAKE SURE ALL THE VALUES ADD UP TO 100,
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.@Tooltip[2] ||| or things won't work the way you want them to!!
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.coal ||| Coal Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.coal.@Tooltip ||| Percent chance of an ore deposit containing coal.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.cobble ||| Cobble Spawn Chance (Empty deposit)
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.cobble.@Tooltip ||| Percent chance of an ore deposit being cobblestone only.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.diamond ||| Diamond Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.diamond.@Tooltip ||| Percent chance of an ore deposit containing diamond.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.emerald ||| Emerald Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.emerald.@Tooltip ||| Percent chance of an ore deposit containing emerald.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.enabled ||| Enable Ore Deposits
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.gold ||| Gold Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.gold.@Tooltip ||| Percent chance of an ore deposit containing gold.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.iron ||| Iron Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.iron.@Tooltip ||| Percent chance of an ore deposit containing iron.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.lapis ||| Lapis Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.lapis.@Tooltip ||| Percent chance of an ore deposit containing lapis.
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.redstone ||| Redstone Spawn Chance
+text.autoconfig.bettermineshafts-fabric-1_20.option.ores.redstone.@Tooltip ||| Percent chance of an ore deposit containing redstone.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates ||| Spawn Rates & More
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.@Tooltip ||| Customize spawn rates for various mineshaft parts and decorations.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.cobwebSpawnRate ||| Cobweb Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.cobwebSpawnRate.@Tooltip ||| The spawn rate for cobwebs.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.lanternSpawnRate ||| Lantern Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.lanternSpawnRate.@Tooltip ||| The spawn rate for lanterns in the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftChestMinecartSpawnRate ||| Main Shaft Chest Minecart Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftChestMinecartSpawnRate.@Tooltip ||| The spawn rate for minecarts holding chests in the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftTntMinecartSpawnRate ||| Main Shaft TNT  Minecart Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.mainShaftTntMinecartSpawnRate.@Tooltip ||| The spawn rate for minecarts holding TNT in the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftChestMinecartSpawnRate ||| Small Shaft Chest Minecart Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftChestMinecartSpawnRate.@Tooltip ||| The spawn rate for minecarts holding chests in small shafts.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength ||| Small Shaft Piece Chain Length
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength.@Tooltip[0] ||| The number of "pieces" (e.g. straight, turn, etc) in a single small shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftPieceChainLength.@Tooltip[1] ||| This determines the overall size of small shafts.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftSpawnRate ||| Small Shaft Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftSpawnRate.@Tooltip ||| The spawn rate for smaller tunnels that generate along the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftTntMinecartSpawnRate ||| Small Shaft TNT Minecart Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.smallShaftTntMinecartSpawnRate.@Tooltip ||| The spawn rate for minecarts holding TNT in small shafts.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.torchSpawnRate ||| Torch Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.torchSpawnRate.@Tooltip ||| The spawn rate for torches in small shafts.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationDungeonSpawnRate ||| Workstation Cellar Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationDungeonSpawnRate.@Tooltip ||| The spawn rate for workstation cellars below workstations along the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationSpawnRate ||| Workstation Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.workstationSpawnRate.@Tooltip ||| The spawn rate for workstation side rooms along the main shaft.
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance ||| Abandoned Miners' Outpost Spawn Rate
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance.@Tooltip[0] ||| Percent chance of an Abandoned Miners' Outpost to spawn
+text.autoconfig.bettermineshafts-fabric-1_20.option.spawnRates.zombieVillagerRoomSpawnChance.@Tooltip[1] ||| at the end of a small mineshaft tunnel.
+text.autoconfig.bettermineshafts-fabric-1_20.title ||| YUNG's Better Mineshafts
+===== kc (545) =====
+advancements.alex_i_can_fly.descr ||| Use Holy Dust to Craft Angel Flight Potions
+advancements.alex_i_can_fly.title ||| Alex, I can Fly!
+advancements.armor_of_the_abyss.descr ||| Crafting Sherif Armor with Sculk items
+advancements.armor_of_the_abyss.title ||| Armor of the Abyss
+advancements.biohazard_mutation.descr ||| Craft a Sculk Capsule
+advancements.biohazard_mutation.title ||| Biohazard Mutations
+advancements.blade_runner_of_cities.descr ||| Craft The Vissiblade
+advancements.blade_runner_of_cities.title ||| Blade Runner... Of Villages
+advancements.blockbuster_tamer.descr ||| Tame Vessiyah using Redstone Blocks. [Note, Vissiyah needs to be about 1/8 health down]
+advancements.blockbuster_tamer.title ||| Blockbuster Tamer
+advancements.carapace_diem.descr ||| Craft False Prophet Armor using Vessipace
+advancements.carapace_diem.title ||| Carapace Diem
+advancements.deer_god.descr ||| Tame Nostarion with Hallow Dust
+advancements.deer_god.title ||| Deer God...
+advancements.dont_worry_bee_happy.descr ||| Tame Nectra using Royal Nectar
+advancements.dont_worry_bee_happy.title ||| Don't Worry Bee Happy
+advancements.echo_breath.descr ||| Craft a Sculk Ray with Sculk items
+advancements.echo_breath.title ||| Echo Breath
+advancements.flower_power_literally.descr ||| Tame Snifferous Using the Torchflower Bouquet [NOTE: He needs to be atleast 1/2 health]
+advancements.flower_power_literally.title ||| Flower Power... Literally
+advancements.from_pest_to_menace.descr ||| Craft Redstone Capsules to Mutate a Silverfish Into Vessiah, Phase One 
+advancements.from_pest_to_menace.title ||| From Pest To Menace
+advancements.hallow_be_thy_comb.descr ||| Obtain Royal Nectar By Right-Clicking a Honeycomb in Hallow Water
+advancements.hallow_be_thy_comb.title ||| Hallow Be Thy Comb
+advancements.here_we_go.descr ||| Tame Hog Kong with Netherwart Blocks
+advancements.here_we_go.title ||| Here We Go...
+advancements.kaiju_calamity_reward.descr ||| Thank you for installing Kaiju Calamity
+advancements.kaiju_calamity_reward.title ||| Kaiju Calamity
+advancements.kaiju_data.descr ||| Craft an Atlas to Learn About Kaijus
+advancements.kaiju_data.title ||| Kaiju Data
+advancements.king_of_the_monsters.descr ||| Tame Grumpzilla with Echo Shards [HINT: Requires Low Health]
+advancements.king_of_the_monsters.title ||| King of the Kaijus
+advancements.minezilla.descr ||| Make Snifferous Armor - Strong Mining Armor
+advancements.minezilla.title ||| Rock'n'Stone, Minezilla!
+advancements.one_wheel_to_rule_them_all.descr ||| Craft a Snifferous Saddle to ride Snifferous, simple right-click
+advancements.one_wheel_to_rule_them_all.title ||| One Wheel to Rule Them All
+advancements.oxygen.descr ||| Harness Oxygen... But- why?
+advancements.oxygen.title ||| Oxygen?
+advancements.project_power_house.descr ||| Obtain the Kong Gauntlet
+advancements.project_power_house.title ||| Project Power House
+advancements.ride_like_a_mecha.descr ||| Tame Oxuwar By Riding Him
+advancements.ride_like_a_mecha.title ||| Ride Like A Mecha
+advancements.son_of_grumpzilla.descr ||| Obtain a Grumpy Egg
+advancements.son_of_grumpzilla.title ||| Son Of Grumpzilla
+advancements.the_nether_oxygen.descr ||| Harness Nether Oxygen... No- Please reconcider! Don't do this!
+advancements.the_nether_oxygen.title ||| It's a Gas! 
+advancements.the_oxygen_destroyer.descr ||| Craft a Mutated Oxygen... It was meant for a greater purpose...
+advancements.the_oxygen_destroyer.title ||| An Oxygen Destroyer
+advancements.the_sculk_oxygen.descr ||| Harness Sculk Oxygen... Wait... What are you doing-
+advancements.the_sculk_oxygen.title ||| This Smells Like A Trap
+advancements.the_void_oxygen.descr ||| Harness Void Oxygen... There is still time to turn back! 
+advancements.the_void_oxygen.title ||| It's so Dark...
+attribute.kc.is_flying_kaiju ||| Is Flying Kaiju
+attribute.kc.is_kaiju ||| Is Kaiju
+attribute.kc.is_sprinting_kaiju ||| Is Sprinting Kaiju
+attribute.kc.saddled_entity ||| Saddled Entity
+attribute.kc.sitting ||| Sitting
+attribute.kc.sleeping_boss ||| Sleeping Boss
+block.kc.grumpy_egg ||| Grumpy Egg
+block.kc.hallow_water ||| Hallow Water
+block.kc.haunted_button ||| Haunted Button
+block.kc.haunted_door ||| Haunted Door
+block.kc.haunted_fence ||| Haunted Fence
+block.kc.haunted_gate ||| Haunted Gate
+block.kc.haunted_hiveblock ||| Haunted Hiveblock
+block.kc.haunted_log ||| Haunted Log
+block.kc.haunted_planks ||| Haunted Planks
+block.kc.haunted_pressure_plate ||| Haunted Pressure Plate
+block.kc.haunted_slab ||| Haunted Stairs
+block.kc.haunted_stairs ||| Haunted Stairs
+block.kc.haunted_stripped_log ||| Haunted Stripped Log
+block.kc.haunted_stripped_wood ||| Haunted Stripped Wood
+block.kc.haunted_trapdoor ||| Haunted Trapdoor
+block.kc.haunted_wood ||| Haunted Wood
+block.kc.purifite_block ||| Purifite Block
+block.kc.royal_honeycomb_block ||| Royal Honeycomb Block
+block.kc.scale_plate_trap ||| Scale Plate Trap
+block.kc.sculk_infected_egg ||| Sculk Infected Egg
+effect.kc.angel_flight_effect ||| Angel Flight Effect
+effect.kc.redstone_poison ||| Redstone Poison
+effect.kc.sculk_poison ||| Sculk Poison
+entity.kc.boss_grumpzilla ||| §3Boss Grumpzilla
+entity.kc.boss_snifferous ||| §2Boss Snifferous
+entity.kc.boss_vissiyah ||| §4Boss Vissiyah
+entity.kc.falling_star ||| Falling Star
+entity.kc.grumpy ||| Grumpy
+entity.kc.grumpzilla ||| §bGrumpzilla
+entity.kc.hog_kong ||| Hog Kong
+entity.kc.holy_gate ||| Holy Gate
+entity.kc.jet_oxuwar ||| Jet Oxuwar
+entity.kc.lucimus ||| Lucimus
+entity.kc.lucimus_hitbox_part ||| Lucimus Hitbox Part
+entity.kc.nectra ||| Nectra
+entity.kc.nostarion ||| Nostarion
+entity.kc.snifferous ||| Snifferous
+entity.kc.vissiyah ||| §cVissiyah
+entity.kc.vissiyah_phase_one ||| Vissiyah Phase One
+entity.kc.vissiyah_phase_three ||| Vissiyah Phase Three
+entity.kc.vissiyah_phase_two ||| Vissiyah Phase Two
+fluid.kc.hallow_water ||| Hallow Water
+gui.kc.cenodan_page_atlas.label_ability ||| Ability
+gui.kc.cenodan_page_atlas.label_fallen_star ||| Brine's Boom
+gui.kc.cenodan_page_atlas.label_health ||| Health - 200
+gui.kc.cenodan_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.cenodan_page_atlas.label_kaiju_title ||| Cenodan, Herobrine's Best Bird
+gui.kc.cenodan_page_atlas.label_line_1 ||| Believed to be extinct. The very
+gui.kc.cenodan_page_atlas.label_line_10 ||| capable of powerful flight and
+gui.kc.cenodan_page_atlas.label_line_11 ||| ignites all flammable objects
+gui.kc.cenodan_page_atlas.label_line_12 ||| around it. Destroyed countless of
+gui.kc.cenodan_page_atlas.label_line_13 ||| Nether Bastions with it's ability
+gui.kc.cenodan_page_atlas.label_line_14 ||| called Brine's Boom a terrain
+gui.kc.cenodan_page_atlas.label_line_15 ||| wrecker. Lava Chicken-
+gui.kc.cenodan_page_atlas.label_line_2 ||| last known creature, the Pheonix,
+gui.kc.cenodan_page_atlas.label_line_3 ||| was destroyed at her fiery nest.
+gui.kc.cenodan_page_atlas.label_line_4 ||| No eggs were ever found, but 
+gui.kc.cenodan_page_atlas.label_line_5 ||| rumors speak of hidden egg found
+gui.kc.cenodan_page_atlas.label_line_6 ||| in small Bastion outposts, which
+gui.kc.cenodan_page_atlas.label_line_7 ||| can be harvested and restored
+gui.kc.cenodan_page_atlas.label_line_8 ||| to be tamed with Warped Fungus.
+gui.kc.cenodan_page_atlas.label_line_9 ||| A demonic bird of nether flame
+gui.kc.cenodan_page_atlas.label_shield ||| Shield - 6
+gui.kc.dragan_page_atlas.label_ability ||| Ability
+gui.kc.dragan_page_atlas.label_fallen_star ||| Shulcker Bomb
+gui.kc.dragan_page_atlas.label_health ||| Health - 200
+gui.kc.dragan_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.dragan_page_atlas.label_kaiju_title ||| Dragan, The Assassin Kaiju
+gui.kc.dragan_page_atlas.label_line_1 ||| Dragan is an assassin kaiju.
+gui.kc.dragan_page_atlas.label_line_10 ||| the same remote that controls
+gui.kc.dragan_page_atlas.label_line_11 ||| him. If so, you could control his
+gui.kc.dragan_page_atlas.label_line_12 ||| shulcker bombs, an ability to
+gui.kc.dragan_page_atlas.label_line_13 ||| turn the terrain around him into
+gui.kc.dragan_page_atlas.label_line_14 ||| a waste land. He is known for
+gui.kc.dragan_page_atlas.label_line_15 ||| being a bit- impatient.
+gui.kc.dragan_page_atlas.label_line_2 ||| Once friend to noble Nectra, the
+gui.kc.dragan_page_atlas.label_line_3 ||| defender of the old world. A
+gui.kc.dragan_page_atlas.label_line_4 ||| fallen kaiju, reborn through the
+gui.kc.dragan_page_atlas.label_line_5 ||| corruption of shulker technology.
+gui.kc.dragan_page_atlas.label_line_6 ||| Now serves only destruction, he
+gui.kc.dragan_page_atlas.label_line_7 ||| is equipped with bringing the 
+gui.kc.dragan_page_atlas.label_line_8 ||| end to other worlds.
+gui.kc.dragan_page_atlas.label_line_9 ||| Perhaps he can be freed! Using
+gui.kc.dragan_page_atlas.label_shield ||| Shield - 6
+gui.kc.dreadorah_page_atlas.label_ability ||| Ability
+gui.kc.dreadorah_page_atlas.label_fallen_star ||| Dread Storm
+gui.kc.dreadorah_page_atlas.label_health ||| Health - 200
+gui.kc.dreadorah_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.dreadorah_page_atlas.label_kaiju_title ||| Emperor Dreadorah, The Defiler
+gui.kc.dreadorah_page_atlas.label_line_1 ||| The thunder bringer... A storm
+gui.kc.dreadorah_page_atlas.label_line_10 ||| It's possible he controls the
+gui.kc.dreadorah_page_atlas.label_line_11 ||| other two. So control it, control
+gui.kc.dreadorah_page_atlas.label_line_12 ||| Dreadorah. Then you can get
+gui.kc.dreadorah_page_atlas.label_line_13 ||| access to his ability called, the
+gui.kc.dreadorah_page_atlas.label_line_14 ||| dread storm. Be careful, there
+gui.kc.dreadorah_page_atlas.label_line_15 ||| is no gaurantee.
+gui.kc.dreadorah_page_atlas.label_line_2 ||| given form environment that 
+gui.kc.dreadorah_page_atlas.label_line_3 ||| bends to his will. Agressive,
+gui.kc.dreadorah_page_atlas.label_line_4 ||| merciless, and relentless. He 
+gui.kc.dreadorah_page_atlas.label_line_5 ||| can be a bit dificult to face 
+gui.kc.dreadorah_page_atlas.label_line_6 ||| alone. It's clear that there is
+gui.kc.dreadorah_page_atlas.label_line_7 ||| one true master. The two others
+gui.kc.dreadorah_page_atlas.label_line_8 ||| follow their instructions.
+gui.kc.dreadorah_page_atlas.label_line_9 ||| Clues lie in the middle head.
+gui.kc.dreadorah_page_atlas.label_shield ||| Shield - 6
+gui.kc.grumpy_page_atlas.label_ability ||| Ability
+gui.kc.grumpy_page_atlas.label_fallen_star ||| Cuteness
+gui.kc.grumpy_page_atlas.label_health ||| Health - 50
+gui.kc.grumpy_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.grumpy_page_atlas.label_kaiju_title ||| Grumpy, He just a Baby
+gui.kc.grumpy_page_atlas.label_line_1 ||| Last of the Grunters, a species
+gui.kc.grumpy_page_atlas.label_line_10 ||| search desert fossils for nests.
+gui.kc.grumpy_page_atlas.label_line_11 ||| Mother nests hide fragile eggs
+gui.kc.grumpy_page_atlas.label_line_12 ||| Father nests hold stronger bones
+gui.kc.grumpy_page_atlas.label_line_13 ||| Rub egg gently for warmth. This
+gui.kc.grumpy_page_atlas.label_line_14 ||| may trigger the hatching of the
+gui.kc.grumpy_page_atlas.label_line_15 ||| baby, but don't panic. It's safe
+gui.kc.grumpy_page_atlas.label_line_2 ||| thought long extinct, wiped out 
+gui.kc.grumpy_page_atlas.label_line_3 ||| by the invastion of the Phantom
+gui.kc.grumpy_page_atlas.label_line_4 ||| Menaces; a baby was once found
+gui.kc.grumpy_page_atlas.label_line_5 ||| but I couldn't provide it a diet
+gui.kc.grumpy_page_atlas.label_line_6 ||| Petting him while standing heals
+gui.kc.grumpy_page_atlas.label_line_7 ||| Petting him while crouching gives
+gui.kc.grumpy_page_atlas.label_line_8 ||| energy. Grumpy mostly wanders.
+gui.kc.grumpy_page_atlas.label_line_9 ||| Finding a Grunter Egg is rare,
+gui.kc.grumpy_page_atlas.label_shield ||| Shield - 3
+gui.kc.grumpzilla_page_atlas.label_ability ||| Ability
+gui.kc.grumpzilla_page_atlas.label_fallen_star ||| Echo Ray
+gui.kc.grumpzilla_page_atlas.label_health ||| Health - 600
+gui.kc.grumpzilla_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.grumpzilla_page_atlas.label_kaiju_title ||| Grumpzilla, The King of Monsters
+gui.kc.grumpzilla_page_atlas.label_line_1 ||| The King of the Monsters...
+gui.kc.grumpzilla_page_atlas.label_line_10 ||| He is your ruler, your king. He
+gui.kc.grumpzilla_page_atlas.label_line_11 ||| simply let's you nearby. He is
+gui.kc.grumpzilla_page_atlas.label_line_12 ||| equipped with many attacks but
+gui.kc.grumpzilla_page_atlas.label_line_13 ||| his ray is his famous weapon.
+gui.kc.grumpzilla_page_atlas.label_line_14 ||| The land around him will become
+gui.kc.grumpzilla_page_atlas.label_line_15 ||| sculk... Beware...
+gui.kc.grumpzilla_page_atlas.label_line_2 ||| Devastating Echo Ray attack; and
+gui.kc.grumpzilla_page_atlas.label_line_3 ||| destroys all in it's path. His 
+gui.kc.grumpzilla_page_atlas.label_line_4 ||| power knows no limits. Fear him..
+gui.kc.grumpzilla_page_atlas.label_line_5 ||| He can be persuaded when low.
+gui.kc.grumpzilla_page_atlas.label_line_6 ||| Feed him an Echo Shard, slowly-
+gui.kc.grumpzilla_page_atlas.label_line_7 ||| will earn his respect. But you 
+gui.kc.grumpzilla_page_atlas.label_line_8 ||| must understand. He isn't yours..
+gui.kc.grumpzilla_page_atlas.label_line_9 ||| You are his.
+gui.kc.grumpzilla_page_atlas.label_shield ||| Shield - 20
+gui.kc.kaiju_page_atlas_template.label_ability ||| Ability
+gui.kc.kaiju_page_atlas_template.label_health ||| Health -
+gui.kc.kaiju_page_atlas_template.label_hostile_meter ||| Hostile Meter
+gui.kc.kaiju_page_atlas_template.label_kaiju_title ||| Kaiju, Title
+gui.kc.kaiju_page_atlas_template.label_line_1 ||| Line 1
+gui.kc.kaiju_page_atlas_template.label_line_10 ||| Line 10
+gui.kc.kaiju_page_atlas_template.label_line_11 ||| line 11
+gui.kc.kaiju_page_atlas_template.label_line_12 ||| Line 12
+gui.kc.kaiju_page_atlas_template.label_line_13 ||| Line 13
+gui.kc.kaiju_page_atlas_template.label_line_14 ||| Line 14
+gui.kc.kaiju_page_atlas_template.label_line_15 ||| Line 15
+gui.kc.kaiju_page_atlas_template.label_line_2 ||| Line 2
+gui.kc.kaiju_page_atlas_template.label_line_3 ||| Line 3
+gui.kc.kaiju_page_atlas_template.label_line_4 ||| Line 4
+gui.kc.kaiju_page_atlas_template.label_line_5 ||| Line 5
+gui.kc.kaiju_page_atlas_template.label_line_6 ||| Line 6
+gui.kc.kaiju_page_atlas_template.label_line_7 ||| Line 7
+gui.kc.kaiju_page_atlas_template.label_line_8 ||| Line 8
+gui.kc.kaiju_page_atlas_template.label_line_9 ||| Line 9
+gui.kc.kaiju_page_atlas_template.label_shield ||| Shield -
+gui.kc.kong_page_atlas.label_ability ||| Ability
+gui.kc.kong_page_atlas.label_fallen_star ||| Ferral
+gui.kc.kong_page_atlas.label_health ||| Health - 500
+gui.kc.kong_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.kong_page_atlas.label_kaiju_title ||| Hog Kong, Ruler of The Nether
+gui.kc.kong_page_atlas.label_line_1 ||| Rival to the feared Grumpzilla,
+gui.kc.kong_page_atlas.label_line_10 ||| durability and massive strength
+gui.kc.kong_page_atlas.label_line_11 ||| by releasing nether-wart around 
+gui.kc.kong_page_atlas.label_line_12 ||| it's body. For a short time this
+gui.kc.kong_page_atlas.label_line_13 ||| makes Hog Kong, unstoppable.
+gui.kc.kong_page_atlas.label_line_14 ||| If slain, he will drop Spangold;
+gui.kc.kong_page_atlas.label_line_15 ||| Used for special crafting.
+gui.kc.kong_page_atlas.label_line_2 ||| Their feud spans countless ages.
+gui.kc.kong_page_atlas.label_line_3 ||| Created by the Piglin army, a 
+gui.kc.kong_page_atlas.label_line_4 ||| brutal nether-born titan. Built 
+gui.kc.kong_page_atlas.label_line_5 ||| to challenge other kaiju. It
+gui.kc.kong_page_atlas.label_line_6 ||| requires food to survive. It can
+gui.kc.kong_page_atlas.label_line_7 ||| be tamed with Crimson Wart Blocks
+gui.kc.kong_page_atlas.label_line_8 ||| A powerful ally, i'd say.
+gui.kc.kong_page_atlas.label_line_9 ||| It's ability, Ferral, grants
+gui.kc.kong_page_atlas.label_shield ||| Shield - 12
+gui.kc.lucimus_page_atlas_gui.label_ability ||| Ability
+gui.kc.lucimus_page_atlas_gui.label_fallen_star ||| Fallen Star
+gui.kc.lucimus_page_atlas_gui.label_health ||| Health - 500
+gui.kc.lucimus_page_atlas_gui.label_hostile_meter ||| Hostile Meter
+gui.kc.lucimus_page_atlas_gui.label_kaiju_title ||| Lucimus, Divine Judgement
+gui.kc.lucimus_page_atlas_gui.label_line_1 ||| Lucimus, The Divine Judgement
+gui.kc.lucimus_page_atlas_gui.label_line_10 ||| Passive towards Minecraftians,
+gui.kc.lucimus_page_atlas_gui.label_line_11 ||| The creature can be tamed with
+gui.kc.lucimus_page_atlas_gui.label_line_12 ||| an EMPTY STAR. Once ridden, the
+gui.kc.lucimus_page_atlas_gui.label_line_13 ||| kaiju can fly. It's best to stay 
+gui.kc.lucimus_page_atlas_gui.label_line_14 ||| on him to avoid his special move
+gui.kc.lucimus_page_atlas_gui.label_line_15 ||| Fallen Star. Good luck!
+gui.kc.lucimus_page_atlas_gui.label_line_2 ||| Bearer of divine wrath. After I
+gui.kc.lucimus_page_atlas_gui.label_line_3 ||| found the Kingdom of Unity,
+gui.kc.lucimus_page_atlas_gui.label_line_4 ||| there I discoverd PURIFITE. An
+gui.kc.lucimus_page_atlas_gui.label_line_5 ||| ingot of an ancient bloodline
+gui.kc.lucimus_page_atlas_gui.label_line_6 ||| can craft an ADAM'S STAR. With 
+gui.kc.lucimus_page_atlas_gui.label_line_7 ||| totems of undying and netherrite
+gui.kc.lucimus_page_atlas_gui.label_line_8 ||| ingots, we could replicate it.
+gui.kc.lucimus_page_atlas_gui.label_line_9 ||| Lucimus is incredibly powerful.
+gui.kc.lucimus_page_atlas_gui.label_shield ||| Shield - 14
+gui.kc.nectra_page_atlas.label_ability ||| Ability
+gui.kc.nectra_page_atlas.label_fallen_star ||| Mana Ray
+gui.kc.nectra_page_atlas.label_health ||| Health - 300
+gui.kc.nectra_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.nectra_page_atlas.label_kaiju_title ||| Nectra, Queen of the Monsters
+gui.kc.nectra_page_atlas.label_line_1 ||| Once goddess of the overworld
+gui.kc.nectra_page_atlas.label_line_10 ||| tree. Broken from her sorrow
+gui.kc.nectra_page_atlas.label_line_11 ||| nest and tamed with royal nectar.
+gui.kc.nectra_page_atlas.label_line_12 ||| Now returned to power, Nectra
+gui.kc.nectra_page_atlas.label_line_13 ||| can be ridden and using her
+gui.kc.nectra_page_atlas.label_line_14 ||| ability will restore the land to
+gui.kc.nectra_page_atlas.label_line_15 ||| beauty.
+gui.kc.nectra_page_atlas.label_line_2 ||| now trapped in deep sorrows.
+gui.kc.nectra_page_atlas.label_line_3 ||| Betrayed by the one she loved, an 
+gui.kc.nectra_page_atlas.label_line_4 ||| adventurer might come across in
+gui.kc.nectra_page_atlas.label_line_5 ||| the jungle a Hallow Temple.
+gui.kc.nectra_page_atlas.label_line_6 ||| This is where Hallow Water can
+gui.kc.nectra_page_atlas.label_line_7 ||| be found and using a honeycomb
+gui.kc.nectra_page_atlas.label_line_8 ||| gives Royal Nectar.
+gui.kc.nectra_page_atlas.label_line_9 ||| Nectra can be found in a hallow
+gui.kc.nectra_page_atlas.label_shield ||| Shield - 12
+gui.kc.nost_page_atlas.label_ability ||| Ability
+gui.kc.nost_page_atlas.label_fallen_star ||| Gaia's Wrath
+gui.kc.nost_page_atlas.label_health ||| Health - 400
+gui.kc.nost_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.nost_page_atlas.label_kaiju_title ||| Nostarion, Gaia's Protector
+gui.kc.nost_page_atlas.label_line_1 ||| Born from Staramusha's power.
+gui.kc.nost_page_atlas.label_line_10 ||| her presence encourages trees
+gui.kc.nost_page_atlas.label_line_11 ||| to grow. Her ability spawns
+gui.kc.nost_page_atlas.label_line_12 ||| blossoms of Gaia's Wrath. If
+gui.kc.nost_page_atlas.label_line_13 ||| near it will inflict nausea and
+gui.kc.nost_page_atlas.label_line_14 ||| poison. Her biggest weakness is
+gui.kc.nost_page_atlas.label_line_15 ||| fire and the Nether.
+gui.kc.nost_page_atlas.label_line_2 ||| Rejects any who wield axes and
+gui.kc.nost_page_atlas.label_line_3 ||| protects nature from all harm.
+gui.kc.nost_page_atlas.label_line_4 ||| Nostarion spawns in Grove Biomes
+gui.kc.nost_page_atlas.label_line_5 ||| or can be summoned with Holy
+gui.kc.nost_page_atlas.label_line_6 ||| Nectar applied to Cherry Logs.
+gui.kc.nost_page_atlas.label_line_7 ||| She can be tamed peacefully. 
+gui.kc.nost_page_atlas.label_line_8 ||| with Hallow Dust as offerings.
+gui.kc.nost_page_atlas.label_line_9 ||| Close bond shared with Nectra;
+gui.kc.nost_page_atlas.label_shield ||| Shield - 8
+gui.kc.oxuwar_page_atlas.label_ability ||| Ability
+gui.kc.oxuwar_page_atlas.label_fallen_star ||| Copper Heal
+gui.kc.oxuwar_page_atlas.label_health ||| Health - 150
+gui.kc.oxuwar_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.oxuwar_page_atlas.label_kaiju_title ||| Jet Oxuwar, The Best Defence
+gui.kc.oxuwar_page_atlas.label_line_1 ||| Created by Goro Iblocki, but 
+gui.kc.oxuwar_page_atlas.label_line_10 ||| Copper can heal him endlessly
+gui.kc.oxuwar_page_atlas.label_line_11 ||| Requires a large supply, but it 
+gui.kc.oxuwar_page_atlas.label_line_12 ||| makes up for a durable and loyal
+gui.kc.oxuwar_page_atlas.label_line_13 ||| machine in the end. An icon of
+gui.kc.oxuwar_page_atlas.label_line_14 ||| villager genius. So be cool and
+gui.kc.oxuwar_page_atlas.label_line_15 ||| do your work with a smile.
+gui.kc.oxuwar_page_atlas.label_line_2 ||| defeated by an ancient god. 
+gui.kc.oxuwar_page_atlas.label_line_3 ||| Blueprints lost to history, but
+gui.kc.oxuwar_page_atlas.label_line_4 ||| rumores discover that a jungle
+gui.kc.oxuwar_page_atlas.label_line_5 ||| ruins might contain an abandoned
+gui.kc.oxuwar_page_atlas.label_line_6 ||| frame with copper. With some help
+gui.kc.oxuwar_page_atlas.label_line_7 ||| of copper blocks and a pumpkin
+gui.kc.oxuwar_page_atlas.label_line_8 ||| the adventurer can awaken him.
+gui.kc.oxuwar_page_atlas.label_line_9 ||| No unique powers, pure strength
+gui.kc.oxuwar_page_atlas.label_shield ||| Shield - 5
+gui.kc.snifferous_page_atlas.label_ability ||| Ability
+gui.kc.snifferous_page_atlas.label_fallen_star ||| Earth Shatter
+gui.kc.snifferous_page_atlas.label_health ||| Health - 300
+gui.kc.snifferous_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.snifferous_page_atlas.label_kaiju_title ||| Snifferous, The Loyal Shield
+gui.kc.snifferous_page_atlas.label_line_1 ||| Snifferous, the Shield Kaiju
+gui.kc.snifferous_page_atlas.label_line_10 ||| be ridden. With it the player can
+gui.kc.snifferous_page_atlas.label_line_11 ||| tunnel through mountains. This
+gui.kc.snifferous_page_atlas.label_line_12 ||| drilling machine of a kaiju has
+gui.kc.snifferous_page_atlas.label_line_13 ||| an ability that can break the
+gui.kc.snifferous_page_atlas.label_line_14 ||| ground underneath any hostile's
+gui.kc.snifferous_page_atlas.label_line_15 ||| feet. Don't slip.
+gui.kc.snifferous_page_atlas.label_line_2 ||| Found only in lush caves, in the
+gui.kc.snifferous_page_atlas.label_line_3 ||| a massive geode, hostile at first
+gui.kc.snifferous_page_atlas.label_line_4 ||| encounter, but after the entity
+gui.kc.snifferous_page_atlas.label_line_5 ||| is weak, (about half health) the
+gui.kc.snifferous_page_atlas.label_line_6 ||| adventurer can tame with a Torch
+gui.kc.snifferous_page_atlas.label_line_7 ||| Bouquet. defeating him gives the
+gui.kc.snifferous_page_atlas.label_line_8 ||| Scales to pair with Iron.
+gui.kc.snifferous_page_atlas.label_line_9 ||| Snifferous requires a saddle to
+gui.kc.snifferous_page_atlas.label_shield ||| Shield - 20
+gui.kc.vissiyah_page_atlas.label_ability ||| Ability
+gui.kc.vissiyah_page_atlas.label_fallen_star ||| TnT Wave
+gui.kc.vissiyah_page_atlas.label_health ||| Health - 700
+gui.kc.vissiyah_page_atlas.label_hostile_meter ||| Hostile Meter
+gui.kc.vissiyah_page_atlas.label_kaiju_title ||| Vissiyah, The False Prophet
+gui.kc.vissiyah_page_atlas.label_line_1 ||| Born of Herobrine's dark blood,
+gui.kc.vissiyah_page_atlas.label_line_10 ||| restore it's power and allowing
+gui.kc.vissiyah_page_atlas.label_line_11 ||| it to feed makes it evolve. Huh?
+gui.kc.vissiyah_page_atlas.label_line_12 ||| at it's final stage, weaken it by
+gui.kc.vissiyah_page_atlas.label_line_13 ||| a quater of health and then use
+gui.kc.vissiyah_page_atlas.label_line_14 ||| a redstoneblock to tame him.
+gui.kc.vissiyah_page_atlas.label_line_15 ||| A flying demon with power- yay...
+gui.kc.vissiyah_page_atlas.label_line_2 ||| created in secret pillager labs;
+gui.kc.vissiyah_page_atlas.label_line_3 ||| formed through redstone studies.
+gui.kc.vissiyah_page_atlas.label_line_4 ||| Victim's spoke of dark visions,
+gui.kc.vissiyah_page_atlas.label_line_5 ||| "Powers unkown, powers revived!"
+gui.kc.vissiyah_page_atlas.label_line_6 ||| A scord beyond sky, land, and 
+gui.kc.vissiyah_page_atlas.label_line_7 ||| the savior can bind him. Summon
+gui.kc.vissiyah_page_atlas.label_line_8 ||| with a Redstone Capsule at a
+gui.kc.vissiyah_page_atlas.label_line_9 ||| Silverfish? Regardless, it will
+gui.kc.vissiyah_page_atlas.label_shield ||| Shield - 18
+item.kc.boss_grumpzilla_spawn_egg ||| §3Boss Grumpzilla Spawn Egg
+item.kc.boss_snifferous_spawn_egg ||| §2Boss Snifferous Spawn Egg
+item.kc.boss_vissiyah_spawn_egg ||| §4Boss Vissiyah Spawn Egg
+item.kc.earth_oxygen ||| §aEarth Oxygen
+item.kc.earth_oxygen.description_0 ||| §9An Orb containing Oxygen
+item.kc.falling_star_spawn_egg ||| Falling Star Spawn Egg
+item.kc.false_armor_boots ||| §cFalse Prophet Boots
+item.kc.false_armor_boots.description_0 ||| §9Full Set: Adds Strength and Resistance
+item.kc.false_armor_boots.description_1 ||| §cFull Set: Removes Fire Resistance
+item.kc.false_armor_chestplate ||| §cFalse Prophet Chestplate
+item.kc.false_armor_chestplate.description_0 ||| §9Full Set: Adds Strength and Resistance
+item.kc.false_armor_chestplate.description_1 ||| §cFull Set: Removes Fire Resistance
+item.kc.false_armor_helmet ||| §cFalse Prophet Helmet
+item.kc.false_armor_helmet.description_0 ||| §9Full Set: Adds Strength And Resistance
+item.kc.false_armor_helmet.description_1 ||| §cFull Set: Removes Fire Resistance
+item.kc.false_armor_leggings ||| §cFalse Prophet Leggings
+item.kc.false_armor_leggings.description_0 ||| §9Full Set: Adds Strength and Resistance
+item.kc.false_armor_leggings.description_1 ||| §cFull Set: Removes Fire Resistance
+item.kc.false_prophet_template ||| §4Paladin Template
+item.kc.ferral_gauntlet ||| §6Ferral Gauntlet
+item.kc.ferral_gauntlet.description_0 ||| §cReleases Spore Dust
+item.kc.grumpy_music_disc ||| §bThe King's Music Disc
+item.kc.grumpy_music_disc.desc ||| The King Of Monsters
+item.kc.grumpy_music_disc.description_0 ||| Credit [Kweer Kaiju]
+item.kc.grumpy_spawn_egg ||| Grumpy Spawn Egg
+item.kc.grumpzilla_spawn_egg ||| §bGrumpzilla Spawn Egg
+item.kc.hallow_dust ||| §dHallow Dust
+item.kc.hallow_water_bucket ||| Hallow Water Bucket
+item.kc.hog_kong_spawn_egg ||| Hog Kong Spawn Egg
+item.kc.holy_gate_spawn_egg ||| Holy Gate Spawn Egg
+item.kc.iron_capsule ||| Iron Capsule
+item.kc.iron_capsule.description_0 ||| §9Used for Special Potions Effects
+item.kc.jet_oxuwar_spawn_egg ||| Jet Oxuwar Spawn Egg
+item.kc.kaiju_atlas ||| §6Kaiju Atlas
+item.kc.kaiju_atlas.description_0 ||| §9Contains all Kaiju Calamity Info
+item.kc.kaiju_atlas.description_1 ||| §9Discoverd by §6The Alabastar Brothers
+item.kc.kaiju_calamity_tab ||| Kaiju Calamity Tab
+item.kc.lucimus_hitbox_part_spawn_egg ||| Lucimus Hitbox Part Spawn Egg
+item.kc.lucimus_spawn_egg ||| Lucimus Spawn Egg
+item.kc.mutated_oxygen ||| §6Mutated Oxygen
+item.kc.mutated_oxygen.description_0 ||| §9What have you done... nearly kills anything.
+item.kc.nectra_music_disc ||| §dNectra Music Disc
+item.kc.nectra_music_disc.desc ||| Nectra Theme
+item.kc.nectra_music_disc.description_0 ||| Credit [Gigablast02]
+item.kc.nectra_spawn_egg ||| Nectra Spawn Egg
+item.kc.nether_oxygen ||| §cNether Oxygen
+item.kc.nether_oxygen.description_0 ||| §9An Orb containing Oxygen
+item.kc.nostarion_spawn_egg ||| Nostarion Spawn Egg
+item.kc.nostarion_twig ||| §dNostarion Twig
+item.kc.nostarion_twig.description_0 ||| §9Used for Special Crafting
+item.kc.paladin_template ||| §ePaladin Template
+item.kc.purifite_ingot ||| §ePurifite Ingot
+item.kc.redstone_capsule ||| Redstone Capsule
+item.kc.redstone_capsule.description_0 ||| §cDeals Redstone Poisoning
+item.kc.royal_nectar ||| §dRoyal Nectar
+item.kc.royal_nectar.description_0 ||| §9Used to Tame Nectra
+item.kc.scale_armor_boots ||| §2Scale Boots
+item.kc.scale_armor_boots.description_0 ||| §9Full Set: Adds Nightvision, Haste, and Slowness
+item.kc.scale_armor_chestplate ||| §2Scale Chestplate
+item.kc.scale_armor_chestplate.description_0 ||| §9Full Set: Adds Nightvision, Haste, and Slowness
+item.kc.scale_armor_helmet ||| §2Scale Helmet
+item.kc.scale_armor_helmet.description_0 ||| §9Full Set: Adds Nightvision, Haste, and Slowness
+item.kc.scale_armor_leggings ||| §2Scale Leggings
+item.kc.scale_armor_leggings.description_0 ||| §9Full Set: Adds Nightvision, Haste, and Slowness
+item.kc.sculk_capsule ||| Sculk Capsule
+item.kc.sculk_capsule.description_0 ||| §bDeals Sculk Poison
+item.kc.sculk_hide ||| §3Sculk Spore
+item.kc.sculk_hide.description_0 ||| §9Used to Craft Sculk Recipes
+item.kc.sculk_oxygen ||| §bSculk Oxygen
+item.kc.sculk_oxygen.description_0 ||| §9An Orb containing Oxygen
+item.kc.sculk_ray ||| §3Sculk Ray
+item.kc.sculk_ray.description_0 ||| §9Spreads Sculk
+item.kc.sherif_armor_boots ||| §3Sherif Boots
+item.kc.sherif_armor_boots.description_0 ||| §9Full Set: Grants User Resistance, Regeneration, and Energy
+item.kc.sherif_armor_boots.description_1 ||| §cFull Set: Immune to Darkness and Blindness
+item.kc.sherif_armor_chestplate ||| §3Sherif Chestplate
+item.kc.sherif_armor_chestplate.description_0 ||| §9Full Set: Grants User Resistance, Regeneration, and Energy
+item.kc.sherif_armor_chestplate.description_1 ||| §cFull Set: Immune to Darkness and Blindness
+item.kc.sherif_armor_helmet ||| §3Sherif Helmet
+item.kc.sherif_armor_helmet.description_0 ||| §9Full Set: Grants User Resistance, Regeneration, and Energy
+item.kc.sherif_armor_helmet.description_1 ||| §cFull Set: Immune to Darkness and Blindness
+item.kc.sherif_armor_leggings ||| §3Sherif Leggings
+item.kc.sherif_armor_leggings.description_0 ||| §9Full Set: Grants User Resistance, Regeneration, and Energy
+item.kc.sherif_armor_leggings.description_1 ||| §cFull Set: Immune to Darkness and Blindness
+item.kc.snifferous_saddle ||| Snifferous Saddle
+item.kc.snifferous_saddle.description_0 ||| §9Used to ride Snifferous
+item.kc.snifferous_scale ||| Snifferous Scale
+item.kc.snifferous_scale.description_0 ||| §9Used for Various Crafting
+item.kc.snifferous_spawn_egg ||| Snifferous Spawn Egg
+item.kc.the_adam_star ||| §eThe Adam Star
+item.kc.the_adam_star.description_0 ||| §eSummons Lucimus
+item.kc.the_adam_star_empty ||| §7The Adam Star
+item.kc.the_adam_star_empty.description_0 ||| §9Used to Tame Lucimus
+item.kc.the_adams_sword ||| §cThe Adam's Sword
+item.kc.the_adams_sword.description_0 ||| §9Wielded by a great leader. 
+item.kc.the_adams_sword.description_1 ||| §cIgnites Monsters
+item.kc.the_luna_shield ||| §bThe Luner Shield
+item.kc.the_luna_shield.description_0 ||| §9Wielded by a caring queen. 
+item.kc.the_luna_shield.description_1 ||| §9Summons Stars
+item.kc.the_paladins_crest ||| §eThe Paladins Crest
+item.kc.the_staramusha ||| The Staramusha
+item.kc.the_staramusha.description_0 ||| §2Weilded by a great Priestest
+item.kc.the_staramusha.description_1 ||| §9Grants Users The Gift Of Speed When Held
+item.kc.the_vissiblade ||| §4The Vissiblade
+item.kc.the_vissiblade.description_0 ||| §9Wielded by the destroyer of life.
+item.kc.torchflower_bouquet ||| Torchflower Bouquet
+item.kc.torchflower_bouquet.description_0 ||| §9Used to tame Snifferous
+item.kc.traveling_paladin_armor_boots ||| §6Traveling Paladin Boots
+item.kc.traveling_paladin_armor_boots.description_0 ||| §9Full Set: Grants Regeneration and Resistance
+item.kc.traveling_paladin_armor_boots.description_1 ||| §cFull Set Bonus: Removes all Vanillia Negative Effects 
+item.kc.traveling_paladin_armor_chestplate ||| §6Traveling Paladin Chestplate
+item.kc.traveling_paladin_armor_chestplate.description_0 ||| §9Full Set: Grants Regeneration and Resistance
+item.kc.traveling_paladin_armor_chestplate.description_1 ||| §cFull Set Bonus: Removes all Vanillia Negative Effects 
+item.kc.traveling_paladin_armor_helmet ||| §6Traveling Paladin Helmet
+item.kc.traveling_paladin_armor_helmet.description_0 ||| §9Full Set: Grants Regeneration and Resistance
+item.kc.traveling_paladin_armor_helmet.description_1 ||| §cFull Set Bonus: Removes all Vanillia Negative Effects 
+item.kc.traveling_paladin_armor_leggings ||| §6Traveling Paladin Leggings
+item.kc.traveling_paladin_armor_leggings.description_0 ||| §9Full Set: Grants Regeneration and Resistance
+item.kc.traveling_paladin_armor_leggings.description_1 ||| §cFull Set Bonus: Removes all Vanillia Negative Effects 
+item.kc.vissipace ||| Vissipace
+item.kc.vissipace.description_0 ||| §9Used to craft Viss Materials
+item.kc.vissiyah_music_disc ||| §cVissiyah Music Disc
+item.kc.vissiyah_music_disc.desc ||| Vissiyah Theme
+item.kc.vissiyah_music_disc.description_0 ||| Credit: [Ross Bugden / LiliumMusic]
+item.kc.vissiyah_phase_one_spawn_egg ||| Vissiyah Phase One Spawn Egg
+item.kc.vissiyah_phase_three_spawn_egg ||| Vissiyah Phase Three Spawn Egg
+item.kc.vissiyah_phase_two_spawn_egg ||| Vissiyah Phase Two Spawn Egg
+item.kc.vissiyah_spawn_egg ||| §cVissiyah Spawn Egg
+item.kc.void_oxygen ||| §cVoid Oxygen
+item.kc.void_oxygen.description_0 ||| §9An Orb containing Oxygen
+item.minecraft.lingering_potion.effect.angel_flight ||| Lingering Potion of Angel Flight
+item.minecraft.potion.effect.angel_flight ||| Potion of Angel Flight
+item.minecraft.splash_potion.effect.angel_flight ||| Splash Potion of Angel Flight
+item.minecraft.tipped_arrow.effect.angel_flight ||| Arrow of Angel Flight
+item_group.kc.kaiju_calamity ||| Kaiju Calamity
+key.kc.ability ||| Mount Ability
+key.kc.fly ||| Fly Up
+key.kc.kaiju_sprinting ||| Kaiju Sprinting
+key.kc.move ||| Move
+key.kc.move_flying_up ||| Flying Down
+key.kc.roar ||| Kaiju Roar
+subtitles.captain ||| 
+subtitles.grumpy_hurt ||| 
+subtitles.grumpy_idle ||| 
+subtitles.grumpy_roar ||| 
+subtitles.hog_attack ||| 
+subtitles.hog_hurt ||| 
+subtitles.hog_idle ||| 
+subtitles.hog_roar ||| 
+subtitles.holy_gate ||| 
+subtitles.kaiju_walking ||| 
+subtitles.kc_hit ||| 
+subtitles.king_music ||| 
+subtitles.lucimus_flying ||| 
+subtitles.lucimus_idle ||| 
+subtitles.lucimus_roar ||| 
+subtitles.nectra_ability ||| 
+subtitles.nectra_ability_p ||| 
+subtitles.nectra_hurt ||| 
+subtitles.nectra_idle ||| 
+subtitles.nectra_roar ||| 
+subtitles.nectra_theme ||| 
+subtitles.nostarion_ability ||| 
+subtitles.nostarion_roar ||| 
+subtitles.snifferous_hurt ||| 
+subtitles.snifferous_idle ||| 
+subtitles.snifferous_roar ||| 
+subtitles.star_idle ||| 
+subtitles.vissiah_idle ||| 
+subtitles.vissiah_theme ||| 
+subtitles.vissiyah_hurt ||| 
+subtitles.vissiyah_idle ||| 
+subtitles.vissiyah_roar ||| 

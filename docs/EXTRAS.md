@@ -1,6 +1,6 @@
 # 光影与材质
 
-包里带了一个光影：`ComplementaryUnbound_r5.8.1.zip`，取自「新：模拟大都市」。进游戏 `选项 → 视频设置 → 光影包` 直接能选。
+包里带了一个光影：`Steadfast-0.9.0.zip`，取自「新：模拟大都市」。进游戏 `选项 → 视频设置 → 光影包` 直接能选。
 
 还带了一套资源包：`FreshAnimations_v1.11.2_1.20+.zip`（小人走路、挥手、眨眼）。它靠 mods 里的 Entity Model Features 和 Entity Texture Features 驱动，两个都在包里。进游戏 `选项 → 资源包` 启用。
 
@@ -14,7 +14,7 @@
 
 | 名字 | 文件 | 适合 | 链接 |
 |---|---|---|---|
-| ComplementaryUnbound（已带） | `ComplementaryUnbound_r5.8.1.zip` | 均衡，白天夜晚都好看 | 包里自带 |
+| Steadfast（已带） | `Steadfast-0.9.0.zip` | 均衡，白天夜晚都好看 | 包里自带 |
 | MakeUp - Ultra Fast | `MakeUp-UltraFast-9.6b.zip` | 最轻，核显能跑 | [Modrinth](https://modrinth.com/shader/makeup-ultra-fast-shaders) |
 | Complementary Reimagined | `ComplementaryReimagined_r5.10.1.zip` | 均衡，配置要求中等 | [Modrinth](https://modrinth.com/shader/complementary-reimagined) |
 | Photon | `photon_v1.4.zip` | 质量高，吃显卡 | [Modrinth](https://modrinth.com/shader/photon-shader) |

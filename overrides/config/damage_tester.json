@@ -1,0 +1,8 @@
+{
+  "showDamageNumbers": true,
+  "damageInHearts": false,
+  "wobbleIntensity": 1.0,
+  "showDpsMessage": true,
+  "combatResetSeconds": 5,
+  "hayParticles": true
+}

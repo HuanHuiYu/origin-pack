@@ -1,0 +1,3 @@
+version:
+resourcePacks:["vanilla","file/CFPA-1.20-Translation.zip","file/VM-Chinese-Mods-Translation.zip","file/Origin-LangFix.zip","file/Minecraft-Mod-Language-Modpack-Converted-1.20.1.zip"]
+key_key.veinmining.activate:96

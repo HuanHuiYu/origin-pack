@@ -1,0 +1,26 @@
+
+[humanoidRiding]
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	femaleStage3 = "PLAYER_CARRIES_DRAGON"
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	femaleStage4 = "DRAGON_CARRIES_PLAYER"
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	femaleStage5 = "DRAGON_CARRIES_PLAYER"
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	maleStage3 = "PIGGYBACK"
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	maleStage4 = "PIGGYBACK"
+	#Changes the riding pose displayed on this client. Stage 3 also applies to miniature humanoids.
+	#Allowed Values: PLAYER_CARRIES_DRAGON, DRAGON_CARRIES_PLAYER, PIGGYBACK
+	maleStage5 = "PIGGYBACK"
+
+[humanoidVoice]
+	#Choose how your humanoid dragon companions sound on this client.
+	#Allowed Values: OFF, DRAGON_ROAR
+	mode = "OFF"
+

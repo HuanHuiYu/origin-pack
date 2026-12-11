@@ -1,0 +1,3 @@
+#在玩家第一次加入游戏时是否给予其教程书
+give_patchouli_book = true
+

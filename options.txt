@@ -1,0 +1,2 @@
+version:3955
+resourcePacks:["vanilla","file/CFPA-1.20-Translation.zip","file/VM-Chinese-Mods-Translation.zip","file/Origin-LangFix.zip"]

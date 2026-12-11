@@ -1,0 +1,31 @@
+
+[dragonRecall]
+	#Same-dimension free radius in blocks.
+	#Range: 0 ~ 30000000
+	freeDistance = 128
+	#Maximum distance in blocks for the same-dimension near-price tier.
+	#Range: 0 ~ 30000000
+	nearDistance = 1024
+	#Maximum distance in blocks for the same-dimension far-price tier.
+	#Range: 0 ~ 30000000
+	farDistance = 4096
+	#Experience points charged for near recall.
+	#Range: 0 ~ 1000000
+	nearExperiencePoints = 20
+	#Experience points charged for far recall.
+	#Range: 0 ~ 1000000
+	farExperiencePoints = 50
+	#Experience points charged for recall beyond the far-distance limit in the same dimension.
+	#Range: 0 ~ 1000000
+	remoteExperiencePoints = 100
+	#Cross-dimension cost is at least one experience point above the highest same-dimension cost.
+	#Range: 0 ~ 1000000
+	crossDimensionExperiencePoints = 150
+	creativeFree = true
+	#Temporary source chunk loading deadline. No permanently forced chunks.
+	#Range: 20 ~ 1200
+	loadTimeoutTicks = 200
+	#Maximum landing search radius around the altar; only already loaded destination chunks are searched.
+	#Range: 8 ~ 48
+	landingSearchRadius = 24
+

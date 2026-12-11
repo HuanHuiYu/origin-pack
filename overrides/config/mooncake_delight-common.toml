@@ -1,0 +1,52 @@
+
+#通用配置
+["Common Config"]
+	#启用铁砧掉落配方功能
+	#Enable anvil drop recipe feature
+	anvilDropRecipeEnabled = true
+
+#方块战利品
+["Block Loot"]
+	#白芝麻从草丛掉落的概率（%）
+	#Chance for white sesame to drop from grass (%)
+	#Range: 0.0 ~ 1.0
+	grassWhiteSesameDropChance = 0.05
+
+#宝箱战利品
+["Chest Loot"]
+	#末地城宝藏箱子中出现基岩月饼的概率（%）
+	#Chance for Bedrock Mooncake to appear in End City treasure chests (%)
+	#Range: 0.0 ~ 1.0
+	endCityBedrockMooncakeChance = 0.01
+	#堡垒遗迹宝藏室箱子中出现残骸月饼的概率（%）
+	#Chance for debris Mooncake to appear in Bastion treasure chests (%)
+	#Range: 0.0 ~ 1.0
+	bastionTreasureDebrisMooncakeChance = 0.1
+	#堡垒遗迹疣猪兽棚箱子中出现流心月饼的概率（%）
+	#Chance for Lava-filled Mooncake to appear in Bastion Remnant hoglin stable chests (%)
+	#Range: 0.0 ~ 1.0
+	bastionHoglinLavaMooncakeChance = 0.1
+	#沙漠神殿箱子中出现TNT月饼的概率（%）
+	#Chance for TNT Mooncake to appear in Desert Temple chests (%)
+	#Range: 0.0 ~ 1.0
+	desertPyramidTntMooncakeChance = 0.1
+
+#实体战利品
+["Entity Loot"]
+	#末影龙掉落附魔金苹果月饼的概率（%）
+	#Chance for Enchanted Golden Apple Mooncake to drop from the Ender Dragon (%)
+	#Range: 0.0 ~ 1.0
+	enderDragonEnchantedGoldenAppleMooncakeChance = 0.25
+	#着火的动物掉落动物油脂碎的概率（%）
+	#Chance for burnt tallow crumbs from pig/cow/sheep/goat when on fire (%)
+	#Range: 0.0 ~ 1.0
+	burntAnimalTallowCrumbsChance = 0.5
+	#使用油浸刀击杀着火动物时掉落动物油脂碎的概率（%）
+	#Chance for burnt tallow crumbs with oiled knife when animal is on fire (%)
+	#Range: 0.0 ~ 1.0
+	oiledKnifeBurntTallowCrumbsChance = 0.75
+	#使用油浸刀击杀着火动物时掉落动物油脂的概率（%）
+	#Chance for burnt tallow with oiled knife when animal is on fire (%)
+	#Range: 0.0 ~ 1.0
+	oiledKnifeBurntTallowChance = 0.25
+
